@@ -2,7 +2,7 @@
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-*Porchlight 0.5.3 RC1 · FM-1 emulator preview · [Watch the MP4](docs/preview.mp4)*
+*Porchlight 0.5.3 RC1*
 
 <a name="en"></a>
 
