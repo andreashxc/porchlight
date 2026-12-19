@@ -120,15 +120,11 @@ Stop and press SAVE. In Memory, a dot below a slot number means it’s in use. S
 
 ## 04 / Installation and recovery
 
-### What the FM-1 stores
-
-A slot stores the arrangement, recorded steps, mix and track sound. Solo and pending changes are temporary. All eight slots live on the unit. Keep a separate backup before changing firmware.
-
-### What’s been tested
-
-On 19 December at 21:45 CET, 0.5.3 RC1 build 9AD63BC2 (package ID FM-1_8973000503) was installed on one FM-1 with B36014 flash and a full backup was made. All 138 sectors matched on readback. The stock bootloader and settings area were untouched. Startup, sound, song retention after power-off and recovery on hardware remain unconfirmed. The cover’s return and all eight slots were tested in the emulator. Check compatibility first. Interrupting a write can prevent startup.
+**Package ID** `FM-1_8973000503` · **Test build** 0.5.3 RC1
 
 ### Back up and install with M-Flasher
+
+Check compatibility first. Interrupting a write can prevent startup.
 
 1. **Identify the unit.** Connect one FM-1 directly by USB data cable. In M-Flasher, use DOWNLOAD MODE if offered. Check the model, installed firmware, bootloader and flash against the package notes. Stop if anything is unknown or mismatched.
 2. **Back up first.** Choose BACKUP FULL FLASH → SAVE FULL BACKUP. Open BACKUPS and check the 1 MiB image and its metadata. Keep a private, dated copy for this unit offline.
