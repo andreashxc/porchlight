@@ -14,6 +14,28 @@ Porchlight is alternative firmware for playing and writing Midwest emo on the M-
 
 [Player’s guide · PDF](docs/Porchlight-en.pdf) · [Editable Markdown](docs/Porchlight-en.md)
 
+<details open>
+<summary>The 12 presets</summary>
+
+Turn PRESETS to choose an arrangement. Each one has its own tempo, chords, drum groove and guitar tone. While playing, the change lands at the next bar.
+
+| PRESETS | BPM | Meter | Sound |
+| --- | ---: | :---: | --- |
+| Urbana | 94 | 4/4 | Open, clean arpeggios; the second guitar answers in the gaps. |
+| Kansas City | 168 | 4/4 | Driven power chords, palm-muted verse strokes and a snare-led backbeat. |
+| Champaign | 142 | 7/8 | A 3+2+2 pulse with interlocking picked guitar and syncopated bass. |
+| Oak Park | 181 | 4/4 | Short, asymmetric guitar calls and abrupt gaps over a half-time verse snare. |
+| Seattle | 113 | 4/4 | Dark, sparse verse guitar opens into sustained power chords in the chorus. |
+| Austin | 78 | 6/8 | Slow, roomy arpeggios; the kit enters gradually. |
+| Milwaukee | 154 | 4/4 | Bright, crunchy guitar with a tight, partly palm-muted pulse. |
+| Denver | 101 | 4/4 | Spacious clean chords, soft drums and occasional triplet-like guitar replies. |
+| Westport | 129 | 4/4 | Darker overdrive, clipped guitar strokes and syncopated low end. |
+| Madison | 148 | 4/4 | A rising and falling lead, bass octave lifts and a steady backbeat. |
+| Chicago | 126 | 7/8 | Bright, low-drive guitar with room around an offset drum groove. |
+| Brooklyn | 161 | 4/4 | Heavy palm mutes and high drive; a half-time verse opens into fuller strumming. |
+
+</details>
+
 **Test build 0.5.3 RC1 · 9AD63BC2**
 
 On 19 December at 21:45 CET, this build was written to one FM-1 with B36014 flash. A full backup was made. All 138 sectors matched on readback. The stock bootloader and settings area were left untouched. Startup, sound, song retention after power-off and recovery on hardware remain unconfirmed. Check compatibility and back up your unit before updating. See page 4 of the guide.
@@ -27,6 +49,28 @@ Porchlight — альтернативная прошивка для M-VAVE FM-1 
 **Первый джем.** Убавьте громкость и начните с Urbana в режиме Easy. Нажмите нижнюю клавишу 1. Через два такта нажмите SEL один раз, чтобы выбрать Gtr 2, затем верхнюю 3 (Pick). Послушайте, как вторая гитара заполняет паузы первой. Для остановки нажмите PLAY/STOP.
 
 [Руководство · PDF](docs/Porchlight-ru.pdf) · [Редактируемый Markdown](docs/Porchlight-ru.md) · [Видео из эмулятора](docs/preview.mp4)
+
+<details>
+<summary>12 пресетов</summary>
+
+Ручка PRESETS меняет аранжировку. У каждой свой темп, аккорды, рисунок ударных и тембр гитар. Если музыка уже играет, смена произойдёт на следующем такте.
+
+| PRESETS | BPM | Размер | Характер звука |
+| --- | ---: | :---: | --- |
+| Urbana | 94 | 4/4 | Чистые открытые арпеджио. Вторая гитара отвечает в паузах. |
+| Kansas City | 168 | 4/4 | Пауэр-аккорды с перегрузом, приглушённые удары в куплете и отчётливый малый. |
+| Champaign | 142 | 7/8 | Пульс 3+2+2. Гитарный перебор переплетается с синкопированным басом. |
+| Oak Park | 181 | 4/4 | Короткие асимметричные реплики и резкие паузы. Малый в куплете звучит в полутемпе. |
+| Seattle | 113 | 4/4 | Редкая, тёмная гитара в куплете. В припеве раскрываются протяжные пауэр-аккорды. |
+| Austin | 78 | 6/8 | Медленные арпеджио с длинными хвостами. Ударные вступают постепенно. |
+| Milwaukee | 154 | 4/4 | Яркая хрустящая гитара и плотный пульс с приглушёнными ударами. |
+| Denver | 101 | 4/4 | Просторные чистые аккорды, мягкие ударные и короткие ответы гитары триолями. |
+| Westport | 129 | 4/4 | Тёмный перегруз, короткие удары по струнам и синкопы в басу. |
+| Madison | 148 | 4/4 | Восходящие и нисходящие фразы соло, скачки баса на октаву и ровный бэкбит. |
+| Chicago | 126 | 7/8 | Яркая гитара почти без перегруза и разреженный рисунок ударных со смещёнными акцентами. |
+| Brooklyn | 161 | 4/4 | Сильный перегруз и глушение струн. Из куплета в полутемпе вырастает плотный гитарный бой. |
+
+</details>
 
 **Тестовая сборка 0.5.3 RC1 · 9AD63BC2**
 
@@ -42,6 +86,28 @@ Porchlight 是一款用于 M-VAVE FM-1 的第三方固件，适合演奏和创�
 
 [演奏指南 · PDF](docs/Porchlight-zh-cn.pdf) · [可编辑的 Markdown](docs/Porchlight-zh-cn.md) · [模拟器界面预览](docs/preview.mp4)
 
+<details>
+<summary>12 种预设</summary>
+
+转动 PRESETS 旋钮选择编曲。每种编曲都有自己的速度、和弦、鼓点和吉他音色。播放中切换时，新编曲从下一小节开始。
+
+| PRESETS | BPM | 拍号 | 声音特点 |
+| --- | ---: | :---: | --- |
+| Urbana | 94 | 4/4 | 清澈的开放式琶音，第二把吉他在乐句间隙回应。 |
+| Kansas City | 168 | 4/4 | 过载强力和弦，主歌用掌根闷音，小军鼓带动反拍。 |
+| Champaign | 142 | 7/8 | 3+2+2 的节拍，吉他分解和弦与切分贝斯交错。 |
+| Oak Park | 181 | 4/4 | 简短而不对称的吉他乐句留出突兀的停顿，主歌小军鼓为半拍感。 |
+| Seattle | 113 | 4/4 | 主歌吉他低沉而疏朗，副歌展开为延音强力和弦。 |
+| Austin | 78 | 6/8 | 缓慢而宽阔的琶音，鼓组逐渐加入。 |
+| Milwaukee | 154 | 4/4 | 明亮微脏的吉他，乐句紧凑，部分音使用掌根闷音。 |
+| Denver | 101 | 4/4 | 开阔的清音和弦、轻柔的鼓和偶尔出现的三连音式吉他回应。 |
+| Westport | 129 | 4/4 | 偏暗的过载音色、短促的扫弦与切分贝斯。 |
+| Madison | 148 | 4/4 | 主音旋律起伏，贝斯跳升八度，小军鼓反拍稳定。 |
+| Chicago | 126 | 7/8 | 明亮的低增益吉他，鼓点错开并留出空间。 |
+| Brooklyn | 161 | 4/4 | 重度掌根闷音与高增益；主歌为半拍感，副歌扫弦更饱满。 |
+
+</details>
+
 **测试版 0.5.3 RC1 · 9AD63BC2**
 
 12 月 19 日 21:45（CET），此版本已写入一台使用 B36014 闪存的 FM-1。已完成完整备份，回读的 138 个扇区均与写入内容一致。原厂引导程序和设置区均未写入。实机启动、发声、断电后歌曲保留情况和恢复功能尚未确认。请先核对兼容性并备份自己的设备，详见指南第 4 页。
@@ -56,6 +122,28 @@ Porchlight는 M-VAVE FM-1으로 미드웨스트 이모를 연주하고 작곡할
 
 [연주 가이드 · PDF](docs/Porchlight-ko.pdf) · [편집용 Markdown](docs/Porchlight-ko.md) · [에뮬레이터 화면 미리 보기](docs/preview.mp4)
 
+<details>
+<summary>12가지 프리셋</summary>
+
+PRESETS 노브를 돌려 편곡을 고릅니다. 각 편곡은 템포, 코드, 드럼 패턴, 기타 톤이 다릅니다. 연주 중에는 다음 마디부터 바뀝니다.
+
+| PRESETS | BPM | 박자 | 사운드 |
+| --- | ---: | :---: | --- |
+| Urbana | 94 | 4/4 | 맑은 오픈 보이싱 아르페지오. 두 번째 기타가 빈자리에 응답합니다. |
+| Kansas City | 168 | 4/4 | 드라이브가 걸린 파워 코드, 벌스의 팜 뮤트, 스네어가 이끄는 백비트. |
+| Champaign | 142 | 7/8 | 3+2+2 펄스에 피킹 기타와 당김음 베이스가 맞물립니다. |
+| Oak Park | 181 | 4/4 | 짧고 비대칭적인 기타 프레이즈와 급작스러운 쉼, 벌스의 하프타임 스네어. |
+| Seattle | 113 | 4/4 | 어둡고 성긴 벌스 기타가 코러스에서 길게 울리는 파워 코드로 펼쳐집니다. |
+| Austin | 78 | 6/8 | 느리고 공간감 있는 아르페지오에 드럼이 서서히 들어옵니다. |
+| Milwaukee | 154 | 4/4 | 밝고 거친 기타 톤, 부분적으로 팜 뮤트한 단단한 펄스. |
+| Denver | 101 | 4/4 | 공간감 있는 클린 코드와 부드러운 드럼, 간간이 셋잇단음표처럼 응답하는 기타. |
+| Westport | 129 | 4/4 | 어두운 오버드라이브와 짧게 끊는 스트로크, 당김음 베이스. |
+| Madison | 148 | 4/4 | 오르내리는 리드, 옥타브를 뛰는 베이스, 일정한 백비트. |
+| Chicago | 126 | 7/8 | 게인이 낮고 밝은 기타, 엇갈린 드럼 악센트 사이의 넉넉한 공간. |
+| Brooklyn | 161 | 4/4 | 강한 팜 뮤트와 높은 드라이브. 하프타임 벌스에서 풍성한 스트럼으로 전환됩니다. |
+
+</details>
+
 **테스트 빌드 0.5.3 RC1 · 9AD63BC2**
 
 12월 19일 21:45 CET에 B36014 플래시가 달린 FM-1 한 대에 이 빌드를 기록했습니다. 전체 백업을 만들었으며 138개 섹터를 다시 읽어 모두 일치함을 확인했습니다. 기본 부트로더와 설정 영역에는 쓰지 않았습니다. 실제 기기에서 부팅, 소리, 전원을 끈 뒤의 곡 보존 및 복구는 아직 확인하지 못했습니다. 업데이트 전에 호환성을 확인하고 기기를 백업하세요. 자세한 절차는 가이드 4쪽에 있습니다.
@@ -69,6 +157,28 @@ Porchlight は M-VAVE FM-1 でミッドウェスト・エモを演奏し、曲�
 **初めてのジャム**　音量を下げ、Urbana の Easy モードで下段の1番を押します。2小節聴いたら SEL を1回押して Gtr 2 を選び、上段の3番（Pick）を押します。リードの合間に入る2本目のギターを聴いてみましょう。PLAY/STOP で停止します。
 
 [演奏ガイド · PDF](docs/Porchlight-ja.pdf) · [編集用 Markdown](docs/Porchlight-ja.md) · [エミュレーターの画面プレビュー](docs/preview.mp4)
+
+<details>
+<summary>12のプリセット</summary>
+
+PRESETS ノブでアレンジを選択。テンポ、コード、ドラムパターン、ギターの音色が変わります。再生中は次の小節から切り替わります。
+
+| PRESETS | BPM | 拍子 | 音の特徴 |
+| --- | ---: | :---: | --- |
+| Urbana | 94 | 4/4 | 開放感のあるクリーンなアルペジオ。隙間に2本目のギターが応えます。 |
+| Kansas City | 168 | 4/4 | 歪んだパワーコード、Aメロのパームミュート、スネア主導のバックビート。 |
+| Champaign | 142 | 7/8 | 3+2+2のパルス。ギターのピッキングとシンコペーションするベースが絡みます。 |
+| Oak Park | 181 | 4/4 | 短く非対称なギターのフレーズと急な間。Aメロはハーフタイムのスネア。 |
+| Seattle | 113 | 4/4 | Aメロは暗く音数の少ないギター、サビでは伸びやかなパワーコード。 |
+| Austin | 78 | 6/8 | ゆったりとした残響のあるアルペジオに、ドラムが徐々に加わります。 |
+| Milwaukee | 154 | 4/4 | 明るいクランチと、パームミュートを交えた引き締まったパルス。 |
+| Denver | 101 | 4/4 | 広がりのあるクリーンコードと柔らかなドラム。時折、ギターが三連符風に応えます。 |
+| Westport | 129 | 4/4 | 暗めのオーバードライブ、歯切れのよいストロークとシンコペーションするベース。 |
+| Madison | 148 | 4/4 | 上下するリード、オクターブで跳ねるベースと安定したバックビート。 |
+| Chicago | 126 | 7/8 | 歪みを抑えた明るいギター。ドラムはアクセントをずらし、余白を残します。 |
+| Brooklyn | 161 | 4/4 | 強いパームミュートと深い歪み。ハーフタイムのAメロから厚いストロークに。 |
+
+</details>
 
 **テスト版 0.5.3 RC1 · 9AD63BC2**
 
