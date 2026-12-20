@@ -16,7 +16,7 @@ Porchlight is alternative firmware for playing and writing Midwest emo on the M-
 
 **First jam.** Start with Urbana in Easy at low volume. Press lower key 1. After two bars, press SEL once to select Gtr 2, then upper key 3 for Pick. Listen for the second guitar in the gaps between lead phrases. Press PLAY/STOP to stop.
 
-[Player’s guide · PDF](docs/Porchlight-en.pdf) · [Editable Markdown](docs/Porchlight-en.md)
+[Website](https://porchlight.manuilov.com/?lang=en) · [Player’s guide · PDF](docs/Porchlight-en.pdf) · [Editable Markdown](docs/Porchlight-en.md)
 
 <details open>
 <summary>The 12 presets</summary>
@@ -52,7 +52,7 @@ Porchlight — альтернативная прошивка для M-VAVE FM-1 
 
 **Первый джем.** Убавьте громкость и начните с Urbana в режиме Easy. Нажмите нижнюю клавишу 1. Через два такта нажмите SEL один раз, чтобы выбрать Gtr 2, затем верхнюю 3 (Pick). Послушайте, как вторая гитара заполняет паузы первой. Для остановки нажмите PLAY/STOP.
 
-[Руководство · PDF](docs/Porchlight-ru.pdf) · [Редактируемый Markdown](docs/Porchlight-ru.md) · [Видео из эмулятора](docs/preview.mp4)
+[Сайт](https://porchlight.manuilov.com/?lang=ru) · [Руководство · PDF](docs/Porchlight-ru.pdf) · [Редактируемый Markdown](docs/Porchlight-ru.md) · [Видео из эмулятора](docs/preview.mp4)
 
 <details>
 <summary>12 пресетов</summary>
@@ -88,7 +88,7 @@ Porchlight 是一款用于 M-VAVE FM-1 的第三方固件，适合演奏和创�
 
 **第一次即兴演奏**　调低音量，从 Urbana 的 Easy 模式开始。按下排第 1 键。两小节后按一次 SEL 选中 Gtr 2，再按上排第 3 键选择 Pick。听听第二把吉他如何填补主音吉他留下的空隙。按 PLAY/STOP 停止。
 
-[演奏指南 · PDF](docs/Porchlight-zh-cn.pdf) · [可编辑的 Markdown](docs/Porchlight-zh-cn.md) · [模拟器界面预览](docs/preview.mp4)
+[网站](https://porchlight.manuilov.com/?lang=zh-cn) · [演奏指南 · PDF](docs/Porchlight-zh-cn.pdf) · [可编辑的 Markdown](docs/Porchlight-zh-cn.md) · [模拟器界面预览](docs/preview.mp4)
 
 <details>
 <summary>12 种预设</summary>
@@ -124,7 +124,7 @@ Porchlight는 M-VAVE FM-1으로 미드웨스트 이모를 연주하고 작곡할
 
 **첫 잼 세션**　음량을 낮추고 Urbana의 Easy 모드에서 아래 줄 1번 건반을 누릅니다. 두 마디 뒤 SEL을 한 번 눌러 Gtr 2를 선택하고 위 줄 3번(Pick)을 누릅니다. 리드 기타가 쉬는 사이에 두 번째 기타가 어떻게 답하는지 들어 보세요. PLAY/STOP으로 멈춥니다.
 
-[연주 가이드 · PDF](docs/Porchlight-ko.pdf) · [편집용 Markdown](docs/Porchlight-ko.md) · [에뮬레이터 화면 미리 보기](docs/preview.mp4)
+[웹사이트](https://porchlight.manuilov.com/?lang=ko) · [연주 가이드 · PDF](docs/Porchlight-ko.pdf) · [편집용 Markdown](docs/Porchlight-ko.md) · [에뮬레이터 화면 미리 보기](docs/preview.mp4)
 
 <details>
 <summary>12가지 프리셋</summary>
@@ -160,7 +160,7 @@ Porchlight は M-VAVE FM-1 でミッドウェスト・エモを演奏し、曲�
 
 **初めてのジャム**　音量を下げ、Urbana の Easy モードで下段の1番を押します。2小節聴いたら SEL を1回押して Gtr 2 を選び、上段の3番（Pick）を押します。リードの合間に入る2本目のギターを聴いてみましょう。PLAY/STOP で停止します。
 
-[演奏ガイド · PDF](docs/Porchlight-ja.pdf) · [編集用 Markdown](docs/Porchlight-ja.md) · [エミュレーターの画面プレビュー](docs/preview.mp4)
+[公式サイト](https://porchlight.manuilov.com/?lang=ja) · [演奏ガイド · PDF](docs/Porchlight-ja.pdf) · [編集用 Markdown](docs/Porchlight-ja.md) · [エミュレーターの画面プレビュー](docs/preview.mp4)
 
 <details>
 <summary>12のプリセット</summary>
