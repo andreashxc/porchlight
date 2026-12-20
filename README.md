@@ -1,5 +1,7 @@
 [![Porchlight 0.5.3 RC1 — short FM-1 interface preview recorded in the emulator](docs/preview.gif)](docs/preview.mp4)
 
+[Play Porchlight in your browser](https://porchlight.manuilov.com/) · [Feedback and feature ideas](https://github.com/andreashxc/porchlight/issues/new/choose)
+
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
 *Porchlight 0.5.3 RC1*
