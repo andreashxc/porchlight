@@ -40,7 +40,7 @@ Turn PRESETS to choose an arrangement. Each one has its own tempo, chords, drum 
 
 </details>
 
-**Test build 0.5.3 RC1 · 9AD63BC2**
+**Release candidate 0.5.3 RC1 · 9AD63BC2**
 
 On 19 December at 21:45 CET, this build was written to one FM-1 with B36014 flash. A full backup was made. All 138 sectors matched on readback. The stock bootloader and settings area were left untouched. Check compatibility and back up your unit before updating. See page 4 of the guide.
 
@@ -78,7 +78,7 @@ Porchlight — альтернативная прошивка для M-VAVE FM-1 
 
 </details>
 
-**Тестовая сборка 0.5.3 RC1 · 9AD63BC2**
+**Релиз-кандидат 0.5.3 RC1 · 9AD63BC2**
 
 19 декабря в 21:45 CET сборку записали на один FM-1 с памятью B36014. Сделали полную резервную копию. При обратном чтении все 138 секторов совпали. Штатный загрузчик и область настроек не меняли. Перед обновлением проверьте совместимость и сделайте резервную копию своего FM-1. Подробности на странице 4.
 
@@ -116,7 +116,7 @@ Porchlight 是一款用于 M-VAVE FM-1 的第三方固件，适合演奏和创�
 
 </details>
 
-**测试版 0.5.3 RC1 · 9AD63BC2**
+**候选发行版 0.5.3 RC1 · 9AD63BC2**
 
 12 月 19 日 21:45（CET），此版本已写入一台使用 B36014 闪存的 FM-1。已完成完整备份，回读的 138 个扇区均与写入内容一致。原厂引导程序和设置区均未写入。请先核对兼容性并备份自己的设备，详见指南第 4 页。
 
@@ -154,7 +154,7 @@ PRESETS 노브를 돌려 편곡을 고릅니다. 각 편곡은 템포, 코드, �
 
 </details>
 
-**테스트 빌드 0.5.3 RC1 · 9AD63BC2**
+**릴리스 후보 0.5.3 RC1 · 9AD63BC2**
 
 12월 19일 21:45 CET에 B36014 플래시가 달린 FM-1 한 대에 이 빌드를 기록했습니다. 전체 백업을 만들었으며 138개 섹터를 다시 읽어 모두 일치함을 확인했습니다. 기본 부트로더와 설정 영역에는 쓰지 않았습니다. 업데이트 전에 호환성을 확인하고 기기를 백업하세요. 자세한 절차는 가이드 4쪽에 있습니다.
 
@@ -192,7 +192,7 @@ PRESETS ノブでアレンジを選択。テンポ、コード、ドラムパタ
 
 </details>
 
-**テスト版 0.5.3 RC1 · 9AD63BC2**
+**リリース候補版 0.5.3 RC1 · 9AD63BC2**
 
 12月19日 21:45（CET）に、B36014 搭載の FM-1 実機1台に書き込みました。フルバックアップを作成し、全138セクターを読み戻して一致を確認しました。純正ブートローダーと設定領域には書き込んでいません。更新前に互換性を確認し、ご自身の機器のバックアップを取ってください。手順はガイドの4ページにあります。
 

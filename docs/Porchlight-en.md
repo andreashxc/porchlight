@@ -120,7 +120,7 @@ Stop and press SAVE. In Memory, a dot below a slot number means it’s in use. S
 
 ## 04 / Installation and recovery
 
-**Package ID** `FM-1_8973000503` · **Test build** 0.5.3 RC1
+**Package ID** `FM-1_8973000503` · **Release candidate** 0.5.3 RC1
 
 ### Back up and install with M-Flasher
 
