@@ -201,3 +201,5 @@ PRESETS ノブでアレンジを選択。テンポ、コード、ドラムパタ
 ## Source and release
 
 [RC1 prerelease and firmware download](https://github.com/andreashxc/porchlight/releases/tag/v0.5.3-rc1) · [Build instructions](source/BUILD.md) · [Credits](source/CREDITS.md) · [Distribution and rights checklist](source/RIGHTS.md)
+
+When building from this repository, run `cd source` first. The “project root” in the build guide is the `source/` directory, which contains `build.sh` and `SHA256SUMS`. Files under `source/` are a checksummed pre-publication snapshot; use this README and the current release notes for release status and hardware validation.
