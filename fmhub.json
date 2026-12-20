@@ -1,0 +1,13 @@
+{
+  "displayname": "Porchlight",
+  "author": "Andrew Manuilov",
+  "what": "A Midwest emo groovebox for the M-VAVE FM-1. Two guitars trade clean arpeggios and palm-muted chords over bass and drums. Play riffs and shape verses and choruses across 12 styles inspired by American Football, The Get Up Kids, Braid and more.",
+  "kinds": [
+    "groove"
+  ],
+  "play": "https://porchlight-play.manuilov.chatgpt.site/",
+  "video": "https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/preview.mp4",
+  "cheat": "https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/Porchlight-en.pdf",
+  "image": "docs/card.png",
+  "sounds": "CC0: Karoryfer Samples (Black and Green Guitars, Growlybass), Versilian Studios and Karoryfer Samples (Virtuosity Drums), and Keyboardia instruments listed in source/CREDITS.md"
+}
