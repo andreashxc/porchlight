@@ -188,4 +188,4 @@ PRESETS ノブでアレンジを選択。テンポ、コード、ドラムパタ
 
 ## Source and release
 
-[Private prerelease and firmware download](https://github.com/andreashxc/porchlight/releases/tag/v0.5.3-rc1) · [Build instructions](source/BUILD.md) · [Credits](source/CREDITS.md) · [Distribution and rights checklist](source/RIGHTS.md)
+[RC1 prerelease and firmware download](https://github.com/andreashxc/porchlight/releases/tag/v0.5.3-rc1) · [Build instructions](source/BUILD.md) · [Credits](source/CREDITS.md) · [Distribution and rights checklist](source/RIGHTS.md)
