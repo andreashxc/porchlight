@@ -1,0 +1,30 @@
+name: Report a bug
+description: Something did not work on your FM-1 or in the browser demo.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Porchlight version and build
+      placeholder: "For example: 0.5.3 RC1 (9AD63BC2)"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did it happen?
+      options:
+        - Physical M-VAVE FM-1
+        - Browser demo
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Include what you expected, what happened instead, and how to reproduce it. For browser bugs, include your browser and OS. For update problems, include the previous firmware and installer.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Issues will be public when the repository opens. Please do not attach device dumps, serial numbers, or other private information.
