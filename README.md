@@ -1,4 +1,6 @@
-[![Porchlight 0.5.3 RC1 — short FM-1 interface preview recorded in the emulator](docs/preview.gif)](docs/preview.mp4)
+[![Watch the 40-second Porchlight demo: Urbana, Kansas City, and Oak Park](https://porchlight.manuilov.com/watch/preview.jpg)](https://porchlight.manuilov.com/watch/)
+
+[Watch the 40-second demo](https://porchlight.manuilov.com/watch/)
 
 [Play Porchlight in your browser](https://porchlight.manuilov.com/) · [Feedback and feature ideas](https://github.com/andreashxc/porchlight/issues/new/choose)
 
