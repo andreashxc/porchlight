@@ -143,17 +143,17 @@ Check compatibility first. Interrupting a write can prevent startup.
 
 Turn PRESETS to choose an arrangement. Each one has its own tempo, chords, drum groove and guitar tone. While playing, the change lands at the next bar.
 
-| PRESETS | BPM | Meter | Sound |
-| --- | ---: | :---: | --- |
-| Urbana | 94 | 4/4 | Open, clean arpeggios; the second guitar answers in the gaps. |
-| Kansas City | 168 | 4/4 | Driven power chords, palm-muted verse strokes and a snare-led backbeat. |
-| Champaign | 142 | 7/8 | A 3+2+2 pulse with interlocking picked guitar and syncopated bass. |
-| Oak Park | 181 | 4/4 | Short, asymmetric guitar calls and abrupt gaps over a half-time verse snare. |
-| Seattle | 113 | 4/4 | Dark, sparse verse guitar opens into sustained power chords in the chorus. |
-| Austin | 78 | 6/8 | Slow, roomy arpeggios; the kit enters gradually. |
-| Milwaukee | 154 | 4/4 | Bright, crunchy guitar with a tight, partly palm-muted pulse. |
-| Denver | 101 | 4/4 | Spacious clean chords, soft drums and occasional triplet-like guitar replies. |
-| Westport | 129 | 4/4 | Darker overdrive, clipped guitar strokes and syncopated low end. |
-| Madison | 148 | 4/4 | A rising and falling lead, bass octave lifts and a steady backbeat. |
-| Chicago | 126 | 7/8 | Bright, low-drive guitar with room around an offset drum groove. |
-| Brooklyn | 161 | 4/4 | Heavy palm mutes and high drive; a half-time verse opens into fuller strumming. |
+| PRESETS | BPM | Meter | Sound | Musical reference |
+| --- | ---: | :---: | --- | --- |
+| Urbana | 94 | 4/4 | Two clean guitars trade open arpeggios, leaving space for each other. | American Football (first album) |
+| Kansas City | 168 | 4/4 | Palm-muted guitars, driven power chords and a punchy snare push the verse forward. | The Get Up Kids (Four Minute Mile) |
+| Champaign | 142 | 7/8 | A 3+2+2 pulse with interlocking picked guitar and syncopated bass. | Braid |
+| Oak Park | 181 | 4/4 | Short, asymmetric guitar calls and abrupt gaps over a half-time verse snare. | Cap’n Jazz |
+| Seattle | 113 | 4/4 | Dark, sparse verse guitar opens into sustained power chords in the chorus. | Sunny Day Real Estate |
+| Austin | 78 | 6/8 | Slow, roomy arpeggios; the kit enters gradually. | Mineral |
+| Milwaukee | 154 | 4/4 | Bright, crunchy guitar with a tight, partly palm-muted pulse. | The Promise Ring |
+| Denver | 101 | 4/4 | Spacious clean chords, soft drums and occasional triplet-like guitar replies. | Christie Front Drive |
+| Westport | 129 | 4/4 | Darker overdrive, clipped guitar strokes and syncopated low end. | Boys Life |
+| Madison | 148 | 4/4 | A rising and falling lead, bass octave lifts and a steady backbeat. | Rainer Maria |
+| Chicago | 126 | 7/8 | Bright, low-drive guitar with room around an offset drum groove. | Joan of Arc |
+| Brooklyn | 161 | 4/4 | Heavy palm mutes and high drive; a half-time verse opens into fuller strumming. | Texas Is the Reason |
