@@ -37,4 +37,4 @@ Lab 4 accepts v3–v8 slots and keeps the saved tempo. Legacy projects can retai
 
 Save new work to a free slot. Lab 4 writes v9. Lab 3 and earlier can show a v9 slot as empty. Leave that slot alone after a rollback. A full restore can replace newer songs.
 
-Host build, timing, slot and simulated update tests are separate from physical FM-1 testing. Installation and playback were confirmed on one B36014 FM-1 via M-Flasher. See [hardware validation](docs/HARDWARE-TESTS.md) for scope and open checks.
+Host build, timing, slot and simulated update tests are separate from physical FM-1 testing. Installation from Porchlight 0.5.5, rollback to stock V15, reinstallation from V15 and playback were confirmed on one B36014 FM-1 via M-Flasher. See [hardware validation](docs/HARDWARE-TESTS.md) for scope and open checks.

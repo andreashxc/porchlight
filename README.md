@@ -62,7 +62,7 @@ Your recorded notes, pinned riffs and part edits follow you between cities. Shor
 
 </details>
 
-> Experimental build. Installation and playback confirmed on one FM-1 (B36014); full hardware testing is pending. Back up before writing.
+> Experimental build. Installation, playback and a stock V15 round trip confirmed on one FM-1 (B36014); other hardware and Web MIDI testing are pending. Back up before writing.
 >
 > Lab 4 reads v3–v8 songs at the saved tempo. Track 5 now plays trumpet. Save to a free slot. New v9 songs can look empty in Lab 3 and earlier. Leave those slots untouched if you roll back.
 

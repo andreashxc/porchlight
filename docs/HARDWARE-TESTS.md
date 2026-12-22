@@ -9,9 +9,10 @@ Package: `FM-1_8973000603` · build `E5D35056`.
 - The complete 1 MiB flash backup was saved before writing; the firmware-only plan wrote 141 sectors. All written sectors were read back and verified. The settings region and bootloader were not written.
 - The owner confirmed normal playback and liked the sound on that physical unit.
 
-## Not yet confirmed
+- A second session tested Lab 4 → official stock V15 → Lab 4 on the same unit. Both firmware-only writes covered 143 sectors (0x04000–0x92FFF); M-Flasher read back and verified every written sector. Normal startup and audio were confirmed on V15 and on the reinstalled Lab 4.
+- The full backup read after booting V15 was byte-identical to the pre-rollback backup outside the firmware region, including bootloader, settings, pairing, sounds and device identity. Neither write targeted these areas. Stock V15 was returned to USB download mode using M-Flasher's **DOWNLOAD MODE** button.
 
-- Direct upgrade V15 → Lab 4 and Lab 4 → factory V15 on hardware.
+## Not yet confirmed
 - Save/recall after power-off on this release, and compatibility of specific existing songs on the physical unit.
 - Other flash variant, Web MIDI/Hub installation, and sustained analog output measurements. Offline simulations cover both flash variants but do not establish these on-device results.
 
