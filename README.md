@@ -1,205 +1,318 @@
-[![Watch the 40-second Porchlight demo: Urbana, Kansas City, and Oak Park](https://porchlight.manuilov.com/watch/preview.jpg)](https://porchlight.manuilov.com/watch/)
-
-[Watch the 40-second demo](https://porchlight.manuilov.com/watch/)
-
-[Play Porchlight in your browser](https://porchlight.manuilov.com/) · [Feedback and feature ideas](https://github.com/andreashxc/porchlight/issues/new/choose)
+# porchlight
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-*Porchlight 0.5.3 RC1*
+[![Porchlight · Urbana / Kansas City / Berwyn / Oak Park](docs/preview.jpg)](https://porchlight.manuilov.com/watch/)
+
+[Play in your browser](https://porchlight.manuilov.com/) · [Watch 40 seconds](https://porchlight.manuilov.com/watch/) · [Lab 4 release](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
+
+**0.6.3 Lab 4** · Experimental · FM-1_8973000603 · E5D35056
+
+[The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) · [Release notes](CHANGELOG.md) · [Hardware validation](docs/HARDWARE-TESTS.md) · [Build](source/BUILD.md) · [Listening references](docs/References.csv) · [Audio credits](source/CREDITS.md) · [Sources and notices](source/SOURCE.md) · [License](LICENSE)
 
 <a name="en"></a>
 
-# Porchlight for M-VAVE FM-1
+## English · 16 cities, 64 arrangements
 
-Porchlight is alternative firmware for playing and writing Midwest emo on the M-VAVE FM-1. Start a riff and listen to two guitars trade phrases over bass and drums. Switch parts as you play, record a melody and turn a verse and a chorus into a song.
+Porchlight turns the M-VAVE FM-1 into a Midwest emo band. Start with two guitars, bass and drums. Bring in trumpet, brushes, vibraphone and strings as you play.
 
-**First jam.** Start with Urbana in Easy at low volume. Press lower key 1. After two bars, press SEL once to select Gtr 2, then upper key 3 for Pick. Listen for the second guitar in the gaps between lead phrases. Press PLAY/STOP to stop.
+[FM-1 ↗](https://porchlight.manuilov.com/?lang=en) · [Player’s guide](docs/Porchlight-en.md) · [PDF · A5](docs/Porchlight-en.pdf) · [PDF · A4 / 2-up](docs/Porchlight-en-2up.pdf) · [0.6.3 Lab 4](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)
 
-[Website](https://porchlight.manuilov.com/?lang=en) · [Player’s guide · PDF](docs/Porchlight-en.pdf) · [Editable Markdown](docs/Porchlight-en.md)
+### First jam
 
-<details open>
-<summary>The 12 presets</summary>
+Turn MASTER down. Count the 16 lower keys and 11 upper keys separately from the left. Start with a fresh song.
 
-Turn PRESETS to choose an arrangement. Each one has its own tempo, chords, drum groove and guitar tone. While playing, the change lands at the next bar.
+1. Press HOME. Use PRESETS to find Urbana, bank A. Press PLAY/STOP. Listen for the two guitars in 6/8 at 70 BPM.
+2. Tap OCT + once. The filled card is playing. The underlined B starts at the next bar. Give the trumpet two bars.
+3. Press lower 1 to take over the lead with a riff. HOME brings the original line back. PLAY/STOP stops the band.
+
+For a single track, open FX, ENV or LFO. Select it with SEL and turn ALGORITHM. In Part, use K1 to choose the track. Variants affect generated notes in both sections. Recorded steps take priority.
+
+From HOME, hold EDIT for just over half a second until Song appears. Count along the lower row. The active choice lights up and the other options glow dimly. 9 loops Verse. 10 loops Chorus. 11 restarts the Auto chain. 12 adds a fill. Song A/B means Verse/Chorus. OCT A–D picks arrangements independently.
+
+**Four new cities** · 13 Berwyn · Owen  /  14 Logan Square · Into It. Over It.  /  15 Wicker Park · Owls  /  16 Elgin · Tuesday
+
+Each city has four arrangements. Kansas City now runs at 113 BPM, Champaign at 107 and Oak Park at 108. Changing tempo across 126 BPM keeps a fresh riff the same number of bars.
+
+<details>
+<summary>16 cities, 64 arrangements</summary>
+
+PRESETS selects a city and returns to A at its own tempo. A change during playback lands at the next bar. BPM counts quarter notes. In 6/8 and 3/4 there are 12 steps, in 7/8 there are 14, in 4/4 there are 16.
 
 | PRESETS | BPM | Meter | Sound | Musical reference |
 | --- | ---: | :---: | --- | --- |
-| Urbana | 94 | 4/4 | Two clean guitars trade open arpeggios, leaving space for each other. | American Football (first album) |
-| Kansas City | 168 | 4/4 | Palm-muted guitars, driven power chords and a punchy snare push the verse forward. | The Get Up Kids (Four Minute Mile) |
-| Champaign | 142 | 7/8 | A 3+2+2 pulse with interlocking picked guitar and syncopated bass. | Braid |
-| Oak Park | 181 | 4/4 | Short, asymmetric guitar calls and abrupt gaps over a half-time verse snare. | Cap’n Jazz |
-| Seattle | 113 | 4/4 | Dark, sparse verse guitar opens into sustained power chords in the chorus. | Sunny Day Real Estate |
-| Austin | 78 | 6/8 | Slow, roomy arpeggios; the kit enters gradually. | Mineral |
-| Milwaukee | 154 | 4/4 | Bright, crunchy guitar with a tight, partly palm-muted pulse. | The Promise Ring |
-| Denver | 101 | 4/4 | Spacious clean chords, soft drums and occasional triplet-like guitar replies. | Christie Front Drive |
-| Westport | 129 | 4/4 | Darker overdrive, clipped guitar strokes and syncopated low end. | Boys Life |
-| Madison | 148 | 4/4 | A rising and falling lead, bass octave lifts and a steady backbeat. | Rainer Maria |
-| Chicago | 126 | 7/8 | Bright, low-drive guitar with room around an offset drum groove. | Joan of Arc |
-| Brooklyn | 161 | 4/4 | Heavy palm mutes and high drive; a half-time verse opens into fuller strumming. | Texas Is the Reason |
+| 01 Urbana | 70 | 6/8 | Two clean guitars trade notes over ringing open strings. Try the trumpet in B. | American Football |
+| 02 Kansas City | 113 | 4/4 | Muted downstrokes give way to open chords. The second guitar leaves room for the lead. | The Get Up Kids |
+| 03 Champaign | 107 | 7/8 | Count 3 + 2 + 2. Listen for the bass between picked guitar notes. | Braid |
+| 04 Oak Park | 108 | 4/4 | Short, jagged guitar lines stop together. Switch to D for a trumpet reply. | Cap'n Jazz |
+| 05 Seattle | 113 | 4/4 | A sparse verse opens into sustained chords and a stronger snare. | Sunny Day Real Estate |
+| 06 Austin | 78 | 6/8 | Give the arpeggios a few bars. The drums come in gradually. | Mineral |
+| 07 Milwaukee | 76 | 4/4 | Tap a slow pulse under the bright eighth-note guitar strokes. | The Promise Ring |
+| 08 Denver | 101 | 4/4 | Clean chords hang in the room over soft drums. | Christie Front Drive |
+| 09 Westport | 113 | 4/4 | Dark, clipped chords leave gaps for a syncopated bass line. | Boys Life |
+| 10 Madison | 92 | 4/4 | The bass jumps an octave under a rising and falling melody. | Rainer Maria |
+| 11 Chicago | 85 | 7/8 | Listen for the space between bright guitar accents and the hi-hat. | Joan of Arc |
+| 12 Brooklyn | 93 | 4/4 | Low power chords ring out over a steady backbeat. | Texas Is the Reason |
+| 13 Berwyn | 88 | 3/4 | A thumb-picked waltz. In A, the bass and light percussion wait for the chorus. | Owen |
+| 14 Logan Square | 110 | 4/4 | Try C. The bass and second guitar take turns playing off the beat. | Into It. Over It. |
+| 15 Wicker Park | 101 | 7/8 | Angular guitar lines cross the kick drum in a seven-beat cycle. | Owls |
+| 16 Elgin | 94 | 4/4 | Short pickups push the melody forward while the bass holds the beat. | Tuesday |
+
+Your recorded notes, pinned riffs and part edits follow you between cities. Shorter grids can hide later steps. Urbana retains a 16-step grid if it finds recordings on steps 13–16.
 
 </details>
 
-**Release candidate 0.5.3 RC1 · 9AD63BC2**
+> Experimental build. Installation and playback confirmed on one FM-1 (B36014); full hardware testing is pending. Back up before writing.
+>
+> Lab 4 reads v3–v8 songs at the saved tempo. Track 5 now plays trumpet. Save to a free slot. New v9 songs can look empty in Lab 3 and earlier. Leave those slots untouched if you roll back.
 
-On 19 December at 21:45 CET, this build was written to one FM-1 with B36014 flash. A full backup was made. All 138 sectors matched on readback. The stock bootloader and settings area were left untouched. Check compatibility and back up your unit before updating. See page 4 of the guide.
+[English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-On 20 December 2026, we used M‑Flasher to roll the same unit back to factory V15, checked playback, and reinstalled Porchlight 0.5.3 RC1. Startup and playback were confirmed on this unit. Song retention after power-off, other hardware revisions, and installation through The Firmware Hub’s Web MIDI installer were not tested in this check.
+---
 
 <a name="ru"></a>
 
-## Porchlight для M-VAVE FM-1
+## Русский · 16 городов, 64 аранжировки
 
-Porchlight — альтернативная прошивка для M-VAVE FM-1 в духе мидвест-эмо. Сыграйте рифф и послушайте, как две гитары перекликаются под бас и ударные. Меняйте партии на ходу, запишите свою мелодию и соберите песню из куплетов и припевов.
+Porchlight превращает M-VAVE FM-1 в мидвест-эмо группу. Начните с двух гитар, баса и ударных. Добавьте трубу, щётки, вибрафон или струнные.
 
-**Первый джем.** Убавьте громкость и начните с Urbana в режиме Easy. Нажмите нижнюю клавишу 1. Через два такта нажмите SEL один раз, чтобы выбрать Gtr 2, затем верхнюю 3 (Pick). Послушайте, как вторая гитара заполняет паузы первой. Для остановки нажмите PLAY/STOP.
+[FM-1 ↗](https://porchlight.manuilov.com/?lang=ru) · [Руководство](docs/Porchlight-ru.md) · [PDF · A5](docs/Porchlight-ru.pdf) · [PDF · A4 / 2-up](docs/Porchlight-ru-2up.pdf) · [0.6.3 Lab 4](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)
 
-[Сайт](https://porchlight.manuilov.com/?lang=ru) · [Руководство · PDF](docs/Porchlight-ru.pdf) · [Редактируемый Markdown](docs/Porchlight-ru.md) · [Видео из эмулятора](docs/preview.mp4)
+### Первый джем
+
+Убавьте MASTER. Считайте клавиши слева направо отдельно в каждом ряду. Внизу 16 клавиш, вверху 11. Начните с чистой песни.
+
+1. Нажмите HOME. Ручкой PRESETS выберите Urbana, банк A. Нажмите PLAY/STOP. Две гитары играют в размере 6/8 при 70 BPM.
+2. Нажмите OCT + один раз. Заливка отмечает текущий банк. Подчёркнутый B вступит со следующего такта. Дайте трубе два такта.
+3. Нажмите нижнюю 1. Теперь ведущую партию играет ваш рифф. HOME вернёт исходную мелодию. PLAY/STOP остановит группу.
+
+Для одной дорожки откройте FX, ENV или LFO, выберите её кнопкой SEL и поверните ALGORITHM. На странице Part дорожку выбирает K1. Вариация действует на автоматические партии в обеих частях. Записанные шаги имеют приоритет.
+
+Нажмите HOME и держите EDIT чуть дольше полусекунды до надписи Song. Считайте клавиши в нижнем ряду. Выбранная горит ярко, остальные доступные варианты подсвечены слабее. 9 зацикливает куплет, 10 припев, 11 запускает цепочку Auto сначала, 12 добавляет сбивку. A/B в Song обозначают куплет и припев. Банки OCT A–D выбираются независимо.
+
+**Четыре новых города** · 13 Berwyn · Owen  /  14 Logan Square · Into It. Over It.  /  15 Wicker Park · Owls  /  16 Elgin · Tuesday
+
+В каждом городе четыре аранжировки. У Kansas City теперь 113 BPM, у Champaign 107, у Oak Park 108. В новой песне длина риффа в тактах сохраняется при переходе через 126 BPM.
 
 <details>
-<summary>12 пресетов</summary>
+<summary>16 городов, 64 аранжировки</summary>
 
-Ручка PRESETS меняет аранжировку. У каждой свой темп, аккорды, рисунок ударных и тембр гитар. Если музыка уже играет, смена произойдёт на следующем такте.
+PRESETS выбирает город и его темп, возвращая банк A. Во время игры смена произойдёт со следующего такта. BPM считаются четвертями. В такте 6/8 и 3/4 по 12 шагов, в 7/8 их 14, в 4/4 их 16.
 
 | PRESETS | BPM | Размер | Характер звука | Музыкальный ориентир |
 | --- | ---: | :---: | --- | --- |
-| Urbana | 94 | 4/4 | Две чистые гитары перекликаются открытыми арпеджио, оставляя друг другу место. | American Football (дебютный альбом) |
-| Kansas City | 168 | 4/4 | В куплете приглушённые гитары, пауэр-аккорды с перегрузом и упругий малый гонят музыку вперёд. | The Get Up Kids (Four Minute Mile) |
-| Champaign | 142 | 7/8 | Пульс 3+2+2. Гитарный перебор переплетается с синкопированным басом. | Braid |
-| Oak Park | 181 | 4/4 | Короткие асимметричные реплики и резкие паузы. Малый в куплете звучит в полутемпе. | Cap’n Jazz |
-| Seattle | 113 | 4/4 | Редкая, тёмная гитара в куплете. В припеве раскрываются протяжные пауэр-аккорды. | Sunny Day Real Estate |
-| Austin | 78 | 6/8 | Медленные арпеджио с длинными хвостами. Ударные вступают постепенно. | Mineral |
-| Milwaukee | 154 | 4/4 | Яркая хрустящая гитара и плотный пульс с приглушёнными ударами. | The Promise Ring |
-| Denver | 101 | 4/4 | Просторные чистые аккорды, мягкие ударные и короткие ответы гитары триолями. | Christie Front Drive |
-| Westport | 129 | 4/4 | Тёмный перегруз, короткие удары по струнам и синкопы в басу. | Boys Life |
-| Madison | 148 | 4/4 | Восходящие и нисходящие фразы соло, скачки баса на октаву и ровный бэкбит. | Rainer Maria |
-| Chicago | 126 | 7/8 | Яркая гитара почти без перегруза и разреженный рисунок ударных со смещёнными акцентами. | Joan of Arc |
-| Brooklyn | 161 | 4/4 | Сильный перегруз и глушение струн. Из куплета в полутемпе вырастает плотный гитарный бой. | Texas Is the Reason |
+| 01 Urbana | 70 | 6/8 | Две чистые гитары перекликаются на фоне открытых струн. В B вступает труба. | American Football |
+| 02 Kansas City | 113 | 4/4 | За глушёными ударами раскрываются аккорды. Вторая гитара оставляет место мелодии. | The Get Up Kids |
+| 03 Champaign | 107 | 7/8 | Считай 3 + 2 + 2. Между нотами перебора слышны синкопы баса. | Braid |
+| 04 Oak Park | 108 | 4/4 | Рваные гитарные фразы обрываются вместе. В D им отвечает труба. | Cap'n Jazz |
+| 05 Seattle | 113 | 4/4 | В куплете много воздуха. В припеве тянутся аккорды и чаще звучит малый. | Sunny Day Real Estate |
+| 06 Austin | 78 | 6/8 | Дай перебору прозвучать несколько тактов. Ударные вступят постепенно. | Mineral |
+| 07 Milwaukee | 76 | 4/4 | Отбивай крупную долю. Сверху гитара легко играет восьмыми. | The Promise Ring |
+| 08 Denver | 101 | 4/4 | Чистые аккорды долго звучат поверх мягких ударных. | Christie Front Drive |
+| 09 Westport | 113 | 4/4 | Тёмные отрывистые аккорды оставляют паузы для баса. | Boys Life |
+| 10 Madison | 92 | 4/4 | Под волнообразной мелодией бас прыгает на октаву. | Rainer Maria |
+| 11 Chicago | 85 | 7/8 | Слушай паузы между акцентами светлой гитары и хай-хэта. | Joan of Arc |
+| 12 Brooklyn | 93 | 4/4 | Низкие квинты тянутся поверх ровного бэкбита. | Texas Is the Reason |
+| 13 Berwyn | 88 | 3/4 | Вальс с басом под большим пальцем. В A бас-гитара и перкуссия вступают в припеве. | Owen |
+| 14 Logan Square | 110 | 4/4 | Попробуй C. Бас и вторая гитара по очереди играют синкопы. | Into It. Over It. |
+| 15 Wicker Park | 101 | 7/8 | Ломаные гитарные фразы пересекаются с бочкой в цикле из семи восьмых. | Owls |
+| 16 Elgin | 94 | 4/4 | Короткие затакты подталкивают мелодию. Бас держит пульс. | Tuesday |
+
+Записанные ноты, закреплённые риффы и правки партий переходят в другой город. На короткой сетке последние шаги могут не звучать. Urbana сохранит 16 шагов при наличии записей на шагах 13–16.
 
 </details>
 
-**Релиз-кандидат 0.5.3 RC1 · 9AD63BC2**
+> Экспериментальная сборка. Установка и звук подтверждены на одном FM-1 (B36014); полная проверка ещё не закончена. Сделайте резервную копию.
+>
+> Lab 4 читает песни v3–v8 с сохранённым темпом. На дорожке 5 теперь звучит труба. Сохраните песню в свободный слот. В Lab 3 и более ранних версиях новые песни v9 могут выглядеть как пустые слоты. При откате оставьте их нетронутыми.
 
-19 декабря в 21:45 CET сборку записали на один FM-1 с памятью B36014. Сделали полную резервную копию. При обратном чтении все 138 секторов совпали. Штатный загрузчик и область настроек не меняли. Перед обновлением проверьте совместимость и сделайте резервную копию своего FM-1. Подробности на странице 4.
+[English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-20 декабря 2026 года на том же FM‑1 через M‑Flasher вернули заводскую V15, проверили звук и снова установили Porchlight 0.5.3 RC1. Запуск и звук на этом устройстве подтверждены. Сохранность песен после выключения, другие ревизии и установку через Web MIDI в The Firmware Hub в этой проверке не тестировали.
+---
 
 <a name="zh-cn"></a>
 
-## 适用于 M-VAVE FM-1 的 Porchlight
+## 简体中文 · 16 座城市，64 种编曲
 
-Porchlight 是一款用于 M-VAVE FM-1 的第三方固件，适合演奏和创作 Midwest Emo 风格的音乐。弹一段 Riff，听两把吉他在贝斯和鼓的节奏中互相呼应。你可以边演奏边切换声部，录下自己的旋律，再把主歌和副歌串成一首歌。
+Porchlight 让 M-VAVE FM-1 成为一支中西部情绪摇滚乐队。从两把吉他、贝斯和鼓开始，再加入小号、鼓刷、颤音琴和弦乐。
 
-**第一次即兴演奏**　调低音量，从 Urbana 的 Easy 模式开始。按下排第 1 键。两小节后按一次 SEL 选中 Gtr 2，再按上排第 3 键选择 Pick。听听第二把吉他如何填补主音吉他留下的空隙。按 PLAY/STOP 停止。
+[FM-1 ↗](https://porchlight.manuilov.com/?lang=zh-cn) · [演奏指南](docs/Porchlight-zh-cn.md) · [PDF · A5](docs/Porchlight-zh-cn.pdf) · [PDF · A4 / 2-up](docs/Porchlight-zh-cn-2up.pdf) · [0.6.3 Lab 4](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)
 
-[网站](https://porchlight.manuilov.com/?lang=zh-cn) · [演奏指南 · PDF](docs/Porchlight-zh-cn.pdf) · [可编辑的 Markdown](docs/Porchlight-zh-cn.md) · [模拟器界面预览](docs/preview.mp4)
+### 第一次合奏
+
+调低 MASTER。上下两排分别从左向右数。下排 16 个键，上排 11 个键。请从一首空白歌曲开始。
+
+1. 按 HOME。用 PRESETS 选择 Urbana 的 A 组。按 PLAY/STOP，听两把吉他以 70 BPM 奏出 6/8 拍。
+2. 按一次 OCT +。实心卡片表示当前组。带下划线的 B 在下一小节开始。听两小节，留意小号。
+3. 按下排 1，用乐句接替主旋律。按 HOME 恢复原旋律。按 PLAY/STOP 停止乐队。
+
+要改变单轨，进入 FX、ENV 或 LFO，用 SEL 选轨并转动 ALGORITHM。在 Part 页用 K1 选轨。变奏作用于两段的自动声部。录制的步进优先。
+
+按 HOME，长按 EDIT 略超过半秒，看到 Song 后松开。数下排键。已选项高亮，其他选项微亮。 9 循环主歌，10 循环副歌，11 从头播放 Auto 编排，12 加花。Song 的 A/B 是主歌与副歌，和 OCT 的 A–D 分开选择。
+
+**四座新城市** · 13 Berwyn · Owen  /  14 Logan Square · Into It. Over It.  /  15 Wicker Park · Owls  /  16 Elgin · Tuesday
+
+每座城市有四种编曲。Kansas City 为 113 BPM，Champaign 为 107，Oak Park 为 108。新歌曲的速度跨过 126 BPM 时，乐句小节数不变。
 
 <details>
-<summary>12 种预设</summary>
+<summary>16 座城市，64 种编曲</summary>
 
-转动 PRESETS 旋钮选择编曲。每种编曲都有自己的速度、和弦、鼓点和吉他音色。播放中切换时，新编曲从下一小节开始。
+PRESETS 选择城市并回到 A 组及其预设速度。播放中在下一小节切换。BPM 以四分音符计。6/8 和 3/4 每小节 12 步，7/8 为 14 步，4/4 为 16 步。
 
 | PRESETS | BPM | 拍号 | 声音特点 | 音乐参考 |
 | --- | ---: | :---: | --- | --- |
-| Urbana | 94 | 4/4 | 两把清音吉他交替弹奏开放式琶音，为彼此留出空间。 | American Football（首张专辑） |
-| Kansas City | 168 | 4/4 | 掌根闷音、过载强力和弦和有力的小军鼓推动主歌向前。 | The Get Up Kids (Four Minute Mile) |
-| Champaign | 142 | 7/8 | 3+2+2 的节拍，吉他分解和弦与切分贝斯交错。 | Braid |
-| Oak Park | 181 | 4/4 | 简短而不对称的吉他乐句留出突兀的停顿，主歌小军鼓为半拍感。 | Cap’n Jazz |
-| Seattle | 113 | 4/4 | 主歌吉他低沉而疏朗，副歌展开为延音强力和弦。 | Sunny Day Real Estate |
-| Austin | 78 | 6/8 | 缓慢而宽阔的琶音，鼓组逐渐加入。 | Mineral |
-| Milwaukee | 154 | 4/4 | 明亮微脏的吉他，乐句紧凑，部分音使用掌根闷音。 | The Promise Ring |
-| Denver | 101 | 4/4 | 开阔的清音和弦、轻柔的鼓和偶尔出现的三连音式吉他回应。 | Christie Front Drive |
-| Westport | 129 | 4/4 | 偏暗的过载音色、短促的扫弦与切分贝斯。 | Boys Life |
-| Madison | 148 | 4/4 | 主音旋律起伏，贝斯跳升八度，小军鼓反拍稳定。 | Rainer Maria |
-| Chicago | 126 | 7/8 | 明亮的低增益吉他，鼓点错开并留出空间。 | Joan of Arc |
-| Brooklyn | 161 | 4/4 | 重度掌根闷音与高增益；主歌为半拍感，副歌扫弦更饱满。 | Texas Is the Reason |
+| 01 Urbana | 70 | 6/8 | 两把清音吉他在空弦余音中交替。切到 B 听小号。 | American Football |
+| 02 Kansas City | 113 | 4/4 | 闷音下扫接上敞亮的和弦，第二把吉他给主旋律留出空间。 | The Get Up Kids |
+| 03 Champaign | 107 | 7/8 | 按 3 + 2 + 2 数拍，听吉他分解和弦间的切分贝斯。 | Braid |
+| 04 Oak Park | 108 | 4/4 | 两把吉他的短句同时收住。切到 D 听小号回应。 | Cap'n Jazz |
+| 05 Seattle | 113 | 4/4 | 主歌留白，副歌拉长和弦，军鼓更密。 | Sunny Day Real Estate |
+| 06 Austin | 78 | 6/8 | 让琶音先走几小节，鼓会逐渐加入。 | Mineral |
+| 07 Milwaukee | 76 | 4/4 | 跟着慢拍打拍子，吉他在上面轻快地扫出八分音符。 | The Promise Ring |
+| 08 Denver | 101 | 4/4 | 清音和弦在轻柔的鼓声上方延展。 | Christie Front Drive |
+| 09 Westport | 113 | 4/4 | 偏暗的短和弦给切分贝斯留出空隙。 | Boys Life |
+| 10 Madison | 92 | 4/4 | 旋律起伏，贝斯跳高八度。 | Rainer Maria |
+| 11 Chicago | 85 | 7/8 | 留意明亮吉他重音与踩镲之间的空隙。 | Joan of Arc |
+| 12 Brooklyn | 93 | 4/4 | 低音强力和弦在稳定的反拍上延展。 | Texas Is the Reason |
+| 13 Berwyn | 88 | 3/4 | 拇指拨低音的圆舞曲。A 中贝斯和轻打击乐到副歌才进入。 | Owen |
+| 14 Logan Square | 110 | 4/4 | 试试 C，贝斯和第二把吉他交替弹奏切分音。 | Into It. Over It. |
+| 15 Wicker Park | 101 | 7/8 | 棱角分明的吉他乐句与底鼓在七个八分音符中交错。 | Owls |
+| 16 Elgin | 94 | 4/4 | 短促的弱起推动旋律，贝斯稳住节拍。 | Tuesday |
+
+换城市会保留录音、固定乐句和声部修改。短网格可能无法播放末尾几步。第 13–16 步有录音时，Urbana 保留 16 步。
 
 </details>
 
-**候选发行版 0.5.3 RC1 · 9AD63BC2**
+> 实验版本。已在一台 FM-1（B36014）上验证安装与播放，完整实机测试尚未完成。写入前请完整备份。
+>
+> Lab 4 可按已存速度读取 v3–v8 乐曲。第 5 轨改用小号。请另存到空槽。Lab 3 和更早版本可能将 v9 乐曲显示为空槽。回退时请勿覆盖这些槽。
 
-12 月 19 日 21:45（CET），此版本已写入一台使用 B36014 闪存的 FM-1。已完成完整备份，回读的 138 个扇区均与写入内容一致。原厂引导程序和设置区均未写入。请先核对兼容性并备份自己的设备，详见指南第 4 页。
+[English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-2026 年 12 月 20 日，我们通过 M‑Flasher 将同一台设备回退到原厂 V15，确认能正常发声后重新安装了 Porchlight 0.5.3 RC1。已在该设备上确认启动和发声。本次未测试断电后歌曲是否保留、其他硬件版本或通过 The Firmware Hub 的 Web MIDI 安装。
+---
 
 <a name="ko"></a>
 
-## M-VAVE FM-1용 Porchlight
+## 한국어 · 도시 16곳, 편곡 64개
 
-Porchlight는 M-VAVE FM-1으로 미드웨스트 이모를 연주하고 작곡할 수 있는 대체 펌웨어입니다. 리프를 연주하며 베이스와 드럼 위에서 두 기타가 주고받는 프레이즈를 들어 보세요. 연주 중에 파트를 바꾸고 멜로디를 녹음한 뒤 벌스와 코러스를 이어 한 곡을 만들 수 있습니다.
+Porchlight는 M-VAVE FM-1을 미드웨스트 이모 밴드로 바꿉니다. 기타 두 대와 베이스, 드럼으로 시작해 트럼펫과 브러시, 비브라폰과 현악기를 더해 보세요.
 
-**첫 잼 세션**　음량을 낮추고 Urbana의 Easy 모드에서 아래 줄 1번 건반을 누릅니다. 두 마디 뒤 SEL을 한 번 눌러 Gtr 2를 선택하고 위 줄 3번(Pick)을 누릅니다. 리드 기타가 쉬는 사이에 두 번째 기타가 어떻게 답하는지 들어 보세요. PLAY/STOP으로 멈춥니다.
+[FM-1 ↗](https://porchlight.manuilov.com/?lang=ko) · [연주 안내서](docs/Porchlight-ko.md) · [PDF · A5](docs/Porchlight-ko.pdf) · [PDF · A4 / 2-up](docs/Porchlight-ko-2up.pdf) · [0.6.3 Lab 4](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)
 
-[웹사이트](https://porchlight.manuilov.com/?lang=ko) · [연주 가이드 · PDF](docs/Porchlight-ko.pdf) · [편집용 Markdown](docs/Porchlight-ko.md) · [에뮬레이터 화면 미리 보기](docs/preview.mp4)
+### 첫 합주
+
+MASTER를 낮추세요. 아래 16개, 위 11개 건반을 각 줄의 왼쪽부터 셉니다. 새 곡에서 시작하세요.
+
+1. HOME을 누르고 PRESETS로 Urbana의 A 뱅크를 고르세요. PLAY/STOP을 누르면 기타 두 대가 70 BPM, 6/8박자로 연주합니다.
+2. OCT +를 한 번 누르세요. 채워진 카드가 현재 뱅크입니다. 밑줄 친 B는 다음 마디에 시작합니다. 두 마디 동안 트럼펫을 들어 보세요.
+3. 아래 1번으로 리프를 연주하세요. HOME을 누르면 원래 멜로디로 돌아갑니다. PLAY/STOP으로 멈춥니다.
+
+한 트랙만 바꾸려면 FX, ENV 또는 LFO에서 SEL로 선택한 뒤 ALGORITHM을 돌립니다. Part에서는 K1으로 트랙을 고릅니다. 양쪽 구간의 자동 연주에 적용되며 녹음한 스텝이 우선합니다.
+
+HOME을 누른 뒤 Song이 보일 때까지 EDIT를 0.5초 조금 넘게 누르세요. 아래 건반을 셉니다. 선택한 키는 밝게, 나머지 선택지는 희미하게 빛납니다. 9는 벌스 반복, 10은 후렴 반복, 11은 Auto 처음부터, 12는 필인입니다. Song의 A/B는 벌스와 후렴을 뜻하며 OCT 뱅크 A–D와 별개입니다.
+
+**새로 추가된 도시 네 곳** · 13 Berwyn · Owen  /  14 Logan Square · Into It. Over It.  /  15 Wicker Park · Owls  /  16 Elgin · Tuesday
+
+도시마다 편곡이 네 개입니다. Kansas City는 113 BPM, Champaign은 107, Oak Park는 108입니다. 새 곡에서는 126 BPM을 지나도 리프 마디 수가 유지됩니다.
 
 <details>
-<summary>12가지 프리셋</summary>
+<summary>도시 16곳, 편곡 64개</summary>
 
-PRESETS 노브를 돌려 편곡을 고릅니다. 각 편곡은 템포, 코드, 드럼 패턴, 기타 톤이 다릅니다. 연주 중에는 다음 마디부터 바뀝니다.
+PRESETS로 도시를 고르면 기본 템포와 A 뱅크로 돌아갑니다. 연주 중에는 다음 마디에 바뀝니다. BPM은 4분음표 기준입니다. 6/8과 3/4는 12스텝, 7/8은 14스텝, 4/4는 16스텝입니다.
 
 | PRESETS | BPM | 박자 | 사운드 | 음악적 레퍼런스 |
 | --- | ---: | :---: | --- | --- |
-| Urbana | 94 | 4/4 | 두 클린 기타가 서로 공간을 내주며 오픈 보이싱 아르페지오를 주고받습니다. | American Football (첫 앨범) |
-| Kansas City | 168 | 4/4 | 팜 뮤트 기타, 드라이브가 걸린 파워 코드, 힘 있는 스네어가 벌스를 밀고 나갑니다. | The Get Up Kids (Four Minute Mile) |
-| Champaign | 142 | 7/8 | 3+2+2 펄스에 피킹 기타와 당김음 베이스가 맞물립니다. | Braid |
-| Oak Park | 181 | 4/4 | 짧고 비대칭적인 기타 프레이즈와 급작스러운 쉼, 벌스의 하프타임 스네어. | Cap’n Jazz |
-| Seattle | 113 | 4/4 | 어둡고 성긴 벌스 기타가 코러스에서 길게 울리는 파워 코드로 펼쳐집니다. | Sunny Day Real Estate |
-| Austin | 78 | 6/8 | 느리고 공간감 있는 아르페지오에 드럼이 서서히 들어옵니다. | Mineral |
-| Milwaukee | 154 | 4/4 | 밝고 거친 기타 톤, 부분적으로 팜 뮤트한 단단한 펄스. | The Promise Ring |
-| Denver | 101 | 4/4 | 공간감 있는 클린 코드와 부드러운 드럼, 간간이 셋잇단음표처럼 응답하는 기타. | Christie Front Drive |
-| Westport | 129 | 4/4 | 어두운 오버드라이브와 짧게 끊는 스트로크, 당김음 베이스. | Boys Life |
-| Madison | 148 | 4/4 | 오르내리는 리드, 옥타브를 뛰는 베이스, 일정한 백비트. | Rainer Maria |
-| Chicago | 126 | 7/8 | 게인이 낮고 밝은 기타, 엇갈린 드럼 악센트 사이의 넉넉한 공간. | Joan of Arc |
-| Brooklyn | 161 | 4/4 | 강한 팜 뮤트와 높은 드라이브. 하프타임 벌스에서 풍성한 스트럼으로 전환됩니다. | Texas Is the Reason |
+| 01 Urbana | 70 | 6/8 | 두 기타가 개방현의 울림 위로 맑은 음을 주고받습니다. B에서는 트럼펫이 더해집니다. | American Football |
+| 02 Kansas City | 113 | 4/4 | 팜 뮤트 다음에 시원한 코드가 울립니다. 두 번째 기타가 멜로디에 자리를 내줍니다. | The Get Up Kids |
+| 03 Champaign | 107 | 7/8 | 3 + 2 + 2로 세어 보세요. 기타 음 사이에 베이스가 엇박으로 들어옵니다. | Braid |
+| 04 Oak Park | 108 | 4/4 | 짧고 거친 기타 프레이즈가 동시에 멈춥니다. D에서는 트럼펫이 답합니다. | Cap'n Jazz |
+| 05 Seattle | 113 | 4/4 | 여백이 많은 벌스에서 긴 코드와 힘찬 스네어가 있는 코러스로 넘어갑니다. | Sunny Day Real Estate |
+| 06 Austin | 78 | 6/8 | 아르페지오를 몇 마디 들어 보세요. 드럼이 서서히 들어옵니다. | Mineral |
+| 07 Milwaukee | 76 | 4/4 | 느린 박자 위로 밝은 기타가 8분음표를 연주합니다. | The Promise Ring |
+| 08 Denver | 101 | 4/4 | 부드러운 드럼 위로 맑은 코드가 길게 울립니다. | Christie Front Drive |
+| 09 Westport | 113 | 4/4 | 짧고 어두운 코드 사이에 베이스가 엇박으로 들어옵니다. | Boys Life |
+| 10 Madison | 92 | 4/4 | 오르내리는 멜로디 아래에서 베이스가 한 옥타브 도약합니다. | Rainer Maria |
+| 11 Chicago | 85 | 7/8 | 밝은 기타의 강세와 하이햇 사이의 쉼을 들어 보세요. | Joan of Arc |
+| 12 Brooklyn | 93 | 4/4 | 일정한 백비트 위로 낮은 파워 코드가 울립니다. | Texas Is the Reason |
+| 13 Berwyn | 88 | 3/4 | 엄지로 저음을 짚는 왈츠입니다. A에서는 코러스에 베이스와 가벼운 타악기가 들어옵니다. | Owen |
+| 14 Logan Square | 110 | 4/4 | C에서 베이스와 두 번째 기타가 엇박을 주고받습니다. | Into It. Over It. |
+| 15 Wicker Park | 101 | 7/8 | 일곱 개의 8분음표 안에서 각진 기타 선율과 킥이 엇갈립니다. | Owls |
+| 16 Elgin | 94 | 4/4 | 짧은 못갖춘마디가 멜로디를 이끌고 베이스가 박을 잡습니다. | Tuesday |
+
+녹음한 음, 고정한 리프와 파트 편집은 도시를 바꿔도 남습니다. 짧은 그리드에서는 뒷부분이 들리지 않을 수 있습니다. 13–16스텝에 녹음이 있다면 Urbana가 16스텝을 유지합니다.
 
 </details>
 
-**릴리스 후보 0.5.3 RC1 · 9AD63BC2**
+> 실험 버전입니다. FM-1 한 대(B36014)에서 설치 및 재생을 확인했으며 전체 검증은 아직 진행 중입니다. 먼저 전체를 백업하세요.
+>
+> Lab 4는 v3–v8 곡을 저장된 템포로 읽습니다. 5번 트랙은 트럼펫입니다. 빈 슬롯에 저장하세요. Lab 3 이하에서는 v9 곡이 빈 슬롯처럼 보일 수 있습니다. 이전 버전에서 덮어쓰지 마세요.
 
-12월 19일 21:45 CET에 B36014 플래시가 달린 FM-1 한 대에 이 빌드를 기록했습니다. 전체 백업을 만들었으며 138개 섹터를 다시 읽어 모두 일치함을 확인했습니다. 기본 부트로더와 설정 영역에는 쓰지 않았습니다. 업데이트 전에 호환성을 확인하고 기기를 백업하세요. 자세한 절차는 가이드 4쪽에 있습니다.
+[English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-2026년 12월 20일, M‑Flasher로 같은 기기를 공장 펌웨어 V15로 되돌려 소리가 나는지 확인한 뒤 Porchlight 0.5.3 RC1을 다시 설치했습니다. 이 기기에서 부팅과 재생을 확인했습니다. 전원을 끈 뒤의 곡 보존, 다른 하드웨어 리비전, The Firmware Hub의 Web MIDI 설치는 이번에 테스트하지 않았습니다.
+---
 
 <a name="ja"></a>
 
-## M-VAVE FM-1 用 Porchlight
+## 日本語 · 16の街と64のアレンジ
 
-Porchlight は M-VAVE FM-1 でミッドウェスト・エモを演奏し、曲を作るための代替ファームウェアです。リフを弾くと、ベースとドラムに乗せて2本のギターがフレーズを交わします。演奏しながらパートを切り替え、メロディーを録音し、ヴァースとコーラスをつないで1曲に仕上げられます。
+Porchlight で M-VAVE FM-1 がミッドウェスト・エモのバンドに。ギター2本、ベース、ドラムに、トランペット、ブラシ、ビブラフォン、ストリングスを加えられます。
 
-**初めてのジャム**　音量を下げ、Urbana の Easy モードで下段の1番を押します。2小節聴いたら SEL を1回押して Gtr 2 を選び、上段の3番（Pick）を押します。リードの合間に入る2本目のギターを聴いてみましょう。PLAY/STOP で停止します。
+[FM-1 ↗](https://porchlight.manuilov.com/?lang=ja) · [演奏ガイド](docs/Porchlight-ja.md) · [PDF · A5](docs/Porchlight-ja.pdf) · [PDF · A4 / 2-up](docs/Porchlight-ja-2up.pdf) · [0.6.3 Lab 4](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)
 
-[公式サイト](https://porchlight.manuilov.com/?lang=ja) · [演奏ガイド · PDF](docs/Porchlight-ja.pdf) · [編集用 Markdown](docs/Porchlight-ja.md) · [エミュレーターの画面プレビュー](docs/preview.mp4)
+### 最初の演奏
+
+MASTER を下げます。下段は16鍵、上段は11鍵。それぞれ左から数えます。新しい曲で始めましょう。
+
+1. HOME を押し、PRESETS で Urbana の A を選びます。PLAY/STOP を押すと、ギター2本が 70 BPM、6/8 拍子で演奏します。
+2. OCT + を1回押します。塗りつぶしが演奏中のバンクです。下線付きの B が次の小節で始まります。2小節ほどトランペットを待ちます。
+3. 下段の1でリードをリフに切り替えます。HOME で元の旋律に戻り、PLAY/STOP で停止します。
+
+1トラックだけなら FX、ENV、LFO のどれかを開き、SEL で選んで ALGORITHM を回します。Part では K1 で選択。変化は両セクションの自動演奏に効き、録音済みのステップが優先されます。
+
+HOME を押し、Song が出るまで EDIT を約0.6秒長押しします。下段の鍵を数えます。選択中は明るく、ほかの候補は薄く点灯します。 9 はヴァース、10 はコーラスをループ。11 は Auto の先頭から、12 はフィルです。Song の A/B はヴァースとコーラス。OCT の A〜D とは別に選べます。
+
+**新しい4つの街** · 13 Berwyn · Owen  /  14 Logan Square · Into It. Over It.  /  15 Wicker Park · Owls  /  16 Elgin · Tuesday
+
+各都市に4種類のアレンジがあります。Kansas City は113 BPM、Champaign は107、Oak Park は108です。新しい曲では126 BPM をまたいでもリフの小節数を保ちます。
 
 <details>
-<summary>12のプリセット</summary>
+<summary>16の街と64のアレンジ</summary>
 
-PRESETS ノブでアレンジを選択。テンポ、コード、ドラムパターン、ギターの音色が変わります。再生中は次の小節から切り替わります。
+PRESETS で都市を変えると、そのテンポで A に戻ります。演奏中の変更は次の小節から。BPM は4分音符基準です。6/8 と 3/4 は12ステップ、7/8 は14、4/4 は16です。
 
 | PRESETS | BPM | 拍子 | 音の特徴 | 音楽のリファレンス |
 | --- | ---: | :---: | --- | --- |
-| Urbana | 94 | 4/4 | 2本のクリーンギターが互いの間を残しながら、開放感のあるアルペジオを交わします。 | American Football（1stアルバム） |
-| Kansas City | 168 | 4/4 | パームミュート、歪んだパワーコード、張りのあるスネアがヴァースを前へ押し出します。 | The Get Up Kids (Four Minute Mile) |
-| Champaign | 142 | 7/8 | 3+2+2のパルス。ギターのピッキングとシンコペーションするベースが絡みます。 | Braid |
-| Oak Park | 181 | 4/4 | 短く非対称なギターのフレーズと急な間。Aメロはハーフタイムのスネア。 | Cap’n Jazz |
-| Seattle | 113 | 4/4 | Aメロは暗く音数の少ないギター、サビでは伸びやかなパワーコード。 | Sunny Day Real Estate |
-| Austin | 78 | 6/8 | ゆったりとした残響のあるアルペジオに、ドラムが徐々に加わります。 | Mineral |
-| Milwaukee | 154 | 4/4 | 明るいクランチと、パームミュートを交えた引き締まったパルス。 | The Promise Ring |
-| Denver | 101 | 4/4 | 広がりのあるクリーンコードと柔らかなドラム。時折、ギターが三連符風に応えます。 | Christie Front Drive |
-| Westport | 129 | 4/4 | 暗めのオーバードライブ、歯切れのよいストロークとシンコペーションするベース。 | Boys Life |
-| Madison | 148 | 4/4 | 上下するリード、オクターブで跳ねるベースと安定したバックビート。 | Rainer Maria |
-| Chicago | 126 | 7/8 | 歪みを抑えた明るいギター。ドラムはアクセントをずらし、余白を残します。 | Joan of Arc |
-| Brooklyn | 161 | 4/4 | 強いパームミュートと深い歪み。ハーフタイムのAメロから厚いストロークに。 | Texas Is the Reason |
+| 01 Urbana | 70 | 6/8 | 開放弦の響きに乗せて、2本のギターがクリーントーンで応酬。Bではトランペットも加わります。 | American Football |
+| 02 Kansas City | 113 | 4/4 | ミュートしたダウンストロークからコードを開放。2本目のギターがメロディーに余白を作ります。 | The Get Up Kids |
+| 03 Champaign | 107 | 7/8 | 3＋2＋2で数えてみましょう。ギターの合間にベースが裏拍で入ります。 | Braid |
+| 04 Oak Park | 108 | 4/4 | 短く切れ込むギターが一斉に止まります。Dではトランペットが応えます。 | Cap'n Jazz |
+| 05 Seattle | 113 | 4/4 | 間を生かしたヴァースから、長いコードと強いスネアのコーラスへ。 | Sunny Day Real Estate |
+| 06 Austin | 78 | 6/8 | まずはアルペジオを数小節。ドラムが徐々に入ります。 | Mineral |
+| 07 Milwaukee | 76 | 4/4 | ゆったりした拍の上で明るいギターが8分音符を刻みます。 | The Promise Ring |
+| 08 Denver | 101 | 4/4 | 柔らかなドラムの上に、澄んだコードの余韻が残ります。 | Christie Front Drive |
+| 09 Westport | 113 | 4/4 | 暗めのコードを短く切り、合間にベースが裏拍で入ります。 | Boys Life |
+| 10 Madison | 92 | 4/4 | 上下する旋律の下でベースが1オクターブ跳びます。 | Rainer Maria |
+| 11 Chicago | 85 | 7/8 | 明るいギターのアクセントとハイハットの間に注目。 | Joan of Arc |
+| 12 Brooklyn | 93 | 4/4 | 安定したバックビートに低いパワーコードが響きます。 | Texas Is the Reason |
+| 13 Berwyn | 88 | 3/4 | 親指で低音を弾くワルツ。Aではコーラスからベースと軽い打楽器が入ります。 | Owen |
+| 14 Logan Square | 110 | 4/4 | Cではベースと2本目のギターが交互に裏拍を弾きます。 | Into It. Over It. |
+| 15 Wicker Park | 101 | 7/8 | 8分音符7つの中で、角のあるギターフレーズとキックが交差します。 | Owls |
+| 16 Elgin | 94 | 4/4 | 短いアウフタクトが旋律を前に運び、ベースが拍を支えます。 | Tuesday |
+
+都市を変えても録音、固定リフ、パート編集は残ります。短いグリッドでは後半の音が鳴らない場合があります。13〜16 に録音があると Urbana は16ステップを保ちます。
 
 </details>
 
-**リリース候補版 0.5.3 RC1 · 9AD63BC2**
+> 実験版です。FM-1 実機1台（B36014）でインストールと再生を確認しました。完全な実機検証は未完了です。事前にフルバックアップを作成してください。
+>
+> Lab 4 は v3〜v8 の曲を保存時のテンポで読みます。トラック5はトランペットです。空きスロットに保存してください。Lab 3 以前では v9 の曲が空きに見える場合があります。戻した際に上書きしないでください。
 
-12月19日 21:45（CET）に、B36014 搭載の FM-1 実機1台に書き込みました。フルバックアップを作成し、全138セクターを読み戻して一致を確認しました。純正ブートローダーと設定領域には書き込んでいません。更新前に互換性を確認し、ご自身の機器のバックアップを取ってください。手順はガイドの4ページにあります。
+[English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-2026年12月20日、同じ機体を M‑Flasher で純正 V15 に戻して発音を確認し、Porchlight 0.5.3 RC1 を再インストールしました。この機体での起動と発音を確認済みです。電源を切った後の曲の保持、他のハードウェアリビジョン、The Firmware Hub の Web MIDI 経由でのインストールは今回検証していません。
+---
 
-## Source and release
 
-[RC1 prerelease and firmware download](https://github.com/andreashxc/porchlight/releases/tag/v0.5.3-rc1) · [Porchlight on The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) · [Build instructions](source/BUILD.md) · [Credits](source/CREDITS.md) · [Distribution and rights checklist](source/RIGHTS.md)
+## Versions and source
 
-When building from this repository, run `cd source` first. The “project root” in the build guide is the `source/` directory, which contains `build.sh` and `SHA256SUMS`. Files under `source/` are a checksummed pre-publication snapshot; use this README and the current release notes for release status and hardware validation.
+Hardware results for [0.5.3 RC1](https://github.com/andreashxc/porchlight/releases/tag/v0.5.3-rc1) apply to that earlier release. For Lab 4 use the [versioned player’s guide](docs/Porchlight-en.md) and the [release notes](CHANGELOG.md). The guide lists the current factory tempos. The [64-bank comparison](docs/Timing.csv) measures eight bars per arrangement. [Listening references](docs/References.csv) are musical influences. Porchlight plays generated arrangements. No artist recordings are included.
+
+Run the [build instructions](source/BUILD.md) from this repository's root. Keep the license and source information with any distributed package.

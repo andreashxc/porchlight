@@ -1,12 +1,15 @@
 // Interpret the same gesture against each drummer. A phrase is a grid of
 // 12/14/16 musical events extending across 1, 2 or 4 measures.
 // Strides can be uneven (Oak Park) or triplet-based (Denver, Austin).
+static int two_bars(void){
+ return S[1]>=PL_METER?!!pair_id[bank]:bpm>=126;
+}
 static int phrase_bars(int p){
- int slow=bpm>=126;
+ int slow=two_bars();
  if(p>=0&&(p%16==11||p%16==15))return slow?4:2;
  return slow?2:1;
 }
-static const unsigned char pulse[12][16]={
+static const unsigned char pulse[PL_STYLES][16]={
  {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15},
  {0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30},
  {0,2,3,6,8,10,12,14,16,18,20,21,24,26,0,0},
@@ -18,11 +21,15 @@ static const unsigned char pulse[12][16]={
  {0,2,4,6,7,10,12,13,16,18,20,22,24,26,28,30},
  {0,2,3,6,8,10,12,15,16,18,20,22,23,26,28,30},
  {0,2,4,6,8,10,12,14,16,17,20,22,24,26,0,0},
- {0,2,4,5,8,10,12,14,16,18,20,21,24,26,28,30}
+ {0,2,4,5,8,10,12,14,16,18,20,21,24,26,28,30},
+ {0,1,2,3,4,5,6,7,8,9,10,11},
+ {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15},
+ {0,2,3,6,8,10,11,14,16,19,20,23,24,26},
+ {0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30}
 };
 // A melodic line is written in scale degrees. Negative entries leave
 // openings for the rhythm player. Each style has a distinct contour.
-static const signed char calls[12][16]={
+static const signed char calls[PL_STYLES][16]={
  {4,-1,8,7,-1,4,6,-1,2,-1,-1,4,-1,2,1,-1},
  {2,2,4,-1,7,-1,6,4,2,-1,1,2,-1,4,2,-1},
  {7,6,-1,4,-1,2,4,7,-1,6,4,-1,8,6,-1,-1},
@@ -34,10 +41,13 @@ static const signed char calls[12][16]={
  {2,4,-1,7,6,-1,-1,2,4,-1,2,1,-1,6,4,-1},
  {4,-1,4,6,7,-1,9,7,-1,6,4,-1,6,4,2,-1},
  {2,7,-1,8,4,-1,6,-1,11,9,-1,7,-1,4,-1,-1},
- {7,6,-1,4,2,-1,4,6,7,-1,6,4,-1,2,1,-1}
+ {7,6,-1,4,2,-1,4,6,7,-1,6,4,-1,2,1,-1},
+ {7,-1,-1,6,-1,4,-1,-1,2,-1,4,-1},
+ {4,-1,7,-1,-1,9,-1,-1,7,-1,6,-1,-1,4,-1,-1},
+ {4,-1,7,-1,-1,6,-1,2,-1,8,-1,-1,4,-1},
+ {4,-1,6,-1,7,-1,-1,4,-1,-1,2,-1,4,-1,-1,-1}
 };
-static const unsigned short breath[]={0x8490,0x8890,0x224,0xa8c8,0xaaac,0xa92,0x4884,0x9224,0x4268,0x9210,0x1124,0x8892};
-typedef struct {int note,kind,wait,extra;float strength;} Line;
+static const unsigned short breath[]={0x8490,0x8890,0x224,0xa8c8,0xaaac,0xa92,0x4884,0x9224,0x4268,0x9210,0x1124,0x8892,0x292,0x8910,0x1224,0x8220};
 static int cycle_position(int p,int t){
  // Adjacent identical pinned hooks form one continuous phrase.
  int a=bar;
@@ -58,8 +68,10 @@ static int snap_degree(int z,int chord){
 static Line plan(int p,int posn,int span){
  Line e={-1,0,0,0,0};
  int n=count(),idx=p<0?-1:p%16,d=S[CHORD+bar]%7,sec=bar>=4;
- int half=span>1&&bpm>=126,cell=posn%(span*n),j=-1;
- int styleClock=half&&tempos[bank]>=126&&(p<16||p>=32);
+ if(p<0&&cut_active()&&!variation(0))return cut_lead(posn,span);
+ if(urbana_theme(p))return urbana_call(p,posn%n);
+ int half=span>1&&two_bars(),cell=posn%(span*n),j=-1;
+ int styleClock=half&&pair_id[bank]&&(p<16||p>=32);
  for(int k=0;k<n;k++){
   int t=styleClock?pulse[bank][k]*(span/2):k*span;
   if(t==cell){j=k;break;}
@@ -101,7 +113,7 @@ static Line plan(int p,int posn,int span){
  if(idx==0&&p<16){
   // Three-string shapes: ringing common tones under a moving upper pair.
   // Riffs has its own fingering. Euclid, Phase and Mirror keep their maths.
-  static const signed char shapes[12][16]={
+  static const signed char shapes[PL_STYLES][16]={
    {4,8,6,4,-1,9,6,-1,4,8,7,-1,6,4,2,-1},
    {4,6,7,9,-1,7,6,-1,4,6,4,-1,2,1,2,-1},
    {7,9,-1,6,8,-1,4,7,6,-1,9,8,6,-1,-1,-1},
@@ -113,11 +125,15 @@ static Line plan(int p,int posn,int span){
    {6,7,6,-1,-1,4,2,-1,7,9,7,-1,6,7,-1,-1},
    {6,-1,7,9,-1,7,4,-1,6,4,2,-1,4,6,4,-1},
    {7,9,-1,11,7,-1,4,9,-1,6,7,-1,4,-1,-1,-1},
-   {7,6,4,-1,7,9,7,-1,4,6,-1,7,4,-1,2,-1}
+   {7,6,4,-1,7,9,7,-1,4,6,-1,7,4,-1,2,-1},
+ {7,-1,6,4,-1,9,-1,7,-1,4,2,-1},
+   {7,9,-1,4,7,-1,6,-1,2,-1,4,7,-1,6,-1,-1},
+   {4,7,-1,9,6,-1,2,4,-1,8,7,-1,4,-1},
+   {7,6,4,-1,7,-1,9,7,-1,6,4,-1,2,4,-1,-1}
   };
   int target=shapes[bank][a];if(target<0&&j)return e;
   int diff=z; // apply a bounded embellishment to the local hand shape
-  unsigned r=weave(157u*S[SEED]+bar*73u+a+bank*91u+(S[EVOLVE]?lap/S[EVOLVE]:0));
+  unsigned r=weave(157u*lead_seed()+bar*73u+a+bank*91u+(S[EVOLVE]?lap/S[EVOLVE]:0));
   z=target<0?4:target;
   if(j&&(r%100)<S[MORPH])z+=diff%2?1:-1;
   if(reply&&j>=n/2)z+=sec?2:-1;
@@ -166,15 +182,20 @@ static Line plan(int p,int posn,int span){
 // Articulate the generated line only. Never alter the user's notes or
 // feed thinning back into the drummer's look-ahead. Times are sample frames
 // before the small random finger delay, including fractional triplet offsets.
-static void phrase_touch(Line *e){
+static void phrase_touch(Line *e,Touch *h){
  if(e->note<0)return;
  if(!e->strength){e->note=-1;return;}
  unsigned now=cursor+(unsigned)e->wait*rate/1000u;
- if(memory_count){
-  unsigned gap=now-recent[0];
-  if((prior_pitch==e->note&&gap<175u*rate/1000u)||
-     (memory_count>=2&&now-recent[1]<255u*rate/1000u)||
-     (memory_count>=3&&now-recent[2]<395u*rate/1000u)){
+ if(h->count){
+  unsigned gap=now-h->recent[0];
+  // In Logan Square three adjacent sixteenths span 273 ms at
+  // 110 BPM. Keep the lead breathing as it did at 124 BPM. This guard
+  // applies to a generated pad or hook only. Live and recorded notes
+  // never pass through this function.
+  unsigned three=(bank==13&&S[1]>=PL_METER&&(pad>=0||S[HOOK+bar]))?288u:255u;
+  if((h->prior==e->note&&gap<175u*rate/1000u)||
+     (h->count>=2&&now-h->recent[1]<three*rate/1000u)||
+     (h->count>=3&&now-h->recent[2]<395u*rate/1000u)){
    e->note=-1;return;
   }
   if(gap<95u*rate/1000u){
@@ -185,20 +206,29 @@ static void phrase_touch(Line *e){
    if(!e->kind)e->kind=1;
   }
  }
- recent[2]=recent[1];recent[1]=recent[0];recent[0]=now;
- if(memory_count<3)memory_count++;
- prior_pitch=e->note;
+ h->recent[2]=h->recent[1];h->recent[1]=h->recent[0];h->recent[0]=now;
+ if(h->count<3)h->count++;
+ h->prior=e->note;
 }
-static void pick(Line e){
+static void pick(Line e,Fingering finger){
  if(e.note<0)return;
  // Finger pressure tapers across a short run, and a pulled note
  // is usually quieter than the attack that sets it up. Automatic lines
  // only. Never re-accent recorded or manually triggered notes.
- if((step&3)==0)e.strength*=1.06f;
+ if(finger.string_no){
+  // A string crossing gets a pick. Slur only into an unaccented note
+  // reachable from the same vibrating string, including an open pull-off.
+  e.kind=0;
+  if(step%(bank==12?4:6))for(int i=0;i<VOICES;i++)if(urbana_link(v+i,finger,e.note,neck_epoch)){
+   e.kind=e.note>v[i].note?1:8;
+   break;
+  }
+ }
+ if(finger.string_no?step%(bank==12?4:6)==0:(step&3)==0)e.strength*=1.06f;
  else if(step&1)e.strength*=.915f;
  if(e.kind==8)e.strength*=.88f;
- if(memory_count>=2){
-  unsigned gap=recent[0]-recent[1];
+ if(picking.count>=2){
+  unsigned gap=picking.recent[0]-picking.recent[1];
   if(gap<(unsigned)rate/4&&e.kind==1)e.strength*=.91f;
   if(gap>(unsigned)rate/3&&e.kind==1){e.kind=0;e.strength*=1.045f;}
  }
@@ -212,7 +242,7 @@ static void pick(Line e){
  }
  if(bpm<119&&step%4==2)e.wait+=4;
  auto_line=1;
- emit(0,e.note,e.strength,e.wait,e.kind);
+ emit_finger(0,e.note,e.strength,e.wait,e.kind,finger);
  if(e.extra==2)emit(0,pitch(0)==e.note?pitch(-7):pitch(0),e.strength*.55f,e.wait+8,4);
  else if(e.extra)emit(0,e.note<=65?e.note+12:e.note-12,e.strength*.52f,e.wait+9,4);
  auto_line=0;

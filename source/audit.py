@@ -7,9 +7,9 @@ assert subprocess.check_output(['git','-C',base,'rev-parse','HEAD'],text=True).s
 assert subprocess.check_output(['git','-C',base/'bsp','rev-parse','HEAD'],text=True).strip()=='135fe4ba3ae1c7988a0c95e41eda4cf22d556844'
 sys.path.insert(0,str(base/'tools'))
 import fm1pkg_make as pkg, fm1_install as inst
-raw=Path('porchlight-0.5.3-rc1.fwsc').read_bytes()
+raw=Path('porchlight-0.6.3-lab4.fwsc').read_bytes()
 product=inst.product_of(raw)
-assert product=='FM-1_8973000503'
+assert product=='FM-1_8973000603'
 print(product,len(raw),'bytes',hashlib.sha256(raw).hexdigest())
 im=inst.logical_image(raw)
 def crc(d):return binascii.crc_hqx(d,0)
@@ -73,9 +73,9 @@ finally:shutil.rmtree(g['TMP'],ignore_errors=True)
 # Identity transition with the real RC file and an in-memory fake backend.
 path=base/'tests/install_test.py';g={'__file__':str(path)}
 exec(compile(path.read_text().split('def wire():')[0],str(path),'exec'),g)
-for idcode in ('FM-1_8973000502','FM-1_8973000404','FM-1_8973000403','FM-1_8973000500','FM-1_8973000501',):
+for idcode in ('FM-1_8973000602','FM-1_8973000601','FM-1_8973000600','FM-1_8973000503','FM-1_8973000502','FM-1_8973000404','FM-1_8973000403','FM-1_8973000500','FM-1_8973000501',):
  for jedec in (0x856014,0xB36014):
   dev=g['FakeFM1'](im,identity=idcode,after_write=product,new_ota=[product],jedec=jedec)
-  rc,out,err=g['cli'](['porchlight-0.5.3-rc1.fwsc','--yes'],dev)
+  rc,out,err=g['cli'](['porchlight-0.6.3-lab4.fwsc','--yes'],dev)
   assert rc==0 and not dev.bad and dev.upgrades==2 and product in out,(rc,err)
   print('FakeFM1',idcode,hex(jedec),'simulated host validation OK ->',product)

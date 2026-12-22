@@ -10,6 +10,18 @@ static int wire_open(int i){
  static const unsigned char open[]={38,45,50,55,59,64};
  return open[i];
 }
+// Check the actual sounding string twice: when choosing the attack sample
+// and at delayed contact. A manual voice, changed key or reused slot cannot
+// supply a travelling cycle to the arranged melody.
+static int urbana_link(const Voice *u,Fingering f,int note,unsigned epoch){
+ if(u->ch||u->manual||!u->period||u->epoch!=epoch||u->delay||
+    u->gain<.02f||u->damp<.9997f||u->age<(unsigned)(rate/16)||
+    u->age>(unsigned)(rate*3/8)||u->age<=u->period+2)return 0;
+ int delta=note-u->note;
+ return u->finger.string_no==f.string_no&&delta&&delta>=-4&&delta<=4&&
+        (!f.fret||!u->finger.fret||(delta>=-3&&delta<=3))&&
+        delta==(int)f.fret-u->finger.fret;
+}
 static void arm_string(Voice *w,int idx,int kind,float tuning){
  w->period=0;w->serial=++pl_serial;w->epoch=neck_epoch;
  if(w->ch>1||kind==2||kind==7)return;
@@ -32,6 +44,8 @@ static void arm_string(Voice *w,int idx,int kind,float tuning){
  w->q1=w->q2=0;
  w->link=0;w->bridge=0;w->legato=kind==1||kind==8;
  w->loss=1.f-period*(w->manual?1.19f:w->ch?1.56f:w->legato?2.07f:1.77f)/rate;
+ // A nut or capo holds an open string without fingertip damping.
+ if(w->finger.string_no&&!w->finger.fret)w->loss=1.f-(1.f-w->loss)*.82f;
  w->excite=period*65.f/rate;if(w->excite>.78f)w->excite=.78f;
  w->ramp=1.65f/w->limit;
 }
@@ -40,12 +54,17 @@ static void arm_string(Voice *w,int idx,int kind,float tuning){
 // Capture its last travelling cycle at the new period. Never slew the pitch.
 static __attribute__((noinline)) void touch_string(Voice *w){
  int line=0;
- while(line<5&&wire_open(line+1)+(w->ch?0:3)<=w->note)line++;
+ if(w->finger.string_no)line=6-w->finger.string_no;
+ else while(line<5&&wire_open(line+1)+(w->ch?0:3)<=w->note)line++;
  Voice *prior=0;
  if(w->legato&&!w->ch){
   for(int i=0;i<VOICES;i++){
    Voice *u=v+i;
-   if(u==w||u->ch||u->gain<.02f||!u->period||u->epoch!=w->epoch||u->delay||
+   if(w->finger.string_no){
+    if(urbana_link(u,w->finger,w->note,w->epoch)&&(!prior||u->age<prior->age))prior=u;
+    continue;
+   }
+   if(u->finger.string_no||u==w||u->ch||u->gain<.02f||!u->period||u->epoch!=w->epoch||u->delay||
       u->age<(unsigned)(rate/16)||u->age>(unsigned)(rate*3/8)||
       u->age<=u->period+2||w->note<wire_open(u->line))continue;
    int jump=w->note-u->note;
@@ -62,9 +81,13 @@ static __attribute__((noinline)) void touch_string(Voice *w){
  w->line=line;
  for(int i=0;i<VOICES;i++){
   Voice *u=v+i;
-  if(u!=w&&u->period&&u->age&&u->epoch==w->epoch&&u->ch==w->ch&&u->line==line&&
-    u->gain>.0008f&&u->age>(unsigned)rate/19&&!u->manual)
-   fade(u,prior==u?.9963f:.9982f);
+  if(u==w||!u->period||u->epoch!=w->epoch||u->ch!=w->ch||u->manual||
+     u->age<=(unsigned)rate/19||u->gain<=.0008f)continue;
+  if(u->line==line)fade(u,prior==u?.9963f:.9982f);
+  else if(w->finger.fret&&u->finger.fret){
+   int reach=(int)w->finger.fret-u->finger.fret;
+   if(reach>3||reach< -3)fade(u,.9991f);
+  }
  }
 }
 static inline __attribute__((always_inline)) float string_sample(Voice *w,float source){

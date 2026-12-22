@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Porchlight version and build
-      placeholder: "For example: 0.5.3 RC1 (9AD63BC2)"
+      placeholder: "For example: 0.6.3 Lab 4 (E5D35056)"
     validations:
       required: true
   - type: dropdown
@@ -22,9 +22,9 @@ body:
     id: steps
     attributes:
       label: What happened?
-      description: Include what you expected, what happened instead, and how to reproduce it. For browser bugs, include your browser and OS. For update problems, include the previous firmware and installer.
+      description: Include what you expected, what happened instead, and how to reproduce it. Include city, bank A–D, variant, PLAY or lower key number, section and whether you loaded an older slot. For browser bugs, include your browser and OS. For update problems, include the previous firmware and installer.
     validations:
       required: true
   - type: markdown
     attributes:
-      value: Issues will be public when the repository opens. Please do not attach device dumps, serial numbers, or other private information.
+      value: Issues are public. Please do not attach device dumps, serial numbers, or other private information.

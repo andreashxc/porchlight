@@ -96,11 +96,12 @@ static void kit(int t,int sec,int busy,int echo,int pause){
   emit(3,cym,a*(busy?.82f:1.f)*(t%4==2&&bar%2?.82f:1.f),t%4?(bpm<115?10:6):2,0);
  }
 }
+#include "variants.h"
 static void tick(void){
  int changeBank=next_style>=0&&step+1>=count();
  int newPad=pending>=0;
  if(newPad){
-  memory_count=0;pad=pending;pstep=0;pending=-1;phrase_span=phrase_bars(pad);
+  picking.count=guide.count=0;pad=pending;pstep=0;pending=-1;phrase_span=phrase_bars(pad);
  }else if(pad>=0){
   ++pstep;
   int end=pstep%(count()*phrase_span)==0;
@@ -119,17 +120,36 @@ static void tick(void){
    select_style(next_style);if(pad<0)autoend=0;
   }else nextbar();
  }
- if(!step)commit_patterns();
+ if(!step){
+  if(next_cut>=0){change(GROUP,next_cut);next_cut=-1;picking.count=guide.count=brush_count=0;}
+  commit_patterns();
+ }
  int d=S[CHORD+bar]%7,sec=bar>=4;
  int p=pad>=0?pad:S[HOOK+bar]-1,span=pad>=0?phrase_span:phrase_bars(p);
  int posn=pad>=0?pstep:p>=0?cycle_position(p,step):bar*count()+step;
  // Breathe without gating the reverb or interrupting a held phrase.
  int pause=(bank==1&&bar==3&&step>=8)||(bank==3&&bar%4==2&&step>=13)||(bank==8&&bar==3&&step>=10);
  brk_active=pause;
- Line line=plan(p,posn,span);
- if(pad<0&&(pause||!pass(0)))line.note=-1;
- if(pad<0&&S[pos(bar,0,step)])line.note=-1;
- if(!(muted&1)&&lev[0])phrase_touch(&line);
+ // Keep the same cue for the bass, drummer and replies. A second
+ // melodic plan is only needed when the lead has its own override.
+ Line cue=played_line(p,posn,span),line=cue;
+ int independent=pl_variant(0)!=S[SEED];
+ if(independent){
+  local_line=1;line=played_line(p,posn,span);local_line=0;
+ }
+ int arranged=cut_active();
+ int porch=new_urbana(),grip=porch?urbana_shape():-1;
+ if(porch)urbana_lift(grip);
+ Fingering finger={0,0};
+ if(porch&&line.note>=0&&line.note>=48+shift&&line.note<=76+shift)
+  finger=urbana_fret(line.note);
+ if(bank==12&&line.note>=50+shift&&line.note<=76+shift)finger=berwyn_fret(line.note);
+ if(pad<0&&(pause||!pass(0)||S[pos(bar,0,step)]))line.note=cue.note=-1;
+ if(!(muted&1)&&lev[0]){
+  phrase_touch(&line,&picking);
+  if(independent)phrase_touch(&cue,&guide);
+  else {cue=line;guide=picking;}
+ }
  // A fretting hand comes off the strings before a real rest.
  if(p==0&&!variation(0)&&count()==16&&(step==12||step==13)&&bar%4==1){
   // First the pad of the fingertip, then the weight of the hand.
@@ -144,32 +164,48 @@ static void tick(void){
  if(p>=0&&bar%4==3&&step==count()-1&&line.note<0&&bank!=5){
   for(int i=0;i<VOICES;i++)if(v[i].arranged&&v[i].age>(unsigned)rate/8)fade(v+i,bpm>140?.99907f:.99944f);
  }
- int here=!(muted&1)&&lev[0]&&(line.note>=0||S[pos(bar,0,step)]>1);
+ int here=!(muted&1)&&lev[0]&&(cue.note>=0||S[pos(bar,0,step)]>1);
  int busy=0;
  if(!(muted&1)&&lev[0]){
   int notes=0;
-  for(int k=0;k<5;k++)notes+=plan(p,posn+k,span).note>=0;
+  for(int k=0;k<5;k++)notes+=played_line(p,posn+k,span).note>=0;
   busy=notes>=3||(p>=0&&notes>=2)||S[pos(bar,0,step)]>1;
  }
  for(int ch=0;ch<8;ch++){
   auto_strum=0;
   if(muted&(1<<ch))continue;
-  if(!ch&&pad>=0){pick(line);continue;}
+  if(!ch&&pad>=0){pick(line,finger);continue;}
   if(manualstep(ch,d,step))continue;
   if(!pass(ch))continue;
   int alt=variation(ch),t=step;
   if(alt&&ch>3)t=(step+alt)%count();
   if(pause&&ch!=3)continue;
-  if(!ch){pick(line);continue;}
+  if(!ch){pick(line,finger);continue;}
+  if(S[1]>=PL_LANES&&pl_variant(ch)!=17){
+   alternate(ch,d,step,alt,busy,here,sec,grip,pause);continue;
+  }
+  if(ch==4&&!alt&&S[1]>=PL_SCORED&&brass_level(bank,S[GROUP],sec)){
+   brass_reply(d,t);continue;
+  }
   if(ch==1){
    auto_strum=1;
+   if(arranged&&!alt){cut_answer(d,t,here,sec,grip);continue;}
+   if(grip>=0&&!alt){
+    Fingering answer=urbana_answer(grip,t,here,p);
+    if(answer.string_no){
+     float amp=!t?.94f:t==6?.80f:t==11?.57f:.74f;
+     if(answer.string_no==1)amp*=.74f;
+     emit_finger(1,urbana_pitch(1,answer),amp,t?8:4,0,answer);
+    }
+    continue;
+   }
    if(!alt&&p==0&&!variation(0)&&bar%4==1&&count()==16&&t>=11){
-    int answer=(lap/4+S[SEED]+bank)%3;
+    int answer=(lap/4+pl_variant(1)+bank)%3;
     if(!here&&(t==12||(t==14&&answer!=2))){
      int z=chordtone(S[CHORD+bar],1);
      if(t==12)z=answer==0?d+2:d+4;
      else if(!answer)z=d+4;
-     if(pitch(z)==prior_pitch)z-=7;
+     if(pitch(z)==guide.prior)z-=7;
      emit(1,pitch(z),t==12?.60f:.47f,8,t==14&&bank==11?2:0);
     }
     continue;
@@ -186,7 +222,7 @@ static void tick(void){
      if(top==d+4)top=d+8;
      // Use the same three notes, but brush back across the strings
      // on the second stroke. Leave the lead room on unison attacks.
-     int up=t!=0,match=here&&line.note==pitch(d);
+     int up=t!=0,match=here&&cue.note==pitch(d);
      // The spacing guard runs on the first audible string of each stroke.
      if(up)emit(1,pitch(top),.60f,5,4);
      else emit(1,pitch(d),match?.60f:.76f,5,0);
@@ -220,6 +256,10 @@ static void tick(void){
    continue;
   }
   int echo=S[8]&&S[pos(bar,0,step)]>1&&(step%2==0)&&step>0;
+  if(arranged&&!alt&&ch==2){cut_bass(d,t,sec,echo);continue;}
+  if(arranged&&!alt&&ch==3){cut_kit(t,sec,echo,pause);continue;}
+  if(porch&&!alt&&ch==2){urbana_bass(d,t,echo);continue;}
+  if(porch&&!alt&&ch==3){urbana_drums(t,sec,echo);continue;}
   if(ch==2){low_end(d,t,sec,alt,busy,echo);continue;}
   if(ch==3){kit(t,sec,busy||p>=0,echo,pause);continue;}
   if(ch==4&&bar%2&&!here&&(!busy||t==count()-5)){

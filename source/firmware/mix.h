@@ -131,7 +131,7 @@ void pl_render(float *lr,int frames){
     else lfo_depth[j]=colour[j]=crunch[j]=0;
    }
    drum_gain=bpm>140?1.065f:1.08f;power=styles[bank].power;bright=.45f+S[TONE]*.004f;
-  static const float trims[]={1.047f,.768f,.88f,.692f,.799f,1.165f,.81f,.799f,.9f,.88f,.871f,.776f};
+  static const float trims[]={1.047f,.768f,.88f,.692f,.799f,1.165f,.81f,.799f,.9f,.88f,.871f,.776f,1.25f,.965f,.99f,.797f};
   int movement=lap%32;
   swell=trims[bank]*(bank==5?.81f+.008f*(movement<28?movement:7*(32-movement))+.025f*(bar%4):1.f);
   drive=.11f+S[DRIVE]*.040f+(bank==5?(movement<28?movement:7*(32-movement))*.058f:bank==4&&bar>=4?2.f:0);

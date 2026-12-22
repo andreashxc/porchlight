@@ -88,7 +88,7 @@ static int contact(int note,int wait,int kind,int id,int *motion,int *repeat){
  h->dir=dir;h->take=id;h->note=note;h->run=run;h->when=now;
  return id;
 }
-static void emit(int ch,int note,float amp,int wait,int kind){
+static void emit_finger(int ch,int note,float amp,int wait,int kind,Fingering finger){
  if(ch==1&&auto_strum&&kind!=7){
   wait=stroke(note,wait);if(wait<0)return;
  }
@@ -103,7 +103,7 @@ static void emit(int ch,int note,float amp,int wait,int kind){
  const Clip *clip=clips+id;
  int tap=id>=PL_CLIP_HAMMER&&id<PL_CLIP_MUTE;
  float velo=(ch==3?1.f:ch==5?note*.01f:ratio(note-clip->root))*(clip->hz/(float)rate);
- if(ch<3)velo*=1.f-.0005776f*clip->cents;
+ if(ch<3||ch==4)velo*=1.f-.0005776f*clip->cents;
  float tuning=1.f;
  if(ch==3){
   static const float drum_gain[]={1.08f,1.09f,.64f,.49f,.46f,.41f,.59f,.82f,.84f,.43f,.43f,.78f};
@@ -121,8 +121,8 @@ static void emit(int ch,int note,float amp,int wait,int kind){
   Voice *w=v+i;
   if(w->ch==ch&&w->gain>0&&kind!=7){
    if(ch==4||ch==2)fade(w,ch==4?.99934f:.9974f);
-   if(ch<2&&w->note==note)fade(w,.997f);
-   if(ch==0&&kind!=3&&!w->manual&&kind!=4&&w->age>500){
+   if(ch<2&&w->note==note&&(!finger.string_no||!w->manual))fade(w,.997f);
+   if(!finger.string_no&&ch==0&&kind!=3&&!w->manual&&kind!=4&&w->age>500){
     // Neighbouring frets share a string. A wide reach lets the previous
     // note ring, with a shorter overlap at high tempos.
     int jump=note-w->note;
@@ -130,7 +130,7 @@ static void emit(int ch,int note,float amp,int wait,int kind){
     if(tap)overlap=bpm>146?.99976f:.999951f;
     fade(w,jump>-3&&jump<3?.9989f:overlap);
    }
-   if(ch==1&&kind!=3&&kind!=4&&!w->manual&&w->age>(unsigned)(rate/18)){
+   if(!finger.string_no&&ch==1&&kind!=3&&kind!=4&&!w->manual&&w->age>(unsigned)(rate/18)){
     if(styles[bank].power)fade(w,bpm>145?.99892f:.99945f);
     else if(auto_strum&&kind==0&&step%8==0)fade(w,.99918f);
     else if(bpm>135)fade(w,.99978f);
@@ -144,7 +144,7 @@ static void emit(int ch,int note,float amp,int wait,int kind){
  Voice *w=v+idx;
  // Preserve continuity at the channel input if all 18 voices are occupied.
  if(w->gain>.0008f)residue[w->ch]+=w->recent_out;
- w->recent_out=0;w->arranged=auto_line;
+ w->recent_out=0;w->arranged=auto_line;w->finger=finger;
  w->ch=ch;w->id=id;w->note=note;w->age=0;w->manual=kind==3;
  w->stream=data_pl+clip->start;w->a=w->b=w->decoded=0;w->limit=clip->frames;
  // Small human variations stay local to the player. Neither tempo nor
@@ -158,7 +158,7 @@ static void emit(int ch,int note,float amp,int wait,int kind){
  w->attack=ch==7?.00022f:ch==4?.0014f:ch<3?.048f:.43f;w->env=0;
  w->tone=ch==0?.76f:ch==1?.68f:ch==2?.34f:.95f;
  w->goal=velo;w->bend=w->vib=0;
- if(ch==4){w->vib=.0032f;w->speed*=.993f;w->bend=.0009f;}
+ if(ch==4){w->vib=.0016f;w->speed*=.997f;w->bend=.0018f;}
  if(ch<2){
   if(kind==5){w->speed*=.891f;w->bend=.00068f;}
   if(kind==6)w->vib=.0047f;
@@ -209,4 +209,7 @@ static void emit(int ch,int note,float amp,int wait,int kind){
  w->damp*=1.f-78.f*trim*trim/rate;
  arm_string(w,idx,kind,tuning);
  meters[ch]=100;last[ch]=note;
+}
+static void emit(int ch,int note,float amp,int wait,int kind){
+ emit_finger(ch,note,amp,wait,kind,(Fingering){0,0});
 }

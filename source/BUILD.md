@@ -1,14 +1,12 @@
-# Local build and checks
+# Porchlight 0.6.3 Lab 4 · E5D35056
 
-Reference environment · Linux x86-64, Bash, Git, GCC, curl, Python 3.12.16, Pillow 13.0.0, mido 1.3.3, Node 24.24.0. Use a fresh unpacked directory and a separate empty dependency directory. Run the blocks in one shell from the project root. These are previously exercised commands for the archived release. Creating this private export did not rebuild firmware.
-
-## Integrity and build
-
-The initial manifest covers the source snapshot before any local build. Use the packaged headers unchanged. No download of audio or fonts is required beyond the pinned build dependencies.
+Run these commands from the **root of the v0.6.3-lab4 source tree** in Bash on x86-64 Linux. The kit includes a complete source snapshot. No additional patches are needed to build it. Use a clean dependency folder and the specified revisions. The checks run locally and use a simulated target.
 
 ```bash
-sha256sum -c SHA256SUMS
-sha256sum -c UPSTREAM.sha256
+set -eu
+(cd source && sha256sum -c SHA256SUMS)
+bash tools/test
+cd source
 set -eu
 mkdir -p ../porch-deps
 D="$(cd ../porch-deps && pwd)"
@@ -34,60 +32,33 @@ echo "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4  $T/uboot
 echo "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b  $T/cfg_tool.bin" | sha256sum -c -
 echo "41167491bffed4651750719c973d2758adeb9021a5670d02d6a53c85ed80ea7d  $T/cfg/eq_cfg_hw.bin" | sha256sum -c -
 sh build.sh
-(cd firmware/build && sha256sum -c ../../RELEASE.sha256)
-```
-
-The output is firmware/build/porchlight-0.5.3-rc1.fwsc. Check the digest before using any image. The application ID, build ID and reference size are in README.md. If checking a separately supplied release asset, put it at the project root in a disposable working copy and use these checks.
-
-```bash
-sha256sum -c RELEASE.sha256
-cmp porchlight-0.5.3-rc1.fwsc firmware/build/porchlight-0.5.3-rc1.fwsc
+cp firmware/build/porchlight-0.6.3-lab4.fwsc .
+echo "b6d3d472dc06fb778084e015058755ded3c96855390100887a68b4102eb030de  porchlight-0.6.3-lab4.fwsc" | sha256sum -c -
 python3 audit.py
 ```
 
-The audit uses the built app and loader, a file-backed simulator and a fake device backend. It needs the pinned base and the candidate at the project root.
+## Tests
 
-## Host checks
+The suite checks the 44.1 kHz frame clock, the 125/126 BPM boundary, track variation, panel controls, recording and playback. Compile tools/events.c with -iquote source/firmware to export PLAY (0) and the 16 pad event sequences for each of the 64 arrangements. The source includes generated display and audio tables. Rebuilding the firmware uses those tables directly.
 
-```bash
-export ASAN_OPTIONS=detect_leaks=0
-for i in codec strings isolation hand; do
-  cc -std=c11 -O1 -no-pie -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer tests/$i.c -lm -o "$D/$i"
-  "$D/$i"
-done
-```
+## Listening
 
-## Optional CPU and LCD tests
-
-A live WASM URL can change. Stop if a digest differs. The following uses the current candidate only. The working directory for captures is disposable.
+Compile the desktop test renderer in the kit root. Its arguments are city index, pad index (−1 for PLAY), solo bit mask (0 for mix), bars, bank index and optional track/delta pairs. Tracks are zero based, −1 selects the whole band. The output is 44.1 kHz interleaved stereo with a one-second tail.
 
 ```bash
-git clone --no-checkout https://github.com/joakimeriksson/fm1-emu.git "$D/emu"
-git -C "$D/emu" checkout --detach 05c3ba2389966c64c2103e7dcae3740dcaf458d6
-export EMU="$D/emu/web"
-curl -fLsS https://joakimeriksson.github.io/fm1-emu/fm1_web.wasm -o "$EMU/fm1_web.wasm"
-echo "59b6acd478b904a5116c1f75380f46232a1ad080ec39baed382a73da8507bb6f  $EMU/fm1_web.wasm" | sha256sum -c -
-echo "33fabc20a8b823a550ab9b2064b5904d87d5f3d6ad6eaeced90562fb0b77bd75  $EMU/worklet.js" | sha256sum -c -
-echo "2c15655e5e68c9bb4660c85c5898440902851dcdb9effdecdf7dd41a4115d5e3  $EMU/persistence.js" | sha256sum -c -
-A="$PWD"
-B="$A/firmware/build/porchlight-0.5.3-rc1.fwsc"
-mkdir -p reports/lcd
-(
-  cd reports/lcd
-  node "$A/tests/motion.cjs" "$B"
-  node "$A/tests/keys.cjs" "$B"
-  TIMING=1 node "$A/tests/load.cjs" "$B" 240
-)
+cc -std=c11 -O2 -iquote source/firmware tools/render.c -lm -o render
+./render 0 -1 0 4 0 1 1 > guitar2.f32
+ffmpeg -f f32le -ar 44100 -ac 2 -i guitar2.f32 guitar2.wav
 ```
 
-## Optional comparison with the previous release
+The kit has no USB installation step. Back up the device first. Physical controls, analog output and sustained on-device load still require hardware checks. Refer to README.md for slot compatibility and the song reference table.
 
-For these commands only, supply the candidate separately at the project root and an authorized original 0.5.2 RC1 at rollback/porchlight-0.5.2-rc1.fwsc. Neither image is included. verify.py checks both exact hashes. The full comparison suite also requires the emulator above. Historical helper tests may require older source trees or other fixtures.
+## Browser audio
 
-```bash
-python3 verify.py
-python3 tests/map.py rollback/porchlight-0.5.2-rc1.fwsc porchlight-0.5.3-rc1.fwsc
-bash tests/run-A.sh
+The offline player uses WebAssembly compiled from the same C engine. To rebuild the module from the kit root, use Zig 0.13.0.
+
+```sh
+zig cc -target wasm32-freestanding -std=c11 -O3 -fno-builtin -ffreestanding -nostdlib -ffp-contract=off -iquote source/firmware -Wl,--no-entry -Wl,--export=audition -Wl,--export=audio_address -Wl,--export-memory -Wl,--strip-all tools/listen.c -o band.wasm
 ```
 
-The audio generator sources document provenance. Running them is outside the standard build and would replace packed headers. The original intermediate Studio FLAC is not included. CLIPS.tsv records the selected sound inputs in place of the original build log.
+The player embeds this module as wasm64. For comparison it reconstructs the Lab 3 module from two unique sections and the common sample payload. The exported audition function expects a zero-based city and bank, channel (-1 for the band), a one-based variation number, bars and riff (0 for PLAY, 1 to 16 for the lower keyboard).

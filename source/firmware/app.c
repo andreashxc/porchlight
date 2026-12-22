@@ -7,6 +7,11 @@ static volatile int tomb,write_pl,read_pl,ps[58];
 static int pq[64][3],pl_oct,pl_keys_page,pl_dirty;
 static uint32_t held_pl,keys_pl,notice_time,pop_time,bank_time;
 static int pop=0,bank_wave,prev_master=-1,master_pct;
+enum { POP_OCTAVE=11, POP_OCT_LIMIT, POP_SECTION, POP_FILL, POP_FOLLOW, POP_SCALE };
+static uint32_t edit_time;
+static int hold_edit;
+static int song_key(int mode){return mode?7+mode:10;}
+static int octave_pop(int pane){return pane==POP_OCTAVE||pane==POP_OCT_LIMIT;}
 static int held_pad[27];
 static const char *const play_modes[]={"ONE SHOT","LOOP","HOLD"};
 static void show_pl(int k){pop=k;pop_time=plat_ms();pl_dirty=1;}
@@ -14,7 +19,7 @@ static char notice_pl[26];
 static const int pl_btn[]={B_FX,B_SEL,B_ENV,B_LFO};
 static const int pl_key[]={0,2,4,6,7,9,11,12,14,16,18,19,21,23,24,26};
 static const int high_pl[]={1,3,5,8,10,13,15,17,20,22,25};
-static const char *const pl_names[]={"URBANA","KANSAS CITY","CHAMPAIGN","OAK PARK","SEATTLE","AUSTIN","MILWAUKEE","DENVER","WESTPORT","MADISON","CHICAGO","BROOKLYN"};
+static const char *const pl_names[]={"URBANA","KANSAS CITY","CHAMPAIGN","OAK PARK","SEATTLE","AUSTIN","MILWAUKEE","DENVER","WESTPORT","MADISON","CHICAGO","BROOKLYN","BERWYN","LOGAN SQUARE","WICKER PARK","ELGIN"};
 static const char *const pl_pads[]={"TAPPING","CASCADE","PULL-OFF","CHIMES","OCTAVES","TRILL","RISE","RESOLVE","WINDOWS","SKIP","REVERSE","HALF","PEDAL","FIVES","THREAD","LANDING"};
 static const char *const pl_groups[]={"RIFFS","EUCLID","PHASE","MIRROR"};
 static int page,live,pressed[27],band_mode,shape;
@@ -31,14 +36,14 @@ static const char *const part_names[][8]={
  {"STYLE","HOLD","FIFTH","SYNC","GROUP","OCTAVE","PULSE","WALK"},
  {"STYLE","RIM","HALF","SYNC","GROUP","TOMS","PUNK","RIDE"}
 };
-static const char *const roles_pl[]={"LEAD","RHYTHM","LOW","BEAT","HORN","PERC","MALLET","PAD"};
+static const char *const roles_pl[]={"LEAD","RHYTHM","LOW","BEAT","BRASS","PERC","MALLET","PAD"};
 static const char *setting_pl(int ch,int var){
  static const char *const base_pl[]={"MELODY","BACKING","BASSLINE","GROOVE","PHRASE","BRUSHES","CHIMES","STRINGS"};
  if(!var)return base_pl[ch];
  return ch<4?part_names[ch][var]:"OFFSET";
 }
 static int edit,slot,used,confirm,measure,cell,link_pl;
-static const char *const labels[]={"GTR 1","GTR 2","BASS","DRUMS","SAX","BRUSH","VIBES","STR"};
+static const char *const labels[]={"GTR 1","GTR 2","BASS","DRUMS","TRUMPET","BRUSH","VIBES","STR"};
 typedef struct { int magic,style,tempo,key,mutes,loop,gains[8]; } Patch;
 static void request_pl(int op,int a,int b){
  int w=write_pl;if(((w+1)&63)==read_pl)return;
@@ -49,7 +54,7 @@ static void cache_pl(void){for(int i=0;i<58;i++)ps[i]=pl_status(i);}
 void app_init(void){
  write_pl=read_pl=tomb=pl_keys_page=pl_oct=held_pl=keys_pl=0;notice_pl[0]=0;
  shape=page=live=edit=slot=used=confirm=measure=cell=link_pl=0;band_mode=2;
- pop=bank_wave=0;prev_master=-1;
+ hold_edit=pop=bank_wave=0;prev_master=-1;
  pl_init(44100);
  Patch q;
  if(plat_store_load(OBJ_SETTINGS,&q,sizeof q)==sizeof q && q.magic==0x504c3032){
@@ -79,19 +84,37 @@ void app_render(int32_t *lr,uint32_t n,uint32_t master_q12){
 }
 static int cover_pl=-1;
 static int clip_pl(int,int,int);
+// One byte per decoded pixel. No allocation in the render interrupt.
+// The offline encoder rejects unreachable intervals and checks every plane.
 static void pl_image(int style){
- // Decode only the selected cover. 12 source palettes and all pixels retained.
- static unsigned char pixels[9600];
- cover_pl=clip_pl(style,0,11);
- int end=cover_start[cover_pl+1],at=0;
- for(int i=cover_start[cover_pl];i<end;){
-  int val=porch_art[i++],count=1;
-  if(val==255){count=porch_art[i++];val=porch_art[i++];}
-  while(count--)pixels[at++]=(unsigned char)val;
+ static unsigned char pixels[240*80];
+ static unsigned short freq[256][16],sum[256];
+ int b=clip_pl(style,0,PL_STYLES-1),full=!b||b>=12;
+ int width=full?240:156;
+ if(cover_pl!=b){
+  for(int i=0;i<256;i++){
+   sum[i]=16;for(int k=0;k<16;k++)freq[i][k]=1;
+  }
+  int offset=cover_start[b],end=cover_start[b+1];
+  unsigned lo=0,hi=~0u,code=0;
+  for(int i=0;i<4;i++)code=(code<<8)|porch_art[offset++];
+  for(int i=0;i<(full?19200:8112);i++){
+   int key=(i?pixels[i-1]*16:0)+(i>=width?pixels[i-width]:0);
+   unsigned unit=(hi-lo)/sum[key];int x=0;
+   if(!unit)return;
+   while(x<15&&code-lo>=freq[key][x]*unit){lo+=freq[key][x]*unit;x++;}
+   hi=lo+unit*freq[key][x]-1;
+   pixels[i]=x;sum[key]+=8;freq[key][x]+=8;
+   while((lo^hi)<0x1000000u){
+    if(offset>=end)return;
+    code=(code<<8)|porch_art[offset++];lo<<=8;hi=(hi<<8)|255;
+   }
+  }
+  cover_pl=b;
  }
  for(int y=0;y<80;y++)for(int x=0;x<240;x++){
-  int j=cover_pl?y*52/80*156+x*156/240:y*240+x;
-  cv_pset(x,y,porch_pal[cover_pl*16+((pixels[j/2]>>((j&1)*4))&15)]);
+  int j=full?y*240+x:y*52/80*156+x*156/240;
+  cv_pset(x,y,porch_pal[b*16+pixels[j]]);
  }
 }
 #define PL_INK RGB(17,20,38)
@@ -123,6 +146,14 @@ static void slot_pl(int n,int save){
  }else app_say("EMPTY SLOT","");
  confirm=0;pl_dirty=1;
 }
+// One-based front panel. Keep the legacy seed byte (17 at power-up)
+// and the original part offsets so old songs recall identically.
+static int variation_number(int ch){
+ return 1+((pl_variant(ch)-17)&255);
+}
+static int variant_target(void){
+ return song_pl[1]>=PL_SCORED&&((!edit&&shape)||edit==1)?live:-1;
+}
 static int addr_pl(void){return ((4*(ps[2]>=4)+measure)*8+live)*16+cell;}
 static int display_pl(int i){
  int idx=8*(ps[2]>=4)+live;
@@ -134,7 +165,7 @@ static int display_pl(int i){
  if(edit==3)return song_pl[DRIVE+i];
  if(edit==4)return i==0?measure+1:i==1?v<2?v:live==3?v-128:v:i==2?(flag>>3)&15:flag&7;
  if(edit==5)return i==0?song_pl[9]:i==1?link_pl+1:i==2?song_pl[10+link_pl]:song_pl[SWING];
- if(edit==6)return song_pl[i==0?SEED:i==1?MORPH:i==2?ROTATE:EVOLVE];
+ if(edit==6)return i? song_pl[i==1?MORPH:i==2?ROTATE:EVOLVE]:variation_number(-1);
  if(edit==7)return slot+1;
  return ps[24+page*4+i];
 }
@@ -165,14 +196,19 @@ static void knob_pl(int i,int d){
   if(i==1)link_pl=clip_pl(link_pl+d,0,song_pl[9]-1);
   if(i==2)request_pl(PL_SET,10+link_pl,d>0);
   if(i==3)request_pl(PL_SET,SWING,song_pl[SWING]+d);
- }else if(edit==6)request_pl(PL_SET,i==0?SEED:i==1?MORPH:i==2?ROTATE:EVOLVE,display_pl(i)+d);
+ }else if(edit==6){
+  if(!i)request_pl(PL_VARIANT,-1,d);
+  else request_pl(PL_SET,i==1?MORPH:i==2?ROTATE:EVOLVE,display_pl(i)+d);
+ }
  else if(!edit)request_pl(PL_LEVEL,page*4+i,display_pl(i)+d*2);
 }
 static void panel_pl(void){
  uint32_t b=plat_buttons(),k=plat_keys(),e=b&~held_pl;
+ if(!(b&(1u<<B_EDIT))||e||k!=keys_pl)hold_edit=0;
+ if(cell>=ps[PL_GRID])cell=0;
  int delta=plat_enc(EN_PRESET);
  if(delta&&edit!=7){
-  pop=0;
+  hold_edit=0;pop=0;
   if(ps[13])app_say("END REC FIRST","");
   else request_pl(PL_BANK,delta,1);
  }
@@ -190,13 +226,14 @@ static void panel_pl(void){
   master_pct=pct;pl_dirty=1;
  }
  delta=plat_enc(EN_SELECT);
- if(delta){show_pl(5);if(edit==7){slot=clip_pl(slot+delta,0,7);confirm=0;}else request_pl(PL_TEMPO,ps[5]+delta,0);pl_dirty=1;}
+ if(delta){hold_edit=0;show_pl(5);if(edit==7){slot=clip_pl(slot+delta,0,7);confirm=0;}else request_pl(PL_TEMPO,ps[5]+delta,0);pl_dirty=1;}
  delta=plat_enc(EN_ALGO);if(delta&&edit!=7){
-  show_pl(6);if(pl_keys_page)request_pl(PL_SHIFT,ps[7]+delta,0);
-  else{request_pl(PL_SET,SEED,song_pl[SEED]+delta);pl_dirty=1;}
+  hold_edit=0;show_pl(6);if(pl_keys_page)request_pl(PL_SHIFT,ps[7]+delta,0);
+  else{request_pl(PL_VARIANT,variant_target(),delta);pl_dirty=1;}
  }
  if(e||k!=keys_pl)pl_dirty=1;
- if(e||((k^keys_pl)&k))pop=0;
+ // A played note must not erase the octave feedback before the next frame.
+ if(e||(!octave_pop(pop)&&((k^keys_pl)&k)))pop=0;
  if((e&(1u<<B_HOME))&&(b&(1u<<B_GLO))&&!edit&&!pl_keys_page){
   band_mode=(band_mode+2)%3;shape=0;request_pl(PL_SOLO,0,0);app_say(band_mode==2?"EASY":band_mode?"BAND / PARTS":"CHORDS","");
  }else if(e&(1u<<B_HOME)){
@@ -217,14 +254,27 @@ static void panel_pl(void){
   }
  }else{
   if(e&(1u<<B_GLO)){page^=1;live=4*page+(live%4);if(ps[57])request_pl(PL_SOLO,1<<live,0);notice_pl[0]=0;}
-  if(e&(1u<<B_EDIT)){shape=0;edit=(edit+1)%7;notice_pl[0]=0;}
+  if(e&(1u<<B_EDIT)){
+   hold_edit=!edit&&!shape&&!ps[13]&&b==(1u<<B_EDIT);
+   edit_time=plat_ms();shape=0;edit=(edit+1)%7;notice_pl[0]=0;
+  }
+  if(hold_edit&&edit==1&&plat_ms()-edit_time>=550u){
+   edit=5;hold_edit=pop=0;pl_dirty=1;
+  }
 
   for(int i=0;i<4;i++){
    int ch=4*page+i;delta=plat_enc(EN_K1+i);
-   if(delta){show_pl(i+1);knob_pl(i,delta);pl_dirty=1;}
+   if(delta){hold_edit=0;show_pl(i+1);knob_pl(i,delta);pl_dirty=1;}
    if(e&(1u<<pl_btn[i])){
     if(edit==1||edit==4)live=ch;
-    else if(edit==5&&i==0){request_pl(PL_FIT,ps[2]>=4,live);app_say("FIT",labels[live]);}
+    else if(edit==5&&i==0){
+     int has=0;
+     for(int j=0;j<4;j++)for(int t=0;t<ps[PL_GRID];t++)
+      if(song_pl[128+2*((4*(ps[2]>=4)+j)*128+16*live+t)]>1)has=1;
+     if(live==3||live==5)app_say("PITCHED PART","");
+     else if(!has)app_say("NO NOTES","");
+     else{request_pl(PL_FIT,ps[2]>=4,live);app_say("FIT",labels[live]);}
+    }
     else if(edit==2){measure=i;request_pl(PL_CHORD,display_pl(i),0);}
     else if(edit==3){
      if(i<2)request_pl(PL_SET,ART,(song_pl[ART]+(i?1:5))%6);
@@ -247,12 +297,17 @@ static void panel_pl(void){
   if(e&(1u<<B_SEQ)){request_pl(PL_REPEAT,(ps[8]+1)%3,0);show_pl(8);}
   if(e&(1u<<B_ARP)){if(ps[13])request_pl(PL_REC,0,0);pl_keys_page^=1;if(edit==4)edit=0;}
   if(e&(1u<<B_REC)){request_pl(PL_REC,!ps[13],0);pl_keys_page=1;edit=0;}
-  if(!pl_keys_page){
+  if(!pl_keys_page&&!ps[13]){
    if(e&((1u<<B_OCTDN)|(1u<<B_OCTUP))){show_pl(9);bank_time=plat_ms();bank_wave=1;}
-   if(e&(1u<<B_OCTDN))request_pl(PL_SET,GROUP,song_pl[GROUP]+3);
-   if(e&(1u<<B_OCTUP))request_pl(PL_SET,GROUP,song_pl[GROUP]+1);
-  }else if((e&(1u<<B_OCTDN))&&pl_oct>-1)pl_oct--;
-  if(pl_keys_page&&(e&(1u<<B_OCTUP))&&pl_oct<1)pl_oct++;
+   if(e&(1u<<B_OCTDN))request_pl(PL_CUT,-1,0);
+   if(e&(1u<<B_OCTUP))request_pl(PL_CUT,1,0);
+  }else if(e&((1u<<B_OCTDN)|(1u<<B_OCTUP))){
+   int previous=pl_oct;
+   if((e&(1u<<B_OCTDN))&&pl_oct>-1)pl_oct--;
+   if((e&(1u<<B_OCTUP))&&pl_oct<1)pl_oct++;
+   int limit=pl_oct==previous&&pl_oct!=0;
+   show_pl(limit?POP_OCT_LIMIT:POP_OCTAVE);
+  }
   for(int i=0;i<27;i++)if((k^keys_pl)&(1u<<i)){
    if(!(k&(1u<<i))){
     if(held_pad[i]){request_pl(PL_PAD_UP,held_pad[i]-1,0);held_pad[i]=0;}
@@ -260,7 +315,11 @@ static void panel_pl(void){
     pressed[i]=0;continue;
    }
    int p=-1;for(int j=0;j<16;j++)if(i==pl_key[j])p=j;
-   if(edit==4&&p>=0){cell=p;continue;}
+   if(edit==4&&p>=0){
+    if(p<ps[PL_GRID])cell=p;
+    else app_say(ps[PL_GRID]==12?"12 STEPS":"14 STEPS","");
+    continue;
+   }
    if(edit==4){
     int n=live==3?128|(1<<(i%7)):53+i+12*pl_oct;
     request_pl(PL_STEP,addr_pl(),n+256*(96+song_pl[ART]));continue;
@@ -280,11 +339,11 @@ static void panel_pl(void){
     }else if(j<11&&!edit&&band_mode&&!ps[13]){
      request_pl(PL_COMBO,j,0);app_say(ps[2]>=4?"CHORUS /":"VERSE /",combo_names[j]);
     }else if(j<11){request_pl(PL_CHORD,code[j],0);if(edit==2)request_pl(PL_SET,CHORD+(ps[2]>=4)*4+measure,code[j]);}
-   }else if(p<8||edit!=5){held_pad[i]=p+16*song_pl[GROUP]+1;request_pl(PL_PAD,held_pad[i]-1,0);}
-   else if(p<11)request_pl(PL_SECTION,(p-7)%3,0);
-   else if(p==11)request_pl(PL_FILL,0,0);
-   else if(p==12)request_pl(PL_SET,8,(ps[40]+1)%3);
-   else if(p==13)request_pl(PL_SET,7,!ps[39]);
+   }else if(p<8||edit!=5){held_pad[i]=p+16*(ps[PL_NEXT_CUT]<0?song_pl[GROUP]:ps[PL_NEXT_CUT])+1;request_pl(PL_PAD,held_pad[i]-1,0);}
+   else if(p<11){request_pl(PL_SECTION,(p-7)%3,0);show_pl(POP_SECTION);}
+   else if(p==11){request_pl(PL_FILL,0,0);show_pl(POP_FILL);}
+   else if(p==12){request_pl(PL_SET,8,(ps[40]+1)%3);show_pl(POP_FOLLOW);}
+   else if(p==13){request_pl(PL_SET,7,!ps[39]);show_pl(POP_SCALE);}
    else if(p==14){request_pl(PL_VARY,(ps[2]>=4)*8+live,0);app_say("VARY",labels[live]);}
    else {request_pl(PL_UNDO,-1,0);app_say(ps[35]?"UNDO":"NO CHANGES","");}
   }
@@ -299,9 +358,16 @@ static void pl_num(char *p,int val){
  *p++='0'+val%10;*p=0;
 }
 
+// Printed numbers refer to the 16 lower keys only. One cell = one step.
+static const unsigned char first_bar[]={1,7,6,5,0,2,0,3,0,5,0,0};
+static int try_bar(void){
+ return variation_number(0)==1&&pl_keys_page&&!ps[0]&&!edit&&!shape&&!live&&!pl_oct&&
+        ps[6]==0&&(song_pl[1]<PL_SCORED||!song_pl[GROUP])&&ps[PL_GRID]==12&&!ps[2]&&!ps[14]&&ps[38]==3&&
+        !song_pl[HOOK]&&!song_pl[VAR]&&!song_pl[ROTATE];
+}
 #include "night.h"
 static void draw_pl(void){
- int b=clip_pl(ps[6],0,11),n=b==5?12:b==2||b==10?14:16,p=ps[3];
+ int b=clip_pl(ps[6],0,PL_STYLES-1),n=ps[PL_GRID],p=ps[3];
  uint32_t light=ps[0]?1u<<B_PLAY:0;
  if(page)light|=1u<<B_GLO;
  if(ps[13])light|=1u<<B_REC;
@@ -310,17 +376,43 @@ static void draw_pl(void){
  if(!pl_keys_page)light|=1u<<B_ARP;
 
 
- int d=ps[10],r=(night_roots[b]+ps[7]+12)%12;
+ int d=ps[10],r=(ps[PL_ROOT]+ps[7]+12)%12;
  const int *intervals=night_steps;
- if(edit!=7)for(int i=0;i<4;i++){
-  int on=!(ps[9]&(1<<(4*page+i)));
-  if(edit?on:(i==1||shape==(i?i:1)))light|=1u<<pl_btn[i];
- }
+ // Bright means engaged. Mid calls out a choice. Glow marks an action.
+ uint32_t dim=0,mid=0,choices=0;
+ if(edit!=7){
+  dim=(1u<<B_EDIT)|(1u<<B_HOME)|(1u<<B_PLAY)|(1u<<B_ARP)|(1u<<B_SEQ)|
+      (1u<<B_GLO)|(1u<<B_REC)|(1u<<B_OCTDN)|(1u<<B_OCTUP);
+  if(!ps[0])dim|=1u<<B_SAVE;
+  for(int i=0;i<4;i++){
+   if(edit==5&&(i||live==3||live==5))continue;
+   if(edit==6&&!i&&ps[3]<0)continue;
+   int focus=edit==1||edit==4?live==4*page+i:edit==2?measure==i:
+             !edit?(i==1||shape==(i?i:1)):0;
+   if(focus)light|=1u<<pl_btn[i];
+   else dim|=1u<<pl_btn[i];
+  }
+  if(edit==5&&pl_keys_page)mid|=1u<<B_ARP;
+ }else dim=(1u<<B_HOME)|(1u<<B_SAVE)|(1u<<B_PLAY);
  np_draw(b,n,p,r);
  uint32_t guide=0,lit=0;
  if(edit==7){lit=1u<<pl_key[slot];for(int i=0;i<8;i++)if(used&(1<<i))guide|=1u<<pl_key[i];}
- else if(edit==4){lit=1u<<pl_key[cell];for(int i=0;i<n;i++)if(song_pl[128+2*(addr_pl()-cell+i)]>1)guide|=1u<<pl_key[i];}
- else if(!pl_keys_page){
+ else if(edit==4){
+  lit=1u<<pl_key[cell];
+  for(int i=0;i<n;i++){
+   guide|=1u<<pl_key[i];
+   if(song_pl[128+2*(addr_pl()-cell+i)]>1)choices|=1u<<pl_key[i];
+  }
+  for(int i=0;i<11;i++)guide|=1u<<high_pl[i];
+ }else if(edit==5&&!pl_keys_page){
+  for(int i=0;i<16;i++)guide|=1u<<pl_key[i];
+  for(int i=0;i<11;i++)guide|=1u<<high_pl[i];
+  for(int i=8;i<11;i++)choices|=1u<<pl_key[i];
+  lit|=1u<<pl_key[song_key(ps[37])];
+  if(ps[34])lit|=1u<<pl_key[11];
+  if(p>=0&&p%16<8)lit|=1u<<pl_key[p%16];
+  if(ps[12]>=0&&ps[12]%16<8)lit|=1u<<pl_key[ps[12]%16];
+ }else if(!pl_keys_page){
   for(int i=0;i<16;i++)guide|=1u<<pl_key[i];
   if(!edit&&band_mode){
    int combo=band_mode==2?song_pl[VAR+(ps[2]>=4)*8+live]:pl_combo(ps[2]>=4);
@@ -328,16 +420,20 @@ static void draw_pl(void){
    if(combo>=0)lit|=1u<<high_pl[combo];
    if(band_mode==2&&ps[57])lit|=1u<<high_pl[8];
   }
-  if(edit==5)lit|=1u<<pl_key[ps[37]?7+ps[37]:10];
+  if(edit||!band_mode)for(int i=0;i<11;i++)guide|=1u<<high_pl[i];
   if(p>=0)lit|=1u<<pl_key[p%16];
   if(ps[12]>=0)lit|=1u<<pl_key[ps[12]%16];
-  if(bank_wave)for(int i=0;i<4;i++)lit|=1u<<pl_key[4*song_pl[GROUP]+i];
+  if(bank_wave&&song_pl[1]<PL_SCORED)for(int i=0;i<4;i++)lit|=1u<<pl_key[4*song_pl[GROUP]+i];
+  if(!edit&&song_pl[1]>=PL_SCORED)mid|=(1u<<B_OCTDN)|(1u<<B_OCTUP);
   if(ps[0]&&ps[1]>=0&&ps[1]<n&&edit!=5)lit|=1u<<pl_key[ps[1]];
  }else for(int i=0;i<27;i++){
-  int note=(53+i+12-night_roots[b])%12;
+  int note=(53+i+12-ps[PL_ROOT])%12;
   for(int j=0;j<5;j+=2)if(note==intervals[(d+j)%7])guide|=1u<<i;
  }
- plat_lights(light|held_pl,keys_pl|lit,0,guide,2);
+ if(try_bar())for(int i=0;i<12;i++)if(first_bar[i])
+   choices|=1u<<pl_key[first_bar[i]-1];
+ plat_lights(light|held_pl,keys_pl|lit,dim,guide,2);
+ plat_lights_mid(mid,choices);
 }
 void app_ui_init(void){np_valid=0;cover_pl=-1;pl_dirty=1;draw_pl();}
 void app_frame(void){
