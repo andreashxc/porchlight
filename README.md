@@ -1,6 +1,6 @@
 [![Porchlight 0.6.3 demo on the FM-1 emulator · Urbana, Kansas City, Berwyn and Oak Park](docs/demo-063.gif)](https://porchlight.manuilov.com/watch/)
 
-[Watch the demo](https://porchlight.manuilov.com/watch/) · 40 s · [Play in your browser](https://porchlight.manuilov.com/) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
+[Watch the demo](https://porchlight.manuilov.com/watch/) · [Play in your browser](https://porchlight.manuilov.com/) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
