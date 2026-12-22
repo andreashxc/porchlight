@@ -1,20 +1,20 @@
 # porchlight
 
-M-VAVE FM-1 上的 Midwest Emo  /  演奏指南  /  0.6.3 Lab 4
+M-VAVE FM-1 上的 Midwest Emo  /  演奏指南  /  0.6.3
 
 ## 01 / 快速上手
 
-Porchlight 是为 M-VAVE FM-1 设计的第三方固件。弹一段 Riff，听两把吉他在贝斯和鼓的节奏中互相呼应。你可以边演奏边切换声部的演奏方式，录下自己的旋律，再把主歌和副歌串成一首歌。
+Porchlight 是 M-VAVE FM-1 的第三方固件。弹一段 Riff，听两把吉他在贝斯和鼓的伴奏下交替呼应。你可以边弹边换声部，录下自己的旋律，再把主歌和副歌编成一首歌。
 
-调低 MASTER。上下两排分别从左向右数。下排 16 个键，上排 11 个键。请从一首空白歌曲开始。
+用 MASTER 调低音量，从一首新歌开始。两排琴键分别从左往右数，下排 16 个，上排 11 个。
 
-![FM-1 · PLAY / OCT +](controls.svg)
+![FM-1 · Urbana A · PLAY/STOP · OCT +](controls.svg)
 
 ### 第一次即兴演奏
 
-1. 按 HOME。用 PRESETS 选择 Urbana 的 A 组。按 PLAY/STOP，听两把吉他以 70 BPM 奏出 6/8 拍。
+1. 按 HOME。转动 PRESETS 选中 Urbana，用 OCT −/+ 选 A 组。按 PLAY/STOP，听两把吉他以 70 BPM 奏出 6/8 拍。
 
-2. 按一次 OCT +。实心卡片表示当前组。带下划线的 B 在下一小节开始。听两小节，留意小号。
+2. 按一次 OCT +。实心方块表示当前组，带下划线的 B 组从下一小节开始。听听接下来两小节的小号。
 
 3. 按下排 1，用乐句接替主旋律。按 HOME 恢复原旋律。按 PLAY/STOP 停止乐队。
 
@@ -22,11 +22,11 @@ Porchlight 是为 M-VAVE FM-1 设计的第三方固件。弹一段 Riff，听两
 
 **1  7  6  5  ·  2  /  ·  3  ·  5  ·  ·**
 
-停止播放，回到 Urbana A、Gtr 1、变奏 1 和 Oct 0。按 ARP 进入 Keys。Try 显示下排键号。每格是一个十六分音符，圆点处无需再按键。按 REC 开始录音（第 3 页）。
+停止播放。从新歌的 Urbana A 主歌开始，选择 Gtr 1 和变奏 1。按 ARP 进入 Keys，设为 Oct 0。Try 显示下排键号。每格是一个十六分音符，圆点处不用按键。按 REC 开始录音。
 
 ## 02 / 演奏时的操作
 
-MASTER 调总音量，SELECT 调速度（55–205 BPM）。按 SEL 依次选择音轨。GLO 切换音轨组，保留组内位置。K1、K2 控制上面两格，K3、K4 控制下面两格。
+MASTER 调音量，SELECT 调速度（55–205 BPM）。SEL 依次选择八条音轨。GLO 切换两组音轨，保留组内位置。K1、K2 调上方两格，K3、K4 调下方两格。
 
 | 混音器 | K1 | K2 | K3 | K4 |
 | --- | --- | --- | --- | --- |
@@ -35,9 +35,11 @@ MASTER 调总音量，SELECT 调速度（55–205 BPM）。按 SEL 依次选择�
 
 数字是当前段落的音量，下划线标出所选音轨。M 表示静音或音量为零，S 表示独奏，> 表示等待切换。HOME 选回 Gtr 1，取消独奏、结束录音并停止现场演奏的 Riff。上排琴键的模式不变。
 
-### 切换声部 / Easy 上排琴键
+### Easy / 上排 1–8 选声部演奏型，下排 1–16 弹 Riff
 
-上排第 1–8 键切换当前段落中所选音轨的声部，从下一个音符或鼓点开始生效。所选键会亮起。第 1 键恢复原有风格的节奏型。在第二组音轨中，第 2–8 键将节奏型移位 1–7 步。
+![Easy · OFFSET ↑ 2–8 · Riffs ↓ 1–16](rows.svg)
+
+先按 HOME，再按 GLO 选中 Trumpet。按 SEL 可切到 Brush、Vibes 或 Str。在 Easy 下，上排 2–8（OFFSET）改变节奏。在原始变奏中，节奏型会沿小节网格移位。按上排 1 恢复基本节奏型。选中的键会亮起，从下一个音或鼓点起生效。
 
 | 音轨 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,39 +48,39 @@ MASTER 调总音量，SELECT 调速度（55–205 BPM）。按 SEL 依次选择�
 | Bass | Bassline | Hold | Fifth | Sync | Group | Octave | Pulse | Walk |
 | Drums | Groove | Rim | Half | Sync | Group | Toms | Punk | Ride |
 
-第 9 键切换 SOLO，独奏跟随 SEL 所选的音轨。再按一次恢复合奏。第 10、11 键分别撤销和重做整首歌的编辑。如有待切换的声部，第一次按其中任一键会先清空队列。
+Easy 上排的 9 开关 SOLO，独奏跟随 SEL 选轨。10 撤销，11 重做。若有待切换项，先清空队列。
 
-在 Riff 主界面按住 GLO，连续按 HOME，依次切换 Easy → Band → Chords → Easy。在 Band 中，上排琴键同时切换 Gtr 2、贝斯和鼓的声部。在 Chords 中，上排琴键弹奏短促的和弦。
+在 Riff 界面按住 GLO，按 HOME 切换模式。Band 下上排同时改变 Gtr 2、贝斯和鼓，Chords 下上排弹短和弦。
 
 ### OCT 与 ALGORITHM
 
-在 Easy 中，OCT −/+ 同时切换 PLAY 编曲和 16 个乐句。停止时立即切换。STOP 会取消待切换项。SEQ 循环选择 ONE SHOT、LOOP、HOLD（按住时演奏）。
+在 Riffs 下用下排 1–16 触发 Riff。OCT −/+ 在下一小节切换 A–D 组，停止时立即切换。停止播放会取消预约。SEQ 选择 ONE SHOT、LOOP 或 HOLD（按住时播放）。
 
 **A** Riffs  /  **B** Euclid  /  **C** Phase  /  **D** Mirror
 
-OCT−/+ 切换下排 16 个琴键的乐句组。RIFFS 演奏旋律乐句，EUCLID 均匀分布起音，PHASE 让重复音型相对小节线移位，MIRROR 则倒转音符顺序并反转音程方向。
+RIFFS 演奏旋律乐句，EUCLID 均匀分布起音，PHASE 让重复音型相对小节线移位，MIRROR 则倒转音符顺序并反转音程方向。
 
-按 ARP 进入 Keys。OCT 调八度（−1、0、+1）。ALGORITHM 按半音移调（−5 到 +6）。从 0 左转两格到 −2，即降低一个全音。再按 ARP 返回。
+按 ARP 进入 Keys。下排 1–16 和上排 1–11 都弹单音。OCT 切换八度，ALGORITHM 按半音移调（−5 至 +6）。从 0 向左转两格为 −2。再按 ARP 回到 Riff。
 
 在 Urbana B 或 Oak Park D 听小号。其他组按 HOME，再按 GLO，先把 K1 调到 40–45。主歌和副歌的音量分别设置。
 
 ## 03 / 编曲与保存
 
-按 HOME，长按 EDIT 略超过半秒，看到 Song 后松开。数下排键。已选项高亮，其他选项微亮。
+按 HOME，用 SEL 选轨，再长按 EDIT 略超过半秒直到出现 Song。使用下排键，当前选择比其他选项更亮。
 
-![Song · 9 / 10 / 11 / 12](song.svg)
+![Song · ↓ 15 Vary · 16 Undo](song.svg)
 
-**9** Verse  **10** Chorus  **11** Auto  **12** Fill  /  **13** Follow  **14** Scale  **15** Vary  **16** Undo
+**9** Verse · **10** Chorus · **11** Auto · **12** Fill · **13** Follow · **14** Scale · **15** Vary · **16** Undo
 
-9 循环主歌，10 循环副歌，11 从头播放 Auto 编排，12 加花。Song 的 A/B 是主歌与副歌，和 OCT 的 A–D 分开选择。
+9 循环主歌，10 循环副歌，11 选择从头播放的 Auto，12 加入鼓花。Song 中的 A 和 B 代表主歌与副歌，与 OCT 选取的 A–D 编曲组相互独立。 下排 15（Vary）随机更换当前段所选轨道的演奏型。下排 16（Undo）先取消排队的切换。
 
-每段 4 小节，每小节一个和弦。Song 最多可排列 8 段 A 或 B。编辑一段会影响它的所有重复。试试 A A B A B B，共 24 小节。下排第 11 键从头启动 Auto，第 12 键触发鼓过门。播放时会在下一小节切换段落。
+每段 4 小节，每小节一个和弦。最多可串联 8 段 A 或 B，同一字母的段落共享修改。试试 A A B A B B，共 24 小节。播放时从下一小节切换段落。
 
 ### 录制与回放循环
 
-停止时在 Song 按 9。按 HOME，短按三次 EDIT 进入 Amp。用 ENV 选 Rec 4 bars。按 HOME，再用 SEL 选轨，按 REC。乐队开始演奏，进入 Keys。弹下排键。
+停止播放后，在 Song 按下排第 9 键。按 HOME，再短按三次 EDIT 打开 Amp。用 ENV 选择 4 bars。按 HOME，用 SEL 选择音轨，按 REC。伴奏开始，琴键进入 Keys 模式。用下排琴键演奏。
 
-若 REC 仍亮，再按一次。按 HOME，等主歌循环。PLAY/STOP 停止。音符对齐十六分音符。Rec 4 bars 只替换弹过的小节。Rec 1 bar 的第一个音会将本段整条音轨替换为单小节循环。
+若 REC 仍亮，再按一次。按 HOME，等主歌循环。PLAY/STOP 停止。音符对齐十六分音符。4 bars 只替换弹过的小节。1 bar 的第一个音会将本段整条音轨替换为单小节循环。
 
 ### 保存或载入歌曲 / Memory
 
@@ -90,11 +92,19 @@ OCT−/+ 切换下排 16 个琴键的乐句组。RIFFS 演奏旋律乐句，EUCL
 
 ## 04 / 声部与变奏
 
-在乐句主屏，ALGORITHM 改变全乐队。试试 1（原版）、2（切分）、3（延音）、4（留白）。从 1 左转一格是 256。
+### 变奏 / ALGORITHM
 
-要改变单轨，进入 FX、ENV 或 LFO，用 SEL 选轨并转动 ALGORITHM。在 Part 页用 K1 选轨。变奏作用于两段的自动声部。录制的步进优先。
+在 Riff 主界面用 ALGORITHM 按编号选择全乐队的 256 种变奏之一。从 1 向左转一格就是 256。 1 (Original) · 2 (Sync) · 3 (Ring) · 4 (Half).
 
-OCT 保留各轨变奏，换城市会重置。乐句主屏转动 ALGORITHM 会统一各轨。将 Band 设为 1 可重置。若已是 1，转到 2 再转回。
+要单独调整 8 条音轨中的一条，先按 HOME，再按 FX、ENV 或 LFO。用 SEL 选轨，转动 ALGORITHM（1–256）。在 Part 页面改用 K1 选轨。变奏影响主歌和副歌自动生成的音符，已录制的步优先。
+
+OCT 保留各轨变奏，切换预设会重置。乐句主屏转动 ALGORITHM 会统一各轨。将 Band 设为 1 可重置。若已是 1，转到 2 再转回。
+
+### 随机换一种演奏型 / Song
+
+1. 在 Easy 下用 PRESETS 选预设，用 OCT −/+ 选编曲组。下排键触发 Riff，上排 1–8 按编号选演奏型。
+2. 按 HOME，用 SEL 选轨，长按 EDIT 直到出现 Song。按下排 15（Vary），当前段的这条轨道会从其余七种演奏型中随机选一种。
+3. 再按下排 15 重选，按下排 16 撤销。停止播放，按 SAVE，选空槽，再按 SAVE。
 
 ### 调整音色 / FX、ENV、LFO
 
@@ -121,23 +131,27 @@ K3 调当前段落的音量。播放时转动 K4，新声部进入队列（Queue
 | 5  Song | Len · 长度 | Pos · 位置 | A/B · 段落 | Swng · 摇摆 |
 | 6  Generator | Var | Morph · 变化量 | Turn · 循环移位 | Bars · 间隔 |
 
+**Generator** · Var 选全乐队变奏（1–256）。ENV 每次前进 93 位，超过 256 后循环。两者都会重置单轨变奏。Morph（0–100）控制 Riff 音符变化的概率，Turn 移动 0–15 步。Bars 每隔 1–8 小节更新变化，0 为关闭。
+
 **固定 Riff** 趁乐句还在播放，从主界面按 6 次 EDIT 进入 Generator。按 FX 把乐句固定到当前段的全部 4 小节，按 SEL 解除。PHRASE SAVED 表示编辑成功。歌曲还要另行保存。
 
 **修改单步** 在 Steps 中用 K1 选小节，下排键选步，上排键输入音符。K2 还可选 Rest（休止）或 Auto（自动生成的声部）。现场演奏的 Riff 会取代 Gtr 1 的步进音符，按 HOME 即可解除。
 
-## 05 / 16 座城市，64 种编曲
+## 05 / 16 个预设，64 种编曲
 
-PRESETS 选择城市并回到 A 组及其预设速度。播放中在下一小节切换。BPM 以四分音符计。6/8 和 3/4 每小节 12 步，7/8 为 14 步，4/4 为 16 步。
+每个预设有 A–D 四组编曲，每组对应下排 16 个键。64 种编曲共提供 1,024 个 Riff 位置，部分位置可能听起来相同。
+
+转动 PRESETS 选择预设，切回 A 组并恢复该预设的默认速度。播放中在下一小节切换。BPM 以四分音符计。6/8 和 3/4 每小节 12 步，7/8 为 14 步，4/4 为 16 步。
 
 | PRESETS | BPM | 拍号 | 声音特点 | 音乐参考 |
 | --- | ---: | :---: | --- | --- |
 | 01 Urbana | 70 | 6/8 | 两把清音吉他在空弦余音中交替。切到 B 听小号。 | American Football |
-| 02 Kansas City | 113 | 4/4 | 闷音下扫接上敞亮的和弦，第二把吉他给主旋律留出空间。 | The Get Up Kids |
+| 02 Kansas City | 113 | 4/4 | 闷音下扫后，和弦敞开，第二把吉他给主旋律留出空间。 | The Get Up Kids |
 | 03 Champaign | 107 | 7/8 | 按 3 + 2 + 2 数拍，听吉他分解和弦间的切分贝斯。 | Braid |
 | 04 Oak Park | 108 | 4/4 | 两把吉他的短句同时收住。切到 D 听小号回应。 | Cap'n Jazz |
-| 05 Seattle | 113 | 4/4 | 主歌留白，副歌拉长和弦，军鼓更密。 | Sunny Day Real Estate |
+| 05 Seattle | 113 | 4/4 | 主歌留白，副歌拉长和弦，军鼓重音更突出。 | Sunny Day Real Estate |
 | 06 Austin | 78 | 6/8 | 让琶音先走几小节，鼓会逐渐加入。 | Mineral |
-| 07 Milwaukee | 76 | 4/4 | 跟着慢拍打拍子，吉他在上面轻快地扫出八分音符。 | The Promise Ring |
+| 07 Milwaukee | 76 | 4/4 | 试着慢慢打拍子，吉他在上面轻快地扫出八分音符。 | The Promise Ring |
 | 08 Denver | 101 | 4/4 | 清音和弦在轻柔的鼓声上方延展。 | Christie Front Drive |
 | 09 Westport | 113 | 4/4 | 偏暗的短和弦给切分贝斯留出空隙。 | Boys Life |
 | 10 Madison | 92 | 4/4 | 旋律起伏，贝斯跳高八度。 | Rainer Maria |
@@ -148,13 +162,15 @@ PRESETS 选择城市并回到 A 组及其预设速度。播放中在下一小节
 | 15 Wicker Park | 101 | 7/8 | 棱角分明的吉他乐句与底鼓在七个八分音符中交错。 | Owls |
 | 16 Elgin | 94 | 4/4 | 短促的弱起推动旋律，贝斯稳住节拍。 | Tuesday |
 
-换城市会保留录音、固定乐句和声部修改。短网格可能无法播放末尾几步。第 13–16 步有录音时，Urbana 保留 16 步。
+切换预设会保留录音、固定乐句和声部修改。短网格可能无法播放末尾几步。第 13–16 步有录音时，Urbana 保留 16 步。
 
 ## 06 / 安装与恢复
 
-**FM-1_8973000603  /  0.6.3 Lab 4  /  E5D35056**
+**FM-1_8973000603  /  0.6.3  /  E5D35056**
 
-实验版本。已在一台 FM-1（B36014）上验证安装与播放，完整实机测试尚未完成。写入前请完整备份。 Lab 4 可按已存速度读取 v3–v8 乐曲。第 5 轨改用小号。请另存到空槽。Lab 3 和更早版本可能将 v9 乐曲显示为空槽。回退时请勿覆盖这些槽。
+这是实验性固件。已在一台 FM-1（B36014）上验证安装、播放、恢复官方 V15 及重新安装 Porchlight。其他硬件版本和 Web MIDI 尚未验证。请先完整备份。
+
+0.6.3 可按保存的速度读取 v3–v8 乐曲。第 5 轨改为小号。请另存到空槽。Lab 3 和更早版本可能将存有 v9 乐曲的槽位显示为空。回退后请勿覆盖这些槽位。
 
 ### 用 M-Flasher 备份和安装
 
@@ -173,5 +189,7 @@ PRESETS 选择城市并回到 A 组及其预设速度。播放中在下一小节
 **能进下载模式** · 选择 RESTORE FULL FLASH，使用这台 FM-1 自己的备份。在 REVIEW & RESTORE 核对日期和写入区域。恢复可能覆盖较新的歌曲。确认后选择 WRITE … SECTORS，等待校验完成。
 
 **无法连接** · 等写入结束后，换用确认可传数据的线缆，直连 USB 端口。仅在已装有 m-bootloader 时，开机时按住 REC 进入下载模式。若仍检测不到设备，请停止并查阅恢复指南。不要擦除整片闪存或更换引导程序。
+
+[项目 · GitHub](https://github.com/andreashxc/porchlight) · [在浏览器中演奏](https://porchlight.manuilov.com/)
 
 [M-Flasher 使用指南](https://jvitkauskas.github.io/m-apps/flasher/guide/) · [FM-1 恢复指南](https://fm1-dev.github.io/wiki/Recovery.html)
