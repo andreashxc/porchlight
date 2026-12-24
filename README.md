@@ -6,6 +6,8 @@
 
 **0.6.7 preview** · 25 presets, 100 arrangements and 256 ALGORITHM settings. The planned license for the combined firmware is [GPL-3.0-only](https://www.gnu.org/licenses/gpl-3.0.html). Source and rights checks are still in progress. The download, guide and source below belong to 0.6.3. Earlier licenses remain in effect.
 
+[Watch the 0.6.7 Outline preview](https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/0.6.7/porchlight-outline.mp4) · 40 seconds · MP4 · 11.9 MB. The video illustrates Mirror and Follow Preview with audio from the 0.6.3 demo.
+
 # Porchlight 0.6.3
 
 [Firmware and installation files](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) · Experimental · FM-1_8973000603 · E5D35056
