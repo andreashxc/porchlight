@@ -4,7 +4,7 @@
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-Play 0.6.7 or download it for the FM-1 on the [Porchlight site](https://porchlight.manuilov.com/). [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) and [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) still offer 0.6.3. Outline illustrates Mirror and the experimental Follow mode with audio from the 0.6.3 demo.
+Play 0.6.7 or download it for the FM-1 on the [Porchlight site](https://porchlight.manuilov.com/). Check the version on [GitHub Releases](https://github.com/andreashxc/porchlight/releases) or [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) before installing. The Hub updates after GitHub publishes the release. Outline illustrates Mirror and the experimental Follow mode with audio from the 0.6.3 demo.
 
 <a name="en"></a>
 
@@ -75,7 +75,7 @@ For headphones, choose **Audio → Monitor audio**. To record the FM-1, exit **S
 
 [Играть в браузере](https://porchlight.manuilov.com/?lang=ru) · [Инструкция · A5](./Porchlight-ru.pdf) · [A4 · по две страницы](./Porchlight-ru-2up.pdf) · [Обратная связь](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**Прошивка для FM-1.** Версия **0.6.7** доступна [на сайте Porchlight](https://porchlight.manuilov.com/?lang=ru). В [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) и [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) пока доступна 0.6.3.
+**Прошивка для FM-1.** Версия **0.6.7** доступна [на сайте Porchlight](https://porchlight.manuilov.com/?lang=ru). Перед установкой проверь версию в [GitHub Releases](https://github.com/andreashxc/porchlight/releases) или на [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/). Карточка обновляется после выхода релиза на GitHub.
 
 Porchlight превращает M-VAVE FM-1 в грувбокс для мидвест-эмо. Две гитары перекликаются под бас и ударные. Добавьте трубу, щётки, вибрафон или струнные, запишите мелодию и соберите песню.
 
@@ -140,7 +140,7 @@ Porchlight превращает M-VAVE FM-1 в грувбокс для мидв�
 
 [在浏览器中演奏](https://porchlight.manuilov.com/?lang=zh-cn) · [使用指南 · A5](./Porchlight-zh-cn.pdf) · [A4 · 每张两页](./Porchlight-zh-cn-2up.pdf) · [反馈](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 固件。** 请在 [Porchlight 网站](https://porchlight.manuilov.com/?lang=zh-cn) 下载 **0.6.7**。[GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) 和 [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) 目前提供的仍是 0.6.3。
+**FM-1 固件。** 请在 [Porchlight 网站](https://porchlight.manuilov.com/?lang=zh-cn) 下载 **0.6.7**。安装前请在 [GitHub Releases](https://github.com/andreashxc/porchlight/releases) 或 [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) 上确认版本。GitHub 发布后，Hub 会稍后同步。
 
 Porchlight 让 M-VAVE FM-1 变成一台中西部 Emo 风格的节奏工作站。两把吉他在贝斯和鼓的伴奏下交替呼应。加入小号、鼓刷、颤音琴或弦乐，录下旋律，再编成一首歌。
 
@@ -205,7 +205,7 @@ Porchlight 让 M-VAVE FM-1 变成一台中西部 Emo 风格的节奏工作站。
 
 [브라우저에서 연주하기](https://porchlight.manuilov.com/?lang=ko) · [사용 설명서 · A5](./Porchlight-ko.pdf) · [A4 · 한 장에 두 쪽](./Porchlight-ko-2up.pdf) · [의견 보내기](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 펌웨어.** [Porchlight 사이트](https://porchlight.manuilov.com/?lang=ko)에서 **0.6.7**을 다운로드하세요. [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4)와 [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/)에서는 아직 0.6.3을 제공합니다.
+**FM-1 펌웨어.** [Porchlight 사이트](https://porchlight.manuilov.com/?lang=ko)에서 **0.6.7**을 다운로드하세요. 설치 전에 [GitHub Releases](https://github.com/andreashxc/porchlight/releases) 또는 [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/)에서 버전을 확인하세요. GitHub에 출시된 후 Hub에 반영되기까지 시간이 걸릴 수 있습니다.
 
 Porchlight는 M-VAVE FM-1을 미드웨스트 이모 그루브박스로 바꿔 줍니다. 베이스와 드럼 위로 두 대의 기타가 프레이즈를 주고받습니다. 트럼펫, 브러시 드럼, 비브라폰이나 스트링을 더하고 멜로디를 녹음해 한 곡을 만들어 보세요.
 
@@ -270,7 +270,7 @@ Porchlight는 M-VAVE FM-1을 미드웨스트 이모 그루브박스로 바꿔 �
 
 [ブラウザーで演奏](https://porchlight.manuilov.com/?lang=ja) · [使い方 · A5](./Porchlight-ja.pdf) · [A4・2ページ面付け](./Porchlight-ja-2up.pdf) · [フィードバック](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 用ファームウェア。** **0.6.7** は [Porchlight のサイト](https://porchlight.manuilov.com/?lang=ja)からダウンロードできます。[GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) と [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) で配布中のバージョンは 0.6.3 です。
+**FM-1 用ファームウェア。** **0.6.7** は [Porchlight のサイト](https://porchlight.manuilov.com/?lang=ja)からダウンロードできます。インストール前に [GitHub Releases](https://github.com/andreashxc/porchlight/releases) または [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) でバージョンを確認してください。GitHub での公開後、Hub への反映には時間がかかる場合があります。
 
 Porchlight は M-VAVE FM-1 をミッドウェスト・エモのグルーブボックスに変えるファームウェアです。ベースとドラムに乗せて、2本のギターがフレーズを掛け合います。トランペットやブラシドラム、ビブラフォン、ストリングスを加え、メロディーを録音して曲に仕上げましょう。
 

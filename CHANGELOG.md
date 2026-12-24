@@ -2,7 +2,7 @@
 
 [Play 0.6.7](https://porchlight.manuilov.com/) · [Guide](docs/0.6.7/README.md) · [Watch Outline](https://porchlight.manuilov.com/watch/0.6.7/)
 
-The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware and browser player for 0.6.7. [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) and [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) still offer 0.6.3.
+The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware and browser player for 0.6.7. Check the version on [GitHub Releases](https://github.com/andreashxc/porchlight/releases) or [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) before installing. The Hub updates after GitHub publishes the release.
 
 ## FM-1 firmware · 0.6.7
 
@@ -12,7 +12,7 @@ The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware
 
 ## Playing and arranging
 
-- The 25 presets include nine additions — Lawrence, Mesa, Yardley, Lehigh Valley, Worcester, St Louis, Scranton, Torrance and Philadelphia.
+- Nine new presets add 36 arrangements. The new presets are Lawrence, Mesa, Yardley, Lehigh Valley, Worcester, St Louis, Scranton, Torrance and Philadelphia.
 - Each preset has four banks (A–D), for 100 arrangements and 1,600 riff slots. Some slots can sound alike. ALGORITHM offers 256 variation settings for the whole band or any one of eight tracks.
 - Switch sounds on tracks 5–8 in Part. Pin a riff across all four bars of a section in Generator. In Song, lower key 16 can cancel or undo a preset reset.
 - Back up songs before changing firmware and save edits to empty slots. Firmware 0.6.6 and earlier cannot open songs that use presets 17–25 or alternate track sounds.
@@ -22,12 +22,18 @@ The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware
 - Mirror keeps the FM-1 display and supported controls in sync with the browser. These device controls require a compatible FM-1 running 0.6.7 and desktop Chrome or a compatible Chromium browser.
 - Monitor USB audio from the FM-1 and record it to WAV. Connect a guitar through a USB audio interface, choose an input channel and check your tuning.
 - Experimental Follow temporarily mutes Gtr 1 and tries to match your playing to a bar already in the arrangement. It can pick the wrong bar or fail to restart.
+- Export a project to your computer and import it again through Connect. Keep an independent backup before writing to a slot.
+- The site and player’s guide are available in English, Russian, Simplified Chinese, Korean and Japanese.
+
+## Hardware check
+
+One FM-1 (B36014) was rolled back to stock V15, booted and returned to Porchlight 0.6.7 with M-Flasher. A full flash comparison after reinstalling confirmed the 142 changed application sectors and unchanged data outside them. This checks one installation path on one unit. Back up the full device before flashing and keep older saves in their original slots. See the [installation notes](source/0.6.7/INSTALL.md).
 
 ## Source and licensing
 
 [Firmware source](source/0.6.7/README.md) · [Web source](source/0.6.7/web-source/README.md) · [Build check](source/0.6.7/maintenance/BUILD-CHECK.md) · [Credits](source/0.6.7/CREDITS.md)
 
-The combined Porchlight 0.6.7 application source is licensed under [GPL-3.0-only](source/0.6.7/LICENSE). [Component licenses and notices](source/0.6.7/NOTICES.md) still apply. Earlier MIT releases retain their original terms.
+The combined Porchlight 0.6.7 firmware and application source are licensed under [GPL-3.0-only](source/0.6.7/LICENSE). [Component licenses and notices](source/0.6.7/NOTICES.md) still apply. Earlier MIT releases retain their original terms.
 
 ---
 
