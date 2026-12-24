@@ -1,4 +1,6 @@
-**[▶ Watch the demo · 40 s](https://porchlight.manuilov.com/watch/0.6.7/)** · [Play in your browser](https://porchlight.manuilov.com/) · [MP4](docs/0.6.7/porchlight-outline.mp4)
+https://github.com/user-attachments/assets/5e90ae37-b68e-4dd7-b777-12c88cfae980
+
+[Play in your browser](https://porchlight.manuilov.com/)
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
