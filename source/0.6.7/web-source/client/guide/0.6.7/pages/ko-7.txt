@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+연주 가이드     /     0.6.7
+프리셋   /   09–16
+프리셋 25개에 각각 A–D 편곡 4개가 있어 총 100개입니다. 아래 건반 16개로 리프 슬롯 1,600개를
+연주합니다.
+A    RIFFS
+B    EUCLID
+C    PHASE
+D    MIRROR
+09
+Westport
+113 BPM    /    4/4
+짧고 어두운 코드 사이에 베이스가 엇박으로 들어옵니다.
+Boys Life
+10
+Madison
+92 BPM    /    4/4
+오르내리는 멜로디 아래에서 베이스가 한 옥타브 도약합니다.
+Rainer Maria
+11
+Chicago
+85 BPM    /    7/8
+밝은 기타의 강세와 하이햇 사이의 쉼을 들어 보세요.
+Joan of Arc
+12
+Brooklyn
+93 BPM    /    4/4
+일정한 백비트 위로 낮은 파워 코드가 울립니다.
+Texas Is the Reason
+13
+Berwyn
+88 BPM    /    3/4
+엄지로 저음을 짚는 왈츠입니다. A에서는 코러스에 베이스와 가벼운
+타악기가 들어옵니다.
+Owen
+14
+Logan Square
+110 BPM    /    4/4
+C에서 베이스와 두 번째 기타가 엇박을 주고받습니다.
+Into It. Over It.
+15
+Wicker Park
+101 BPM    /    7/8
+일곱 개의 8분음표 안에서 각진 기타 선율과 킥이 엇갈립니다.
+Owls
+16
+Elgin
+94 BPM    /    4/4
+짧은 못갖춘마디가 멜로디를 이끌고 베이스가 박을 잡습니다.
+Tuesday
+목록 읽는 법
+설명 아래의 아티스트 이름은 참고용입니다. FM-1이 각 파트를 생성하며 해당 아티스트의 녹음은 포함되어 있지
+않습니다.
+PORCHLIGHT     /     0.6.7
+PRESETS
+07   /   10

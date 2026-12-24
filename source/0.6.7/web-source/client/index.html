@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try Porchlight 0.6.7 for M-VAVE FM-1 in your browser. Play 25 Midwest emo presets, switch arrangements and vary each instrument.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f5ef">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181a17">
+<title>Porchlight — Midwest Emo Groovebox for M-VAVE FM-1</title>
+<meta property="og:title" content="Porchlight — Midwest Emo Groovebox for M-VAVE FM-1">
+<meta property="og:description" content="Play Porchlight on the FM-1 in your browser. Explore 25 presets and 100 arrangements.">
+<meta property="og:image" content="https://porchlight.manuilov.com/watch/preview.jpg?v=6034.2">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="./style.css?v=067s1">
+<link rel="preload" href="./winter.png" as="image">
+
+<link rel="icon" href="./favicon.ico" sizes="16x16 32x32">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./connect/ui.css?p23">
+<link rel="stylesheet" href="./guitar/guitar.css">
+<link rel="stylesheet" href="./connect-overview.css?v=24">
+</head>
+<body>
+<main>
+<header class="masthead"><div class="masthead-bar"><span class="meta header-id"><span class="header-product-full" data-i18n="product">FM‑1 · Web</span><span class="header-product-short" data-i18n="productShort">Web 0.6.7</span><span class="header-version"> / 0.6.7</span></span><nav aria-label="Site"><label for="locale" class="sr-only" data-i18n="lang">Site language</label><div class="locale-control"><span id="locale-value" aria-hidden="true">English</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg><select id="locale"><option value="en" lang="en">English</option><option value="ru" lang="ru">Русский</option><option value="zh-cn" lang="zh-CN">简体中文</option><option value="ko" lang="ko">한국어</option><option value="ja" lang="ja">日本語</option></select></div><a id="github" href="https://github.com/andreashxc/porchlight#en">GitHub</a></nav></div><h1 class="wordmark">porchlight</h1></header>
+
+<div id="connect-anchor"><button id="pc-toggle" type="button" aria-controls="pc" aria-expanded="false"><span id="pc-toggle-label">Connect</span><svg class="connect-icons" aria-hidden="true" focusable="false" viewBox="0 0 52 22" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+ <rect x="1" y="3" width="26" height="16" rx="2.5"/>
+ <path d="M2 11.5h24M5 12v6m4-6v6m5-6v6m5-6v6m4-6v6M5 7h.2M18 7h.2M22 7h.2" />
+ <rect x="9" y="5.5" width="5" height="4" rx=".6"/>
+ <path d="M40.5 11.5 48 4l1.5-.6L51 1.8 49.3.8l-2.4 1.3-.8 1.2-7.6 7.2c-1.8-1.8-3.8-1-4.3.7l-.7 1.9c-.6 1-1.9 1.6-1.9 3.2 0 2.4 3 4.8 5.2 4.7 1.7-.1 2.4-1.7 3.7-2.5 1.6-.9 3.5-1.4 2.7-4.2-.5-1.3-2.5.8-3.2-.5-.3-.7-.1-1.6.5-2.3ZM35.2 14.9l2 2"/>
+</svg></button><div id="mirror-top" hidden></div></div>
+<section class="studio" id="instrument" aria-label="Play Porchlight on the FM-1">
+<div class="hero"><div class="stage" id="stage"></div></div>
+<span id="state" class="sr-only" role="status">Power off</span>
+<span id="preset-status" class="sr-only" role="status"></span>
+<p id="audio-feedback" class="audio-feedback" hidden>Audio is blocked in this viewer. On iPhone, use the share menu to open this page in Safari, then flip the switch again.</p>
+</section>
+<section id="pc" hidden aria-label="Porchlight Connect"></section>
+<details id="reset-help">
+ <summary data-text="rTitle">0.6.7 · Reset this preset</summary>
+ <p data-text="rHow"></p>
+ <p data-text="rUndo"></p>
+ <p data-text="rScope"></p>
+</details>
+<section id="presets" class="index">
+<div class="section-line"><h2 data-i18n="presets">An emo band in your hand</h2></div>
+<p class="preset-summary" id="preset-summary">25 presets · 100 arrangements · 256 variation settings for the whole band or individual tracks</p>
+<span id="firmware-note" class="sr-only">FM‑1 firmware 0.6.3. Version 0.6.7 is available in the browser only.</span>
+<span id="now-bank" class="sr-only" aria-live="polite"></span>
+<table><thead><tr><th scope="col" data-i18n="preset">Preset</th><th scope="col" data-i18n="inspiration">Inspiration</th><th scope="col" data-i18n="meter">Rhythm</th><th scope="col" data-i18n="sound">Sound</th></tr></thead><tbody><tr><th scope="row"><button class="preset-trigger" type="button" data-position="1" data-preset="0" aria-pressed="false">Urbana</button></th><td class="reference">American Football</td><td class="spec"><span>70</span><span>6/8</span></td><td class="sound">Two clean guitars trade notes over ringing open strings. A trumpet joins them in arrangement B.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="2" data-preset="1" aria-pressed="false">Kansas City</button></th><td class="reference">The Get Up Kids</td><td class="spec"><span>113</span><span>4/4</span></td><td class="sound">Muted downstrokes give way to open chords. The second guitar leaves room for the lead.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="3" data-preset="2" aria-pressed="false">Champaign</button></th><td class="reference">Braid</td><td class="spec"><span>107</span><span>7/8</span></td><td class="sound">Count 3 + 2 + 2. The bass slips between the guitar notes.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="4" data-preset="3" aria-pressed="false">Oak Park</button></th><td class="reference">Cap&#x27;n Jazz</td><td class="spec"><span>108</span><span>4/4</span></td><td class="sound">Both guitars cut off together. In arrangement D, a trumpet answers.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="5" data-preset="4" aria-pressed="false">Seattle</button></th><td class="reference">Sunny Day Real Estate</td><td class="spec"><span>113</span><span>4/4</span></td><td class="sound">A sparse verse gives way to sustained chords and a stronger snare in the chorus.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="6" data-preset="5" aria-pressed="false">Austin</button></th><td class="reference">Mineral</td><td class="spec"><span>78</span><span>6/8</span></td><td class="sound">The drums gradually join the guitar arpeggios over the first few bars.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="7" data-preset="6" aria-pressed="false">Milwaukee</button></th><td class="reference">The Promise Ring</td><td class="spec"><span>76</span><span>4/4</span></td><td class="sound">Bright guitar eighth notes run over a slow, steady beat.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="8" data-preset="7" aria-pressed="false">Denver</button></th><td class="reference">Christie Front Drive</td><td class="spec"><span>101</span><span>4/4</span></td><td class="sound">Clean chords linger over soft drums.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="9" data-preset="8" aria-pressed="false">Westport</button></th><td class="reference">Boys Life</td><td class="spec"><span>113</span><span>4/4</span></td><td class="sound">Dark, clipped chords leave gaps for a syncopated bass line.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="10" data-preset="9" aria-pressed="false">Madison</button></th><td class="reference">Rainer Maria</td><td class="spec"><span>92</span><span>4/4</span></td><td class="sound">The bass jumps an octave under a rising and falling melody.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="11" data-preset="10" aria-pressed="false">Chicago</button></th><td class="reference">Joan of Arc</td><td class="spec"><span>85</span><span>7/8</span></td><td class="sound">Listen for the space between bright guitar accents and the hi-hat.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="12" data-preset="11" aria-pressed="false">Brooklyn</button></th><td class="reference">Texas Is the Reason</td><td class="spec"><span>93</span><span>4/4</span></td><td class="sound">Low power chords ring out over a steady backbeat.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="13" data-preset="12" aria-pressed="false">Berwyn</button></th><td class="reference">Owen</td><td class="spec"><span>88</span><span>3/4</span></td><td class="sound">A waltz with thumb-picked low notes. In A, bass and percussion enter in the chorus.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="14" data-preset="13" aria-pressed="false">Logan Square</button></th><td class="reference">Into It. Over It.</td><td class="spec"><span>110</span><span>4/4</span></td><td class="sound">In arrangement C, the bass and second guitar trade offbeat accents.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="15" data-preset="14" aria-pressed="false">Wicker Park</button></th><td class="reference">Owls</td><td class="spec"><span>101</span><span>7/8</span></td><td class="sound">Angular guitar phrases weave around the kick drum in 7/8.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="16" data-preset="15" aria-pressed="false">Elgin</button></th><td class="reference">Tuesday</td><td class="spec"><span>94</span><span>4/4</span></td><td class="sound">Short pickups push the melody forward while the bass holds the beat.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="17" data-preset="20" aria-pressed="false">Lawrence</button></th><td class="reference">The Appleseed Cast</td><td class="spec"><span>98</span><span>4/4</span></td><td class="sound">Ringing arpeggios over a bed of strings.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="18" data-preset="22" aria-pressed="false">Mesa</button></th><td class="reference">Jimmy Eat World</td><td class="spec"><span>116</span><span>4/4</span></td><td class="sound">Soft keys answer open guitar chords.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="19" data-preset="23" aria-pressed="false">Yardley</button></th><td class="reference">Algernon Cadwallader</td><td class="spec"><span>90</span><span>7/8</span></td><td class="sound">Interlocking guitar runs across seven eighths.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="20" data-preset="25" aria-pressed="false">Lehigh Valley</button></th><td class="reference">Snowing</td><td class="spec"><span>85</span><span>4/4</span></td><td class="sound">Quick high notes break into abrupt rests.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="21" data-preset="26" aria-pressed="false">Worcester</button></th><td class="reference">The Hotelier</td><td class="spec"><span>110</span><span>4/4</span></td><td class="sound">A wide guitar refrain with sustained strings.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="22" data-preset="27" aria-pressed="false">St Louis</button></th><td class="reference">Foxing</td><td class="spec"><span>84</span><span>6/8</span></td><td class="sound">Brushes in six. Trumpet enters in B and D.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="23" data-preset="28" aria-pressed="false">Scranton</button></th><td class="reference">Tigers Jaw</td><td class="spec"><span>102</span><span>4/4</span></td><td class="sound">Keys chime between paired guitar figures.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="24" data-preset="29" aria-pressed="false">Torrance</button></th><td class="reference">Joyce Manor</td><td class="spec"><span>111</span><span>4/4</span></td><td class="sound">Tight downstrokes and compact turnarounds.</td></tr>
+<tr><th scope="row"><button class="preset-trigger" type="button" data-position="25" data-preset="24" aria-pressed="false">Philadelphia</button></th><td class="reference">Modern Baseball</td><td class="spec"><span>94</span><span>4/4</span></td><td class="sound">Open chords, a full-band break in A and a soft opening in D.</td></tr>
+</tbody></table>
+</section>
+<script type="module" src="./connect-overview.js?src067a"></script>
+<div class="download-dock">
+<a class="download-link" href="https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4" aria-describedby="firmware-note"><span data-i18n="download">Download</span>&nbsp;0.6.3</a>
+</div>
+<footer><a href="https://manuilov.com" data-i18n="demo">Created by manuilov.com</a><nav><a href="https://github.com/andreashxc/porchlight/issues/new/choose" data-i18n="feedback">Feedback</a><a href="./credits/index.html" data-i18n="credits">Credits</a><a href="https://thefirmwarehub.com/firmware/porchlight/">Firmware Hub</a></nav></footer>
+</main>
+<button id="guide-launch" class="guide-launch" type="button" aria-controls="guide-book" aria-expanded="false">
+ <span class="guide-mini" aria-hidden="true"><img id="guide-cover" width="48" height="66" alt="" fetchpriority="low"></span>
+ <span id="guide-launch-label">Guide</span>
+</button>
+<aside id="guide-book" class="guide-book is-cover" aria-labelledby="guide-book-title" hidden>
+ <h2 id="guide-book-title" class="sr-only">Player’s guide</h2>
+ <span id="guide-move" class="sr-only">Drag the paper or use arrow keys to move the guide.</span>
+ <div class="paper-tabs">
+  <div class="paper-download">
+   <button id="guide-formats" class="book-tool" type="button" aria-expanded="false" aria-controls="guide-formats-list">PDF</button>
+   <div id="guide-formats-list" hidden>
+    <a id="guide-print" href="./guide/0.6.7/Porchlight-en-2up.pdf?v=067r10h" download>A4</a>
+    <a id="guide-pdf" href="./guide/0.6.7/Porchlight-en.pdf?v=067r10h" download>A5</a>
+   </div>
+  </div>
+  <button id="guide-zoom" class="book-tool" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="4.5"/><path d="m12 12 4 4M6 8.5h5"/><path class="zoom-plus" d="M8.5 6v5"/></svg></button>
+  <button id="guide-close" class="book-tool" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+ </div>
+ <button id="guide-front" class="book-front" type="button" aria-expanded="false" aria-controls="guide-viewport">
+  <img id="guide-front-page" width="1100" height="1556" alt="" draggable="false">
+  <span class="paper-corner paper-next" aria-hidden="true"><span></span></span>
+ </button>
+ <div class="book-viewport" id="guide-viewport">
+  <div class="news-leaf news-left"><img id="guide-page" width="1100" height="1556" alt="" draggable="false"></div>
+  <div class="news-leaf news-right"><img id="guide-facing" width="1100" height="1556" alt="" draggable="false"></div>
+ </div>
+ <div class="sr-only" id="guide-transcript"></div>
+ <div id="guide-grip" class="paper-grip" tabindex="0" aria-labelledby="guide-book-title" aria-describedby="guide-move"></div>
+ <output id="guide-count" class="sr-only" aria-live="polite">1 / 10</output>
+ <button id="guide-prev" class="paper-corner paper-prev" type="button"><span aria-hidden="true"></span></button>
+ <button id="guide-next" class="paper-corner paper-next" type="button"><span aria-hidden="true"></span></button>
+</aside>
+<script type="module" src="./main.js?src067a"></script>
+<script type="module" src="./book.js?v=067r10h"></script>
+
+<script type="module" src="./guitar/ui.mjs?src067a"></script>
+</body></html>

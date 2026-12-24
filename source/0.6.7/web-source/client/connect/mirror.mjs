@@ -1,6 +1,6 @@
 let nativePanel
 fetch(new URL('./panel.wasm?p19',import.meta.url)).then(r=>r.arrayBuffer()).then(b=>WebAssembly.instantiate(b)).then(m=>nativePanel=m.instance.exports).catch(()=>{})
-import {paintMirror,visualReady,displayReady} from './winter.mjs?p14'
+import {paintMirror,visualReady,displayReady} from './winter.mjs?src067a'
 import {keyContext,validAction} from './protocol.mjs?p19'
 import {pressKey,releaseKey,subscribe,gesture,turn,turnContext} from './ui.mjs?p26'
 import {cities,cityOrder} from './editor.mjs?p26'

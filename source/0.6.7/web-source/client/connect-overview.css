@@ -1,0 +1,79 @@
+/* All type, ink, paper and rules come from the Porchlight catalogue. */
+#connect-overview{color:var(--ink);margin-top:clamp(26px,3vw,42px);scroll-margin-top:calc(40px + min(30vw,170px))}
+#connect-overview .section-line{align-items:baseline;flex-direction:row;gap:.5rem;margin-bottom:12px}
+#connect-overview .co-browser{font:.78rem/1.4 var(--meta);text-align:end}
+#connect-overview .co-drawing{border-block:1px solid currentColor;padding:clamp(10px,1.5vw,22px) 0;margin:0}
+#connect-overview svg{width:100%;height:auto;display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.12;--co-fine:.87}
+#connect-overview .co-cable{stroke-width:1.14}
+#connect-overview .co-small{display:none}
+#connect-overview .co-notes{display:grid;grid-template-columns:1fr .95fr 1.18fr;gap:clamp(20px,4vw,72px);margin:0;padding:15px 0 0}
+#connect-overview dt{margin:0 0 7px;font:400 .73rem/1.45 var(--meta);letter-spacing:.085em;text-transform:uppercase}
+#connect-overview dd{margin:0;font:inherit;font-size:.92rem;line-height:1.42;text-wrap:pretty}
+#connect-overview:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:900px){
+ #connect-overview .co-notes{display:block;padding:0}
+ #connect-overview .co-notes>div{display:grid;grid-template-columns:23% 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--row-line)}
+ #connect-overview dt{margin:0}
+ #connect-overview dd{font-size:.87rem}
+}
+@media(max-width:660px){
+ #connect-overview .section-line{flex-direction:column;align-items:flex-start;gap:4px}
+ #connect-overview .co-browser{text-align:start}
+ #connect-overview .co-wide{display:none}
+ #connect-overview .co-small{display:block}
+ #connect-overview .co-browser{font-size:.73rem;text-wrap:balance}
+ #connect-overview .co-notes>div{grid-template-columns:1fr;gap:4px}
+ #connect-overview svg{stroke-width:1.55;--co-fine:1.25}
+ #connect-overview .co-cable{stroke-width:1.6}
+}
+
+#connect-overview .co-pulses{display:none;pointer-events:none}
+@media screen and (prefers-reduced-motion:no-preference){
+ #connect-overview .co-pulses{display:block;stroke-width:4;stroke-dasharray:0 1100;stroke-linecap:round}
+ #connect-overview .co-pulses use{opacity:0;animation:co-signal 12s linear var(--delay) infinite paused}
+ #connect-overview .co-visible .co-pulses use{animation-play-state:running}
+ @keyframes co-signal{
+  0%{stroke-dashoffset:var(--start,0);opacity:0}
+  2%,10%{opacity:.5}
+  12%,100%{stroke-dashoffset:var(--end);opacity:0}
+ }
+}
+footer > a[data-i18n="demo"]{text-decoration:none}
+@media (hover:hover){footer > a[data-i18n="demo"]:hover{text-decoration:underline;text-underline-offset:4px}}
+footer > a[data-i18n="demo"]:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+#connect-overview .co-light{display:none}
+@media(prefers-color-scheme:dark){#connect-overview .co-light{display:block}}
+@property --porch-turn { syntax:"<angle>";inherits:true;initial-value:-80deg }
+#connect-overview .co-needle{transform:rotate(var(--porch-turn,-80deg));stroke-width:2.5}
+#connect-overview .co-computer .co-needle{stroke-width:.4}
+#connect-overview .co-state-0{fill-opacity:var(--co-a,1)}
+#connect-overview .co-state-1{fill-opacity:var(--co-b,0)}
+#connect-overview .co-state-2{fill-opacity:var(--co-c,0)}
+@media (max-width:720px){
+ .co-computer :is(path,rect,circle),#co-interface :is(path,rect,circle){vector-effect:non-scaling-stroke;stroke-width:.74px}
+ #connect-overview .co-computer .co-needle{stroke-width:1.5px}
+ #co-interface path[stroke-width="3.5"]{stroke-width:4px}
+ #co-interface path[stroke-width="2.4"]{stroke-width:2.4px}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ #connect-overview .co-drawing{animation:co-mirror 12s ease-in-out infinite paused}
+ #connect-overview .co-drawing.co-visible{animation-play-state:running}
+ @keyframes co-mirror{
+  0%,16%,88%,100%{--porch-turn:-80deg;--co-a:1;--co-b:0;--co-c:0}
+  20%,50%{--porch-turn:0deg;--co-a:0;--co-b:1;--co-c:0}
+  54%,84%{--porch-turn:95deg;--co-a:0;--co-b:0;--co-c:1}
+ }
+}
+#presets .preset-intro{font-size:.94rem;line-height:1.45;max-width:75ch;margin:0 0 .55rem;text-wrap:pretty}
+#presets:lang(ko) .preset-intro{word-break:keep-all}
+#presets .preset-meta{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-bottom:1rem}
+#presets .preset-summary{margin:0}
+#presets .preset-meta time{margin-inline-start:auto;text-align:end;font:400 .78rem/1.45 var(--meta)}
+#presets .preset-intro a{text-decoration:none;touch-action:manipulation}
+@media(hover:none),(pointer:coarse),(any-pointer:coarse){
+ #presets .preset-intro a{text-decoration:underline;text-underline-offset:3px}
+}
+#presets .preset-intro a:is(:hover,:focus-visible){text-decoration:underline}
+#presets .preset-intro a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+@media(max-width:420px){#presets .preset-meta time{font-size:.73rem}}
+@media(min-width:721px){#presets thead th{white-space:nowrap}}

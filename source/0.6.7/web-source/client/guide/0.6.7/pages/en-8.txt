@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Presets   /   17–25
+To cancel a pending preset change while playing, turn PRESETS back to the current number 
+before the next bar.
+17
+Lawrence
+98 BPM    /    4/4
+Ringing arpeggios over a bed of strings.
+The Appleseed Cast
+18
+Mesa
+116 BPM    /    4/4
+Soft keys answer open guitar chords.
+Jimmy Eat World
+19
+Yardley
+90 BPM    /    7/8
+Interlocking guitar runs across seven eighths.
+Algernon Cadwallader
+20
+Lehigh Valley
+85 BPM    /    4/4
+Quick high notes break into abrupt rests.
+Snowing
+21
+Worcester
+110 BPM    /    4/4
+A wide guitar refrain with sustained strings.
+The Hotelier
+22
+St Louis
+84 BPM    /    6/8
+Brushes in six. Trumpet enters in B and D.
+Foxing
+23
+Scranton
+102 BPM    /    4/4
+Keys chime between paired guitar figures.
+Tigers Jaw
+24
+Torrance
+111 BPM    /    4/4
+Tight downstrokes and compact turnarounds.
+Joyce Manor
+25
+Philadelphia
+94 BPM    /    4/4
+Open chords, a full-band break in A and a soft opening in D.
+Modern Baseball
+PRESETS    /    25    →    01    /    CRYING
+After Philadelphia, pause at CRYING and turn PRESETS forward again for Urbana. Turn back 
+to cancel. Going the other way, one turn takes you straight from Urbana to Philadelphia.
+PORCHLIGHT     /     0.6.7
+PRESETS
+08   /   10

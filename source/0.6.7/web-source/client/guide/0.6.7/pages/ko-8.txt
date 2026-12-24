@@ -1,0 +1,55 @@
+porchlight    /    FM-1
+연주 가이드     /     0.6.7
+프리셋   /   17–25
+재생 중 프리셋 변경을 취소하려면 다음 마디가 시작되기 전에 PRESETS를 현재 번호로 되돌리세요.
+17
+Lawrence
+98 BPM    /    4/4
+현악 위에 아르페지오가 울립니다.
+The Appleseed Cast
+18
+Mesa
+116 BPM    /    4/4
+열린 기타 코드에 건반이 답합니다.
+Jimmy Eat World
+19
+Yardley
+90 BPM    /    7/8
+두 기타가 8분의 7박자로 얽힙니다.
+Algernon Cadwallader
+20
+Lehigh Valley
+85 BPM    /    4/4
+빠른 고음이 뚝 끊깁니다.
+Snowing
+21
+Worcester
+110 BPM    /    4/4
+넓은 기타 후렴에 현이 이어집니다.
+The Hotelier
+22
+St Louis
+84 BPM    /    6/8
+8분의 6박자 브러시와 B, D의 트럼펫.
+Foxing
+23
+Scranton
+102 BPM    /    4/4
+한 쌍의 기타 프레이즈 사이로 건반이 울립니다.
+Tigers Jaw
+24
+Torrance
+111 BPM    /    4/4
+짧게 돌아오는 힘찬 다운스트로크.
+Joyce Manor
+25
+Philadelphia
+94 BPM    /    4/4
+오픈 코드가 울립니다. A는 다 함께 쉬고 D는 조용히 시작합니다.
+Modern Baseball
+PRESETS    /    25    →    01    /    CRYING
+Philadelphia 다음에 CRYING이 보이면 잠시 멈췄다가 PRESETS를 앞으로 한 번 더 돌려 Urbana로 
+이동하세요. 반대로 돌리면 취소됩니다. Urbana에서 뒤로 돌리면 바로 Philadelphia로 이동합니다.
+PORCHLIGHT     /     0.6.7
+PRESETS
+08   /   10

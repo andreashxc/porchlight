@@ -1,0 +1,32 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Guitar and FM-1 on your computer
+Guitar
+Audio interface
+FM-1
+Computer
+Headphones
+Plug your guitar into the audio interface. Connect the interface and FM-1 to your computer
+via USB. Turn down your headphones. In desktop Chrome or a compatible 
+Chromium-based browser, select Connect.
+MONITORING AND TUNING
+In Audio, select Monitor audio. Under Guitar, choose the input and channel. Select Listen 
+to guitar only if you can’t already hear it. Tuner uses the same input.
+Follow    /    You play lead
+Experimental
+Guitar    →    Follow my guitar
+Press HOME, then PLAY. Under Guitar, select Follow my guitar. Gtr 1 goes quiet 
+temporarily. The band tries to match your playing by choosing a bar already in the song. 
+Select Stop following to finish. Follow may fail to restart.
+USB    /    MASTER 0
+Turn down your headphones. Set MASTER to zero and choose Speaker off · MASTER 0. 
+Once confirmed, all USB apps receive full level. Exit this mode before recording an FM-1 
+WAV.
+BACK UP A SONG    /    V9   V10   V11
+Stop playback and recording. Exit Memory. In Connect, choose Project → Read song → 
+Save file. Keep the original slot and use an empty one for edits.
+porchlight.manuilov.com
+github.com/andreashxc/porchlight
+PORCHLIGHT     /     0.6.7
+CONNECT    /    USB
+10   /   10

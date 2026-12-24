@@ -1,0 +1,81 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Sound and editing
+SHAPE A TRACK / FX, ENV, LFO
+In the mixer, tap FX, ENV or LFO. Tap again to exit. K1 and K2 affect both sections. In ENV, turn
+K2 to replace the cover with the Decay curve for about 1.2 seconds.
+Page
+K1
+K2
+K3
+K4
+FX
+Drive · saturation
+Dark · low-pass
+Level
+Part
+ENV
+Rise · slower attack
+Damp · faster decay
+Level
+Part
+LFO
+Rate · tremolo speed
+Depth · amount
+Level
+Part
+K3 sets the section level. During playback, K4 queues a part (Queued) to replace the current
+one (Now) at the next bar (Next bar), even across a section change. Turning K4 while stopped
+starts playback.
+CHOOSE AN EDIT PAGE
+Press HOME, then tap EDIT as shown. Check the display for button functions.
+EDIT
+K1
+K2
+K3
+K4
+1  Part
+Track · track
+Pattern · pattern
+Rate · density
+Pan · 50 centre
+2  Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+3  Amp
+Gain
+Tone
+Palm
+Room
+4  Steps
+Bar
+Note
+Vel
+Art
+5  Song
+Len · length
+Pos · position
+A/B · section
+Swng · swing
+6  Generator
+Var
+Morph · amount
+Turn · rotation
+Bars · interval
+Var selects band variation 1–256. ENV advances it by 93, wrapping after 256. Both reset track
+overrides. Morph (0–100) controls how often riff notes change. Turn shifts the riff by 0–15 steps.
+Bars sets the interval for changes (1–8 bars, 0 off).
+Keep a riff
+In Riffs, hold EDIT for Song, release it and tap EDIT once for Generator.
+Press a lower key (1–16). While the riff plays, press FX to pin it to all four
+bars of the section. SEL clears the pin. LFO undoes the last edit.
+Repair a step
+In Steps, use K1 for the bar, a lower key for the step and an upper key to
+enter a note. K2 can also select Rest for silence or Auto for the
+generated part. A live riff overrides Gtr 1 steps until you drop it with
+HOME.
+PORCHLIGHT     /     0.6.7
+EDITING
+05   /   10

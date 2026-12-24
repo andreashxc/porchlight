@@ -1,0 +1,55 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.3
+PORCHLIGHT     /     0.6.3
+06   /   08
+PRESETS
+预设   /   01–08
+转动 PRESETS 选择预设，切回 A 组并恢复该预设的默认速度。播放中在下一小节切换。BPM
+以四分音符计。6/8 和 3/4 每小节 12 步，7/8 为 14 步，4/4 为 16 步。
+6/8
+3/4
+7/8
+4/4
+01
+Urbana
+70 BPM    /    6/8
+两把清音吉他在空弦余音中交替。切到 B 听小号。
+American Football
+02
+Kansas City
+113 BPM    /    4/4
+闷音下扫后，和弦敞开，第二把吉他给主旋律留出空间。
+The Get Up Kids
+03
+Champaign
+107 BPM    /    7/8
+按 3 + 2 + 2 数拍，听吉他分解和弦间的切分贝斯。
+Braid
+04
+Oak Park
+108 BPM    /    4/4
+两把吉他的短句同时收住。切到 D 听小号回应。
+Cap'n Jazz
+05
+Seattle
+113 BPM    /    4/4
+主歌留白，副歌拉长和弦，军鼓重音更突出。
+Sunny Day Real Estate
+06
+Austin
+78 BPM    /    6/8
+让琶音先走几小节，鼓会逐渐加入。
+Mineral
+07
+Milwaukee
+76 BPM    /    4/4
+试着慢慢打拍子，吉他在上面轻快地扫出八分音符。
+The Promise Ring
+08
+Denver
+101 BPM    /    4/4
+清音和弦在轻柔的鼓声上方延展。
+Christie Front Drive
+切换预设
+切换预设会保留录音、固定乐句和声部修改。短网格可能无法播放末尾几步。第 13–16 步有录音时，
+Urbana 保留 16 步。

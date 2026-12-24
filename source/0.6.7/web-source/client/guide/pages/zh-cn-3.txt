@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.3
+PORCHLIGHT     /     0.6.3
+03   /   08
+乐句
+乐句、音符与变奏
+RIFFS    /    切换编曲组 / OCT −/+
+A
+RIFFS
+B
+EUCLID
+C
+PHASE
+D
+MIRROR
+A   /   70 BPM
+B   /   Next bar
+在 Riffs 下用下排 1–16 触发 Riff。OCT −/+ 在下一小节
+切换 A–D 组，停止时立即切换。停止播放会取消预约。
+SEQ 选择 ONE SHOT、LOOP 或 HOLD（按住时播
+放）。
+RIFFS 演奏旋律乐句，EUCLID 均匀分布起音，PHASE 让重复音型相对小节线移位，MIRROR
+则倒转音符顺序并反转音程方向。
+KEYS    /    弹奏单音 / ARP
+−1
+0
++1
+OCT −     /     OCT +
+按 ARP 进入 Keys。下排 1–16 和上排 1–11 都弹单音。OCT 切换八
+度，ALGORITHM 按半音移调（−5 至 +6）。从 0 向左转两格为 −
+2。再按 ARP 回到 Riff。
+256 种变奏 / ALGORITHM
+ALGORITHM
+1
+Original
+2
+Sync
+3
+Ring
+4
+Half
+在 Riff 主界面用 ALGORITHM 按编号选择全乐队的 256 种变奏之一。从 1 向左转一格就是 256。
+要单独调整 8 条音轨中的一条，先按 HOME，再按 FX、ENV 或 LFO。用 SEL 选轨，转动
+ALGORITHM（1–256）。在 Part 页面改用 K1 选轨。变奏影响主歌和副歌自动生成的音符，已录制的
+步优先。
+OCT 保留各轨变奏，切换预设会重置。乐句主屏转动 ALGORITHM 会统一各轨。将 Band 设为 1 可重
+置。若已是 1，转到 2 再转回。
+随机换一种演奏型 / SONG
+1
+在 Easy 下用 PRESETS 选预设，用 OCT −/+ 选编曲组。下排键触发 Riff，上排 1–8 按编号选演
+奏型。
+2
+按 HOME，用 SEL 选轨，长按 EDIT 直到出现 Song。按下排 15（Vary），当前段的这条轨道会
+从其余七种演奏型中随机选一种。
+3
+再按下排 15 重选，按下排 16 撤销。停止播放，按 SAVE，选空槽，再按 SAVE。

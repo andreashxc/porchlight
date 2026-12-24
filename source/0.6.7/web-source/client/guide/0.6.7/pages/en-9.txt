@@ -1,0 +1,53 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Sounds and saving
+TRACK SOUNDS 5–8    /    PART
+Press HOME, then GLO. Tap EDIT to open Part. Hold one button below for 0.9 seconds to 
+switch sounds. If the track is silent, raise its level.
+FX
+5    Trumpet / Swell
+SEL
+6    Brush / Rim
+ENV
+7    Vibes / Keys
+LFO
+8    Str / LowStr
+PIN RAM    /    SAVE
+PIN RAM changes the current song in memory. To keep it, stop playback, press SAVE, 
+choose a free slot with lower keys 1–8 and press SAVE again. Wait for SONG SAVED.
+Use an empty slot for presets 17–25 or alternate sounds. Firmware 0.6.6 and earlier cannot
+open these songs.
+ARCHIVE
+Songs outside the 25 presets show Archive. Save your edits first. Turn PRESETS forward 
+for Urbana or back for Philadelphia.
+RESET AND UNDO    /    RESET
+Save your work first. Reset clears unsaved edits to the current song. Songs in the slots 
+stay intact.
+1
+End recording. Press HOME. Hold EDIT until Song appears, then release it.
+2
+Hold SEL alone for 1.2 seconds. Release early to cancel.
+When stopped, the reset is immediate. During playback, arrangement A starts at the next 
+bar. In the emulator, wait for RESET or NEXT BAR.
+SONG    /    LOWER ROW    /    16   UNDO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+In Song, press lower key 16 before the next bar to cancel a pending reset, or just after the 
+reset to undo it.
+PORCHLIGHT     /     0.6.7
+SAVE    /    RESET
+09   /   10

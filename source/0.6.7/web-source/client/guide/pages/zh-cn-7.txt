@@ -1,0 +1,54 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.3
+PORCHLIGHT     /     0.6.3
+07   /   08
+PRESETS
+预设   /   09–16
+每个预设有 A–D 四组编曲，每组对应下排 16 个键。64 种编曲共提供 1,024 个 Riff 位置，部分
+位置可能听起来相同。
+A    RIFFS
+B    EUCLID
+C    PHASE
+D    MIRROR
+09
+Westport
+113 BPM    /    4/4
+偏暗的短和弦给切分贝斯留出空隙。
+Boys Life
+10
+Madison
+92 BPM    /    4/4
+旋律起伏，贝斯跳高八度。
+Rainer Maria
+11
+Chicago
+85 BPM    /    7/8
+留意明亮吉他重音与踩镲之间的空隙。
+Joan of Arc
+12
+Brooklyn
+93 BPM    /    4/4
+低音强力和弦在稳定的反拍上延展。
+Texas Is the Reason
+13
+Berwyn
+88 BPM    /    3/4
+拇指拨低音的圆舞曲。A 中贝斯和轻打击乐到副歌才进入。
+Owen
+14
+Logan Square
+110 BPM    /    4/4
+试试 C，贝斯和第二把吉他交替弹奏切分音。
+Into It. Over It.
+15
+Wicker Park
+101 BPM    /    7/8
+棱角分明的吉他乐句与底鼓在七个八分音符中交错。
+Owls
+16
+Elgin
+94 BPM    /    4/4
+短促的弱起推动旋律，贝斯稳住节拍。
+Tuesday
+如何阅读列表
+说明下方的乐队名供聆听参考。声部由 FM-1 生成，固件不含这些乐队的录音。

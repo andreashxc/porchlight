@@ -1,0 +1,61 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.3
+PORCHLIGHT     /     0.6.3
+04   /   08
+SONG
+Build and save a song
+SONG    /    HOME   →   SEL   →   EDIT         /         LOWER ROW  9–16
+Press HOME, select a track with SEL and hold EDIT for just over half a second until Song
+appears. Use the lower row. The current choice glows brighter than the others.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Verse Chorus Auto
+Fill
+Follow Scale
+Vary
+Undo
+1–8    /    Riffs
+9 loops Verse, 10 loops Chorus, 11 selects Auto from the start and 12 requests a fill. In Song, A
+and B mean Verse and Chorus. OCT selects arrangement banks A–D independently. Lower 15
+(Vary) randomly switches patterns on the selected track in this section. Lower 16 (Undo) clears
+queued changes first.
+Each section lasts four bars, one chord per bar. Chain up to eight A/B entries. Repeated letters
+share edits. Try A A B A B B for 24 bars. During playback, section changes take effect at the
+next bar.
+A
+A
+B
+A
+B
+B
+RECORD A LOOP AND HEAR IT BACK
+Stop playback. In Song, press lower 9. Press HOME, then tap EDIT three times to open Amp.
+Use ENV to select 4 bars. Press HOME, choose a track with SEL and press REC. The band
+starts in Keys. Play the lower row.
+If REC is lit, press it again. Press HOME and let the verse repeat. PLAY/STOP stops playback.
+Your notes snap to sixteenths. Four-bar mode replaces only the bars you play in. In 1 bar mode,
+your first note replaces the track with a one-bar loop for the whole section.
+SAVE OR LOAD A SONG / MEMORY
+Stop and press SAVE. In Memory, a dot below a slot number means it’s in use. Select a slot
+with lower keys 1–8 or SELECT. HOME exits.
+SAVE
+Press SAVE again. At SAVE AGAIN TO REPLACE, press SAVE once more to
+overwrite. Wait for SONG SAVED. If you see SAVE ERROR, leave the unit on
+and try a free slot.
+PLAY/STOP
+Save your current work first. In Memory, select the slot and press PLAY/STOP.
+Look for SONG LOADED. Press PLAY/STOP again to listen.

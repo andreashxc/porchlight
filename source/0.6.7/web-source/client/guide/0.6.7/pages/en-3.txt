@@ -1,0 +1,62 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Riffs, notes and variations
+RIFFS    /    SWITCH BANKS / OCT −/+
+A
+RIFFS
+B
+EUCLID
+C
+PHASE
+D
+MIRROR
+A   /   70 BPM
+B   /   Next bar
+In Riffs, lower keys 1–16 trigger riffs. OCT −/+
+switches banks A–D at the next bar or immediately
+when stopped. Stopping cancels a queued switch.
+SEQ selects ONE SHOT, LOOP or HOLD (while held
+).
+RIFFS plays melodic figures, EUCLID spaces pulses evenly, PHASE shifts a repeating cell
+against the bar and MIRROR answers in reverse with inverted intervals.
+KEYS    /    PLAY NOTES / ARP
+−1
+0
++1
+OCT −     /     OCT +
+Press ARP for Keys. Lower 1–16 and upper 1–11 now play
+notes. OCT shifts the octave. ALGORITHM transposes by
+semitones (−5 to +6). Two clicks left from 0 give −2. Press
+ARP to return to riffs.
+256 VARIATIONS / ALGORITHM
+ALGORITHM
+1
+Original
+2
+Sync
+3
+Ring
+4
+Half
+On the main riff screen, ALGORITHM selects one of 256 numbered variations for the band. Turn
+one click left from 1 to reach 256.
+For just one of the eight tracks, press HOME, then FX, ENV or LFO. Select the track with SEL
+and turn ALGORITHM (1–256). In Part, select it with K1 instead. Variations affect generated
+notes in both sections. Recorded steps take priority.
+OCT keeps individual variations. Changing presets clears them. Turning ALGORITHM on the
+main riff screen replaces them together. Set Band to 1 to reset. If already at 1, turn to 2 and
+back.
+TRY A RANDOM PATTERN / SONG
+1
+In Easy, pick a preset with PRESETS and a bank with OCT −/+. Try riffs on the lower row.
+Upper keys 1–8 select a pattern by number.
+2
+Press HOME, choose a track with SEL and hold EDIT until Song appears. Tap lower 15
+(Vary) to pick one of the other seven patterns at random for that track in the current
+section.
+3
+Tap lower 15 to try again or lower 16 to undo. Stop playback, press SAVE, choose a free
+slot and press SAVE again.
+PORCHLIGHT     /     0.6.7
+RIFFS
+03   /   10

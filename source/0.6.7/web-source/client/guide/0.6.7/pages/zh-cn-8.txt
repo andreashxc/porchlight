@@ -1,0 +1,55 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.7
+预设   /   17–25
+播放时若要取消切换，请在下一小节开始前将 PRESETS 转回当前预设的编号。
+17
+Lawrence
+98 BPM    /    4/4
+明亮琶音衬着持续弦乐。
+The Appleseed Cast
+18
+Mesa
+116 BPM    /    4/4
+柔和键音回应开放和弦。
+Jimmy Eat World
+19
+Yardley
+90 BPM    /    7/8
+两把吉他在七个八分音符间交错。
+Algernon Cadwallader
+20
+Lehigh Valley
+85 BPM    /    4/4
+快速高音突然停顿。
+Snowing
+21
+Worcester
+110 BPM    /    4/4
+宽广的吉他副歌配持续弦乐。
+The Hotelier
+22
+St Louis
+84 BPM    /    6/8
+六八拍鼓刷，B 和 D 加入小号。
+Foxing
+23
+Scranton
+102 BPM    /    4/4
+键音点缀成对的吉他乐句。
+Tigers Jaw
+24
+Torrance
+111 BPM    /    4/4
+紧凑下扫与短小回转。
+Joyce Manor
+25
+Philadelphia
+94 BPM    /    4/4
+开放和弦。A 有全乐队停顿，D 轻柔开场。
+Modern Baseball
+PRESETS    /    25    →    01    /    CRYING
+从 Philadelphia 继续向前转动 PRESETS，看到 CRYING 时稍停，再向前转一下即可进入 Urbana。
+反向转动可取消。从 Urbana 向后转可直接回到 Philadelphia。
+PORCHLIGHT     /     0.6.7
+PRESETS
+08   /   10

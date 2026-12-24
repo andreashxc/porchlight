@@ -1,0 +1,105 @@
+M-VAVE   /   FM-1
+연주 시작하기     /     0.6.7
+porchlight
+M-VAVE FM-1으로 연주하는 미드웨스트 이모
+Porchlight는 M-VAVE FM-1용 대체 펌웨어입니다. 리프를 연주하며 베이스와 드럼에 맞춰 두 기타가
+주고받는 프레이즈를 들어 보세요. 연주 중에 파트를 바꾸고 멜로디를 녹음한 뒤 벌스와 코러스를 이어
+곡을 완성할 수 있습니다.
+첫 잼 세션
+Urbana     /     A     /     70 BPM     /     6/8
+MASTER로 음량을 낮추고 새 곡으로 시작하세요. 건반은 각 줄의 왼쪽부터 셉니다. 아래 줄은 16개, 위 줄은
+11개입니다.
+1
+HOME을 누르고 PRESETS로 Urbana를, OCT −/+로 A 뱅크를 고르세요. PLAY/STOP을 누르면
+기타 두 대가 70 BPM, 6/8박자로 연주합니다.
+2
+OCT +를 한 번 누르세요. 색이 채워진 칸이 현재 뱅크입니다. 밑줄 친 B는 다음 마디부터 시작됩니다.
+두 마디 동안 트럼펫을 들어 보세요.
+3
+아래 1번으로 리프를 연주하세요. HOME을 누르면 원래 멜로디로 돌아갑니다. PLAY/STOP으로
+멈춥니다.
+TRY / 첫 마디 연주하기
+Gtr 1     /     Keys     /     Oct 0
+1
+7
+6
+5
+2
+3
+5
+재생을 멈추고 새 곡의 Urbana A 벌스에서 Gtr 1과 변주 1을 선택하세요. ARP를 눌러 Keys로 전환하고 Oct
+0으로 맞추세요. Try의 숫자는 아래 줄 건반 번호입니다. 한 칸은 16분음표이며 점에서는 새로 누르지
+않습니다. REC로 녹음을 시작합니다(4쪽).
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+PORCHLIGHT     /     0.6.7
+연주
+01   /   10

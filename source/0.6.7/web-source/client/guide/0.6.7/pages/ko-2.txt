@@ -1,0 +1,140 @@
+porchlight    /    FM-1
+연주 가이드     /     0.6.7
+연주 중 조작하기
+음량과 템포 / EASY
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+MASTER는 음량, SELECT는 템포(55–205 BPM)입니다. SEL은 8
+개 트랙을 차례로 선택합니다. GLO는 같은 위치에서 두 그룹을
+전환합니다. K1과 K2는 위쪽, K3와 K4는 아래쪽 타일을 조절합니다.
+믹서
+K1
+K2
+K3
+K4
+GLO 꺼짐
+Gtr 1
+Gtr 2
+Bass
+Drums
+GLO 켜짐
+Trumpet
+Brush
+Vibes
+Str
+숫자는 현재 구간의 음량, 밑줄은 선택한 트랙을 나타냅니다. M은
+음소거 또는 음량 0, S는 솔로, >는 전환 대기입니다. HOME은 Gtr 1을
+선택하고 솔로와 리프를 해제하며 녹음을 끝냅니다. 위 줄 모드는
+유지됩니다.
+EASY / 위쪽 1–8번은 파트, 아래쪽 1–16번은 리프
+위쪽 건반
+OFFSET
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+아래쪽 건반
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+HOME을 누르고 GLO를 누르면 Trumpet이 선택됩니다. SEL로 Brush, Vibes, Str도 고를 수 있습니다. Easy
+에서 위쪽 2–8번(OFFSET)은 리듬을 바꿉니다. 기본 변주에서는 마디 눈금을 따라 패턴이 이동합니다. 위쪽 1
+번은 기본 패턴으로 돌아갑니다. 선택한 건반이 켜지고 다음 음이나 타격부터 적용됩니다.
+트랙
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+Easy 위쪽 9번은 SEL로 고른 트랙의 SOLO를 켜고 끕니다. 10번은 실행 취소, 11번은 다시 실행입니다. 예약된
+변경이 있으면 먼저 취소됩니다.
+Easy
+→
+Band
+→
+Chords
+리프 화면에서 GLO를 누른 채 HOME으로 모드를 바꿉니다. 위쪽 건반은 Band에서 Gtr 2, 베이스와 드럼을
+함께 바꾸고 Chords에서 짧은 코드를 냅니다.
+Urbana B 또는 Oak Park D에서 트럼펫을 들어 보세요. 다른 뱅크는 HOME, GLO를 누르고 K1을 40–45로
+맞춥니다. 벌스와 후렴의 음량은 따로 정합니다.
+PORCHLIGHT     /     0.6.7
+조작
+02   /   10

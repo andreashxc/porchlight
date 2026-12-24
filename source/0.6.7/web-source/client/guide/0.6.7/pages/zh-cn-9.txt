@@ -1,0 +1,50 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.7
+切换音色与保存歌曲
+第 5–8 轨的音色    /    PART
+先按 HOME，再按 GLO。短按 EDIT 打开 Part。单独按住下方任一按钮 0.9 秒即可切换音色。如
+果听不到该轨的声音，请调高该轨音量。
+FX
+5    Trumpet / Swell
+SEL
+6    Brush / Rim
+ENV
+7    Vibes / Keys
+LFO
+8    Str / LowStr
+PIN RAM    /    SAVE
+PIN RAM 只修改内存中的歌曲。要保存，请停止播放，按 SAVE，用下排 1–8 选择空槽，再按 
+SAVE，等待 SONG SAVED。
+使用预设 17–25 或切换了音色的歌曲请存入空槽。0.6.6 及更早版本的固件无法打开这些歌曲。
+ARCHIVE
+如果歌曲使用的预设不在这 25 个预设中，编号处会显示 Archive。先保存修改，再向前转动 
+PRESETS 选择 Urbana，或向后转到 Philadelphia。
+重置预设    /    RESET
+请先保存歌曲。重置会清除当前歌曲中未保存的修改，不会影响已存入槽位的歌曲。
+1
+结束录音后按 HOME。按住 EDIT，看到 Song 后松开。
+2
+单独按住 SEL 1.2 秒。提前松开可取消。
+停止播放时立即重置。播放时，编曲 A 从下一小节开始。在模拟器中，请等待 RESET 或 
+NEXT BAR 出现。
+SONG    /    下排    /    16   UNDO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+在 Song 中，下一小节开始前按下排第 16 键可取消重置。重置后立即按同一键可撤销。
+PORCHLIGHT     /     0.6.7
+SAVE    /    RESET
+09   /   10

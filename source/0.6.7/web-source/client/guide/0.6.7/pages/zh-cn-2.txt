@@ -1,0 +1,138 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.7
+演奏时的操作
+音量与速度 / EASY
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+MASTER 调音量，SELECT 调速度（55–205 BPM）。SEL 依次
+选择八条音轨。GLO 切换两组音轨，保留组内位置。K1、K2 调上
+方两格，K3、K4 调下方两格。
+混音器
+K1
+K2
+K3
+K4
+GLO 关
+Gtr 1
+Gtr 2
+Bass
+Drums
+GLO 开
+Trumpet
+Brush
+Vibes
+Str
+数字是当前段落的音量，下划线标出所选音轨。M 表示静音或音量
+为零，S 表示独奏，> 表示等待切换。HOME 选回 Gtr 1，取消独
+奏、结束录音并停止现场演奏的 Riff。上排琴键的模式不变。
+EASY / 上排 1–8 选声部演奏型，下排 1–16 弹 RIFF
+上排
+OFFSET
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+下排
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+先按 HOME，再按 GLO 选中 Trumpet。按 SEL 可切到 Brush、Vibes 或 Str。在 Easy 下，上排 2–8
+（OFFSET）改变节奏。在原始变奏中，节奏型会沿小节网格移位。按上排 1 恢复基本节奏型。选中的键
+会亮起，从下一个音或鼓点起生效。
+音轨
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+Easy 上排的 9 开关 SOLO，独奏跟随 SEL 选轨。10 撤销，11 重做。若有待切换项，先清空队列。
+Easy
+→
+Band
+→
+Chords
+在 Riff 界面按住 GLO，按 HOME 切换模式。Band 下上排同时改变 Gtr 2、贝斯和鼓，Chords 下上排
+弹短和弦。
+在 Urbana B 或 Oak Park D 听小号。其他组按 HOME，再按 GLO，先把 K1 调到 40–45。主歌和副歌
+的音量分别设置。
+PORCHLIGHT     /     0.6.7
+控制
+02   /   10

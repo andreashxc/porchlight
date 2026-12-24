@@ -1,0 +1,105 @@
+M-VAVE   /   FM-1
+演奏を始める     /     0.6.7
+porchlight
+M-VAVE FM-1 で弾くミッドウェスト・エモ
+Porchlight は M-VAVE FM-1 用の代替ファームウェアです。リフを弾くと、ベースとドラムに
+乗せて2本のギターがフレーズを交わします。演奏しながらパートを切り替え、メロディーを
+録音し、ヴァースとコーラスをつないで1曲に仕上げられます。
+初めてのジャム
+Urbana     /     A     /     70 BPM     /     6/8
+MASTER で音量を下げ、新しい曲で始めます。鍵盤は各段の左から数えます。下段は16鍵、上段は
+11鍵です。
+1
+HOME を押し、PRESETS で Urbana、OCT −/+ でバンク A を選びます。PLAY/STOP を押す
+と、2本のギターが 70 BPM の 6/8 拍子で演奏を始めます。
+2
+OCT + を1回押します。塗りつぶされた枠が演奏中のバンクです。下線の付いた B に次の小節
+で切り替わります。2小節ほどトランペットに耳を傾けてみましょう。
+3
+下段の1でリードをリフに切り替えます。HOME で元の旋律に戻り、PLAY/STOP で停止しま
+す。
+TRY / 最初の1小節
+Gtr 1     /     Keys     /     Oct 0
+1
+7
+6
+5
+2
+3
+5
+再生を止め、新しい曲の Urbana A のヴァースで Gtr 1 とバリエーション1を選びます。ARP で Keys
+に入り、Oct 0 に合わせます。Try の数字は下段の鍵番号です。1マスは16分音符で、点では新たに鍵
+を押しません。録音は REC で始めます（4ページ）。
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+PORCHLIGHT     /     0.6.7
+演奏
+01   /   10

@@ -1,0 +1,105 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+GETTING STARTED     /     0.6.3
+PORCHLIGHT     /     0.6.3
+01   /   08
+PLAY
+porchlight
+Midwest emo for the M-VAVE FM-1
+Porchlight is alternative firmware for the M-VAVE FM-1. Play a riff and hear two guitars trade
+phrases over bass and drums. Switch parts as you play, record a melody and build a song
+from verses and choruses.
+Urbana
+70 bpm    #1
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+FIRST JAM
+Urbana     /     A     /     70 BPM     /     6/8
+Turn MASTER down and start with a fresh song. Count each row from the left. There are 16
+lower keys and 11 upper keys.
+1
+Press HOME. Turn PRESETS to Urbana and select bank A with OCT −/+. Press
+PLAY/STOP. Listen for the two guitars in 6/8 at 70 BPM.
+2
+Tap OCT + once. The filled tile shows the current bank. Underlined B takes over at the
+next bar. Listen for the trumpet over the next two bars.
+3
+Press lower 1 to take over the lead with a riff. HOME brings the original line back.
+PLAY/STOP stops the band.
+TRY / YOUR FIRST BAR
+Gtr 1     /     Keys     /     Oct 0
+1
+7
+6
+5
+2
+3
+5
+Stop playback. Use a fresh Urbana A verse with Gtr 1 and variation 1. Press ARP for Keys and
+set OCT to 0. Try shows lower key numbers, one sixteenth per cell. A dot means no new note.
+Press REC to record (p. 4).

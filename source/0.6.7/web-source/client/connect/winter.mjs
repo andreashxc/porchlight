@@ -2,7 +2,7 @@
 import {artwork} from './scenes.mjs?p14'
 const read=async f=>{const r=await fetch(new URL(f,import.meta.url));if(!r.ok)throw Error('LCD');return r.arrayBuffer()}
 let paint,decoder
-export const displayReady=read('./display.wasm').then(b=>WebAssembly.instantiate(b)).then(a=>a.instance.exports).catch(()=>null)
+export const displayReady=read('./status.wasm').then(b=>WebAssembly.instantiate(b)).then(a=>a.instance.exports).catch(()=>null)
 export const visualReady=Promise.all([read('./scenes.bin?p14'),displayReady]).then(([b,d])=>{
  if(b.byteLength===345600&&d){paint=artwork(b);decoder=d}
 }).catch(()=>{})

@@ -1,0 +1,141 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.6.7
+演奏中の操作
+音量とテンポ / EASY
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+MASTER は音量、SELECT はテンポ（55～205 BPM）です。
+SEL で8トラックを順に選び、GLO で位置を保ったまま4トラッ
+クずつのグループを切り替えます。上の2枠は K1、K2、下は
+K3、K4 で調整します。
+ミキサー
+K1
+K2
+K3
+K4
+GLO オフ
+Gtr 1
+Gtr 2
+Bass
+Drums
+GLO オン
+Trumpet
+Brush
+Vibes
+Str
+数字は現セクションの音量、下線は選択中のトラックです。M は
+ミュートまたは音量ゼロ、S はソロ、> は切り替え待ちです。
+HOME で Gtr 1 に戻り、ソロとリフを解除し録音を終えます。上
+段のモードは維持されます。
+EASY / 上段の1～8でパート、下段の1～16でリフ
+上段
+OFFSET
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+下段
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+HOME、GLO の順に押すと Trumpet が選ばれます。SEL で Brush、Vibes、Str を選べます。Easy で
+は上段の2～8（OFFSET）でリズムが変わり、元のバリエーションでは小節のグリッドに沿ってパタ
+ーンがずれます。上段の1で基本に戻ります。選んだ鍵が点灯し、次の音や打音から変わります。
+トラック
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+Easy の上段の9で SEL で選んだトラックの SOLO を切り替えます。10は取り消し、11はやり直しで
+す。予約があれば先に解除します。
+Easy
+→
+Band
+→
+Chords
+リフ画面で GLO を押しながら HOME でモードを切り替えます。上段は Band で Gtr 2、ベース、ドラ
+ムをまとめて変え、Chords では短いコードを鳴らします。
+Urbana B または Oak Park D でトランペットが入ります。ほかでは HOME、GLO の順に押し K1 を40
+～45に。音量はヴァースとコーラスで別々です。
+PORCHLIGHT     /     0.6.7
+操作
+02   /   10

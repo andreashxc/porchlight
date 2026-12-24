@@ -1,0 +1,79 @@
+porchlight    /    FM-1
+연주 가이드     /     0.6.3
+PORCHLIGHT     /     0.6.3
+05   /   08
+편집
+음색과 편집
+트랙 음색 조절 / FX, ENV, LFO
+믹서에서 FX, ENV 또는 LFO를 누릅니다. 같은 버튼을 다시 누르면 돌아옵니다. K1과 K2는 두 구간에 모두
+적용됩니다. ENV에서 K2를 돌리면 약 1.2초 동안 커버 대신 감쇠 곡선(Decay)이 보입니다.
+화면
+K1
+K2
+K3
+K4
+FX
+Drive · 포화감
+Dark · 저역 통과
+Level
+Part
+ENV
+Rise · 느린 어택
+Damp · 빠른 감쇠
+Level
+Part
+LFO
+Rate · 트레몰로 속도
+Depth · 깊이
+Level
+Part
+K3은 현재 구간의 음량입니다. 연주 중 K4를 돌리면 새 파트가 대기 상태(Queued)가 됩니다. 구간이
+바뀌어도 다음 마디(Next bar)부터 현재 파트(Now)를 대신합니다. 정지 중 K4를 돌리면 재생이 시작됩니다.
+EDIT 페이지 선택
+HOME을 누른 뒤 왼쪽 숫자만큼 EDIT를 누릅니다. 페이지마다 버튼의 기능이 달라지므로 화면을 확인하세요.
+EDIT
+K1
+K2
+K3
+K4
+1  Part
+Track · 트랙
+Pattern · 패턴
+Rate · 밀도
+Pan · 중앙 50
+2  Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+3  Amp
+Gain
+Tone
+Palm
+Room
+4  Steps
+Bar
+Note
+Vel
+Art
+5  Song
+Len · 길이
+Pos · 위치
+A/B · 구간
+Swng · 스윙
+6  Generator
+Var
+Morph · 변화량
+Turn · 패턴 이동
+Bars · 간격
+Var로 전체 변주(1–256)를 고릅니다. ENV는 93칸씩 순환합니다. 둘 다 트랙별 변주 설정을 초기화합니다.
+Morph(0–100)는 리프 음이 바뀔 확률, Turn은 이동할 스텝 수(0–15)입니다. Bars로 변화 주기(1–8마디)를
+정합니다. 0이면 꺼집니다.
+리프 고정
+리프가 나올 때 기본 화면에서 EDIT를 6번 눌러 Generator를 엽니다. FX로 현재
+구간 네 마디에 고정하고 SEL로 해제합니다. PHRASE SAVED가 뜨면 리프가
+고정된 것입니다. 곡은 따로 저장하세요.
+스텝 수정
+Steps에서 K1으로 마디, 아래 건반으로 스텝을 고르고 위 건반으로 음을
+입력합니다. K2로 Rest(쉼)나 Auto(자동 파트)도 선택합니다. HOME으로 해제할
+때까지 리프가 Gtr 1 스텝 대신 재생됩니다.

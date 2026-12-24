@@ -1,0 +1,47 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.3
+PORCHLIGHT     /     0.6.3
+08   /   08
+FIRMWARE
+Installation and recovery
+FM-1_8973000603
+0.6.3     /     E5D35056
+Experimental firmware. Installation, playback and a round trip to stock V15 and back were
+verified on one FM-1 (B36014). Other hardware and Web MIDI remain untested. Make a full
+backup first.
+0.6.3 reads v3–v8 songs at their saved tempo. Track 5 now plays trumpet. Save new work
+to a free slot. Lab 3 and earlier may show a v9 song as an empty slot. Do not overwrite it
+after a rollback.
+BACK UP AND INSTALL WITH M-FLASHER
+Check compatibility first. Interrupting a write can prevent startup.
+1
+Identify the unit. Connect one FM-1 directly by USB data cable. In M-Flasher, use
+DOWNLOAD MODE if offered. Check the model, installed firmware, bootloader and
+flash against the package notes. Stop if anything is unknown or mismatched.
+2
+Back up first. Choose BACKUP FULL FLASH → SAVE FULL BACKUP. Open BACKUPS
+and check the 1 MiB image and its metadata. Keep a private, dated copy for this unit
+offline.
+3
+Review the update. Use a verified package for your setup. Choose FLASH FIRMWARE
+→ CHOOSE FILE, select the extracted .fwsc and use REVIEW & FLASH. Check the
+map. Stop on warnings, bootloader changes or unexpected writes to user data.
+4
+Write and verify. Choose WRITE … SECTORS only after review. Leave USB and power
+connected through verification. After success, disconnect and power-cycle at low
+volume. Check playback and a save/load cycle in a free slot.
+RECOVERY / IF THE FM-1 WON’T START
+In download mode
+To return to an earlier state, use RESTORE FULL FLASH with this unit’s
+own backup. Review the date and map in REVIEW & RESTORE. A
+restore can overwrite newer songs. Confirm WRITE … SECTORS only
+when ready and wait for verification.
+No connection
+Once any write has ended, try a known data cable and a direct USB
+port. With m-bootloader already installed, hold REC at power-on for
+download mode. If the unit still goes undetected, stop and consult the
+recovery guide. Avoid a full erase or bootloader replacement.
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

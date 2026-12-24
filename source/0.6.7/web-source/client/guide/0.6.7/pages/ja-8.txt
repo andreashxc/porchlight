@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.6.7
+プリセット   /   17–25
+再生中に切り替えを取り消すには、次の小節が始まる前に PRESETS を現在の番号に戻します。
+17
+Lawrence
+98 BPM    /    4/4
+弦の上でアルペジオが響きます。
+The Appleseed Cast
+18
+Mesa
+116 BPM    /    4/4
+開放弦の和音に鍵盤が応えます。
+Jimmy Eat World
+19
+Yardley
+90 BPM    /    7/8
+8分の7拍子でギターが交差します。
+Algernon Cadwallader
+20
+Lehigh Valley
+85 BPM    /    4/4
+細かい高音がふっと途切れます。
+Snowing
+21
+Worcester
+110 BPM    /    4/4
+伸びる弦に広がるギターのリフレイン。
+The Hotelier
+22
+St Louis
+84 BPM    /    6/8
+8分の6拍子のブラシ。BとDでトランペットが加わります。
+Foxing
+23
+Scranton
+102 BPM    /    4/4
+対のギターの合間に鍵盤が響きます。
+Tigers Jaw
+24
+Torrance
+111 BPM    /    4/4
+鋭いダウンストロークと短い折り返し。
+Joyce Manor
+25
+Philadelphia
+94 BPM    /    4/4
+開放弦の響き。A は全員で一息つき、D は静かに始まります。
+Modern Baseball
+PRESETS    /    25    →    01    /    CRYING
+Philadelphia の次に CRYING が出たら、少し待って PRESETS をもう一度順方向に回すと 
+Urbana に移ります。逆に回すとキャンセルできます。Urbana から逆方向に回すと直接 
+Philadelphia に戻ります。
+PORCHLIGHT     /     0.6.7
+PRESETS
+08   /   10

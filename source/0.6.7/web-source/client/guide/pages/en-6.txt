@@ -1,0 +1,59 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.3
+PORCHLIGHT     /     0.6.3
+06   /   08
+PRESETS
+Presets   /   01–08
+Turn PRESETS to choose a preset. It opens in bank A at its default tempo. A change during
+playback lands at the next bar. BPM counts quarter notes. In 6/8 and 3/4 there are 12 steps,
+in 7/8 there are 14, in 4/4 there are 16.
+6/8
+3/4
+7/8
+4/4
+01
+Urbana
+70 BPM    /    6/8
+Two clean guitars trade notes over ringing open strings. Try the
+trumpet in B.
+American Football
+02
+Kansas City
+113 BPM    /    4/4
+Muted downstrokes give way to open chords. The second guitar
+leaves room for the lead.
+The Get Up Kids
+03
+Champaign
+107 BPM    /    7/8
+Count 3 + 2 + 2. Listen for the bass between picked guitar notes.
+Braid
+04
+Oak Park
+108 BPM    /    4/4
+Short, jagged guitar lines stop together. Switch to D for a trumpet
+reply.
+Cap'n Jazz
+05
+Seattle
+113 BPM    /    4/4
+A sparse verse opens into sustained chords and a stronger snare.
+Sunny Day Real Estate
+06
+Austin
+78 BPM    /    6/8
+Give the arpeggios a few bars. The drums come in gradually.
+Mineral
+07
+Milwaukee
+76 BPM    /    4/4
+Tap a slow pulse under the bright eighth-note guitar strokes.
+The Promise Ring
+08
+Denver
+101 BPM    /    4/4
+Clean chords hang in the room over soft drums.
+Christie Front Drive
+CHANGING PRESETS
+Your recorded notes, pinned riffs and part edits carry over when you switch presets. Shorter grids
+can hide later steps. Urbana retains a 16-step grid if it finds recordings on steps 13–16.

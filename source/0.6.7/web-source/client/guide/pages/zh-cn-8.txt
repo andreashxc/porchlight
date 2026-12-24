@@ -1,0 +1,42 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.3
+PORCHLIGHT     /     0.6.3
+08   /   08
+固件
+安装与恢复
+FM-1_8973000603
+0.6.3     /     E5D35056
+这是实验性固件。已在一台 FM-1（B36014）上验证安装、播放、恢复官方 V15 及重新安装
+Porchlight。其他硬件版本和 Web MIDI 尚未验证。请先完整备份。
+0.6.3 可按保存的速度读取 v3–v8 乐曲。第 5 轨改为小号。请另存到空槽。Lab 3 和更早版
+本可能将存有 v9 乐曲的槽位显示为空。回退后请勿覆盖这些槽位。
+用 M-FLASHER 备份和安装
+请先确认兼容性。写入中断可能导致无法启动。
+1
+核对设备。 用 USB 数据线直连一台 FM-1。如果 M-Flasher 提示，请选 DOWNLOAD
+MODE。对照固件包说明，核对型号、当前固件、引导程序和闪存型号。如有不符或信
+息不全，请停止。
+2
+完整备份。 选择 BACKUP FULL FLASH → SAVE FULL BACKUP。在 BACKUPS 中检
+查 1 MiB 镜像及其元数据。标明备份日期和设备编号，离线单独保管。
+3
+检查写入范围。 使用已确认适用于本机的固件包。在 FLASH FIRMWARE → CHOOSE
+FILE 中选择解压出的 .fwsc，再到 REVIEW & FLASH 查看写入区域。如有警告、涉及
+引导程序变更或意外写入用户数据，请停止。
+4
+写入并校验。 核对后选择 WRITE … SECTORS。校验完成前不要断开 USB 或电源。成
+功后拔下数据线，调低音量并关机重启。检查播放功能，在空白存储位测试保存和载
+入。
+恢复 / FM-1 无法启动时
+能进下载模式
+选择 RESTORE FULL FLASH，使用这台 FM-1 自己的备份。在
+REVIEW & RESTORE 核对日期和写入区域。恢复可能覆盖较新的歌
+曲。确认后选择 WRITE … SECTORS，等待校验完成。
+无法连接
+等写入结束后，换用确认可传数据的线缆，直连 USB 端口。仅在已装有
+m-bootloader 时，开机时按住 REC 进入下载模式。若仍检测不到设
+备，请停止并查阅恢复指南。不要擦除整片闪存或更换引导程序。
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

@@ -1,0 +1,79 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.3
+PORCHLIGHT     /     0.6.3
+05   /   08
+编辑
+音色与编辑
+调整音色 / FX、ENV、LFO
+在混音器界面按 FX、ENV 或 LFO，再按同一按钮返回。K1 和 K2 的设置对两个段落都生效。在 ENV
+中转动 K2，封面会暂时换成衰减曲线（Decay），约 1.2 秒后恢复。
+页面
+K1
+K2
+K3
+K4
+FX
+Drive · 饱和度
+Dark · 低通
+Level
+Part
+ENV
+Rise · 减慢起音
+Damp · 加快衰减
+Level
+Part
+LFO
+Rate · 颤音速率
+Depth · 深度
+Level
+Part
+K3 调当前段落的音量。播放时转动 K4，新声部进入队列（Queued），从下一小节（Next bar）开始
+替换当前声部（Now），即使跨越段落也一样。停止时转动 K4 会启动播放。
+选择 EDIT 页面
+先按 HOME，再根据左栏的数字按相应次数的 EDIT。各页的按键功能不同，请以屏幕上的提示为准。
+EDIT
+K1
+K2
+K3
+K4
+1  Part
+Track · 音轨
+Pattern · 节奏型
+Rate · 密度
+Pan · 50 居中
+2  Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+3  Amp
+Gain
+Tone
+Palm
+Room
+4  Steps
+Bar
+Note
+Vel
+Art
+5  Song
+Len · 长度
+Pos · 位置
+A/B · 段落
+Swng · 摇摆
+6  Generator
+Var
+Morph · 变化量
+Turn · 循环移位
+Bars · 间隔
+Var 选全乐队变奏（1–256）。ENV 每次前进 93 位，超过 256 后循环。两者都会重置单轨变奏。
+Morph（0–100）控制 Riff 音符变化的概率，Turn 移动 0–15 步。Bars 每隔 1–8 小节更新变化，0 为关
+闭。
+固定 Riff
+趁乐句还在播放，从主界面按 6 次 EDIT 进入 Generator。按 FX 把乐句固定
+到当前段的全部 4 小节，按 SEL 解除。PHRASE SAVED 表示编辑成功。歌
+曲还要另行保存。
+修改单步
+在 Steps 中用 K1 选小节，下排键选步，上排键输入音符。K2 还可选 Rest
+（休止）或 Auto（自动生成的声部）。现场演奏的 Riff 会取代 Gtr 1 的步进
+音符，按 HOME 即可解除。

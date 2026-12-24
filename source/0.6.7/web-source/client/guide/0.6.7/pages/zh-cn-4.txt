@@ -1,0 +1,57 @@
+porchlight    /    FM-1
+演奏指南     /     0.6.7
+编曲与保存
+SONG    /    HOME   →   SEL   →   EDIT         /         下排  9–16
+按 HOME，用 SEL 选轨，再长按 EDIT 略超过半秒直到出现 Song。使用下排键，当前选择比其
+他选项更亮。
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Verse Chorus Auto
+Fill
+Follow Scale
+Vary
+Undo
+1–8    /    Riffs
+9 循环主歌，10 循环副歌，11 选择从头播放的 Auto，12 加入鼓花。Song 中的 A 和 B 代表主歌与副
+歌，与 OCT 选取的 A–D 编曲组相互独立。 下排 15（Vary）随机更换当前段所选轨道的演奏型。下排
+16（Undo）先取消排队的切换。
+每段 4 小节，每小节一个和弦。最多可串联 8 段 A 或 B，同一字母的段落共享修改。试试 A A B A B
+B，共 24 小节。播放时从下一小节切换段落。
+A
+A
+B
+A
+B
+B
+录制与回放循环
+停止播放后，在 Song 按下排第 9 键。按 HOME，再短按三次 EDIT 打开 Amp。用 ENV 选择
+4 bars。按 HOME，用 SEL 选择音轨，按 REC。伴奏开始，琴键进入 Keys 模式。用下排琴键
+演奏。
+若 REC 仍亮，再按一次。按 HOME，等主歌循环。PLAY/STOP 停止。音符对齐十六分音符。
+4 bars 只替换弹过的小节。1 bar 的第一个音会将本段整条音轨替换为单小节循环。
+保存或载入歌曲 / MEMORY
+停止播放，按 SAVE 打开 Memory。用下排第 1–8 键或 SELECT 选存储位。编号下方的圆点表
+示已有歌曲。按 HOME 退出。
+SAVE
+再按 SAVE。若出现 SAVE AGAIN TO REPLACE，确认要覆盖时再按 SAVE。等到
+显示 SONG SAVED。若显示 SAVE ERROR，请保持开机并尝试空白存储位。
+PLAY/STOP
+先保存当前作品。在 Memory 中选存储位，按 PLAY/STOP。显示 SONG LOADED
+后再按一次 PLAY/STOP 试听。
+PORCHLIGHT     /     0.6.7
+歌曲
+04   /   10

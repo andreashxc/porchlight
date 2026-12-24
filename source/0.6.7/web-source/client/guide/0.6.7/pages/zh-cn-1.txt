@@ -1,0 +1,101 @@
+M-VAVE   /   FM-1
+快速上手     /     0.6.7
+porchlight
+M-VAVE FM-1 上的 Midwest Emo
+Porchlight 是 M-VAVE FM-1 的第三方固件。弹一段 Riff，听两把吉他在贝斯和鼓的伴奏下交替
+呼应。你可以边弹边换声部，录下自己的旋律，再把主歌和副歌编成一首歌。
+第一次即兴演奏
+Urbana     /     A     /     70 BPM     /     6/8
+用 MASTER 调低音量，从一首新歌开始。两排琴键分别从左往右数，下排 16 个，上排 11 个。
+1
+按 HOME。转动 PRESETS 选中 Urbana，用 OCT −/+ 选 A 组。按 PLAY/STOP，听两把吉他
+以 70 BPM 奏出 6/8 拍。
+2
+按一次 OCT +。实心方块表示当前组，带下划线的 B 组从下一小节开始。听听接下来两小节的小
+号。
+3
+按下排 1，用乐句接替主旋律。按 HOME 恢复原旋律。按 PLAY/STOP 停止乐队。
+TRY / 试弹第一小节
+Gtr 1     /     Keys     /     Oct 0
+1
+7
+6
+5
+2
+3
+5
+停止播放。从新歌的 Urbana A 主歌开始，选择 Gtr 1 和变奏 1。按 ARP 进入 Keys，设为 Oct 0。Try
+显示下排键号。每格是一个十六分音符，圆点处不用按键。按 REC 开始录音（第 4 页）。
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Urbana
+70 bpm    1/25
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+PORCHLIGHT     /     0.6.7
+演奏
+01   /   10

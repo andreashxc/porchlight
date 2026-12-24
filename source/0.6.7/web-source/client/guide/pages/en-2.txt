@@ -1,0 +1,142 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.3
+PORCHLIGHT     /     0.6.3
+02   /   08
+CONTROLS
+Controls for live playing
+LEVELS AND TEMPO / EASY
+Urbana
+70 bpm    #1
+A  Riffs
+Verse
+01
+F
+6/8
+Key  C
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+PLAY Start
+OCT  A B C D
+Hold EDIT  Song
+ARP Keys
+MASTER sets volume. SELECT sets tempo (55–205 BPM).
+SEL steps through eight tracks. GLO switches groups of four
+at the same position. K1/K2 adjust the top tiles, K3/K4 the
+bottom pair.
+Mixer
+K1
+K2
+K3
+K4
+GLO off
+Gtr 1
+Gtr 2
+Bass
+Drums
+GLO on
+Trumpet
+Brush
+Vibes
+Str
+Each tile shows the section level. An underline marks the
+selected track. M means muted or at zero, S means solo and
+> marks a queued change. HOME selects Gtr 1, clears solo,
+stops recording and drops the riff. It keeps the upper-row
+mode.
+EASY / UPPER 1–8 FOR PARTS, LOWER 1–16 FOR RIFFS
+Upper row
+OFFSET
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+Lower row
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Press HOME, then GLO for Trumpet. Use SEL to reach Brush, Vibes or Str. In Easy, upper keys
+2–8 (OFFSET) change the rhythm. In Original they shift it along the bar grid. Upper 1 restores the
+base pattern. The lit choice takes effect at the next note or hit.
+Track
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+Easy upper row. 9 toggles SOLO, which follows SEL. 10 undoes, 11 redoes. Either clears queued
+changes first.
+Easy
+→
+Band
+→
+Chords
+On the riff screen, hold GLO and tap HOME to cycle modes. In Band the upper row changes Gtr
+2, bass and drums together. In Chords it plays short chords.
+For trumpet, try Urbana B or Oak Park D. Elsewhere, press HOME then GLO and start with K1 at
+40–45. Levels are separate for Verse and Chorus.

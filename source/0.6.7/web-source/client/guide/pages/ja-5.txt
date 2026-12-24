@@ -1,0 +1,80 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.6.3
+PORCHLIGHT     /     0.6.3
+05   /   08
+編集
+音色と編集
+音色を調整する / FX、ENV、LFO
+ミキサーで FX、ENV、LFO を押し、同じボタンで戻ります。K1 と K2 は両セクションに有効。ENV
+で K2 を回すとカバーの代わりに約1.2秒間 Decay のグラフが出ます。
+画面
+K1
+K2
+K3
+K4
+FX
+Drive · 歪み
+Dark · ローパス
+Level
+Part
+ENV
+Rise · 立ち上がりを遅く
+Damp · 減衰を速く
+Level
+Part
+LFO
+Rate · トレモロの速さ
+Depth · 深さ
+Level
+Part
+K3 は今のセクションの音量です。再生中は K4 で予約（Queued）。セクションをまたいでも現在の
+パート（Now）は次の小節（Next bar）で切り替わります。停止中に K4 を回すと再生が始まりま
+す。
+EDIT ページを選ぶ
+HOME の後、下表の回数だけ EDIT を押します。画面で機能を確認してください。
+EDIT
+K1
+K2
+K3
+K4
+1  Part
+Track · トラック
+Pattern · パターン
+Rate · 密度
+Pan · 中央は50
+2  Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+3  Amp
+Gain
+Tone
+Palm
+Room
+4  Steps
+Bar
+Note
+Vel
+Art
+5  Song
+Len · 長さ
+Pos · 位置
+A/B · セクション
+Swng · スイング
+6  Generator
+Var
+Morph · 変化量
+Turn · ずらす量
+Bars · 間隔
+Var で全体のバリエーション（1～256）を選びます。ENV は93ずつ循環します。どちらも個別設定を
+解除します。Morph（0～100）はリフの音が変わる確率、Turn はずらすステップ数（0～15）です。
+Bars は変化の間隔（1～8小節）で、0でオフです。
+リフを固定
+リフが鳴っている間に基本画面から EDIT を6回押し、Generator を開きま
+す。FX で現在の4小節に固定し、SEL で解除します。PHRASE SAVED と表
+示されたら固定完了です。曲は別に保存します。
+ステップを修正
+Steps では K1 で小節を、下段でステップを選び、上段で音を入力します。
+K2 では Rest（休符）や Auto（自動演奏）も選べます。HOME で解除する
+までリフが Gtr 1 のステップより優先されます。

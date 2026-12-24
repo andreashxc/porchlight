@@ -1,0 +1,57 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.6.7
+Presets   /   09–16
+25 presets × 4 arrangements (A–D) = 100 arrangements. Each offers 16 lower keys, for 1,600
+riff slots in total.
+A    RIFFS
+B    EUCLID
+C    PHASE
+D    MIRROR
+09
+Westport
+113 BPM    /    4/4
+Dark, clipped chords leave gaps for a syncopated bass line.
+Boys Life
+10
+Madison
+92 BPM    /    4/4
+The bass jumps an octave under a rising and falling melody.
+Rainer Maria
+11
+Chicago
+85 BPM    /    7/8
+Listen for the space between bright guitar accents and the hi-hat.
+Joan of Arc
+12
+Brooklyn
+93 BPM    /    4/4
+Low power chords ring out over a steady backbeat.
+Texas Is the Reason
+13
+Berwyn
+88 BPM    /    3/4
+A thumb-picked waltz. In A, the bass and light percussion wait for
+the chorus.
+Owen
+14
+Logan Square
+110 BPM    /    4/4
+Try C. The bass and second guitar take turns playing off the beat.
+Into It. Over It.
+15
+Wicker Park
+101 BPM    /    7/8
+Angular guitar lines cross the kick drum in a seven-beat cycle.
+Owls
+16
+Elgin
+94 BPM    /    4/4
+Short pickups push the melody forward while the bass holds the
+beat.
+Tuesday
+READING THE LIST
+Artist names are listening references. Porchlight generates the parts on the FM-1. No artist
+recordings are included.
+PORCHLIGHT     /     0.6.7
+PRESETS
+07   /   10
