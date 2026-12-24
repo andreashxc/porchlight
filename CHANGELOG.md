@@ -1,3 +1,36 @@
+# Porchlight 0.6.7 · FM-1 firmware and browser player
+
+[Play 0.6.7](https://porchlight.manuilov.com/) · [Guide](docs/0.6.7/README.md) · [Watch Outline](https://porchlight.manuilov.com/watch/0.6.7/)
+
+The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware and browser player for 0.6.7. [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) and [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) still offer 0.6.3.
+
+## FM-1 firmware · 0.6.7
+
+[Download 0.6.7 for the FM-1](https://porchlight.manuilov.com/porchlight-0.6.7-lead2.fwsc) from the [Porchlight site](https://porchlight.manuilov.com/). Back up the FM-1 and export your songs before installing. Check the file against the [build record](source/0.6.7/maintenance/BUILD-CHECK.md). If the size or checksum differs, stop. Close Connect before using [M-Flasher](https://jvitkauskas.github.io/m-apps/flasher/guide/).
+
+**F95F6850** · 616,895 bytes · SHA-256 `34392ddcccceab4d092fdc2bd92330c64deb70307cd4c3780b66bb4a72e2aea0`
+
+## Playing and arranging
+
+- The 25 presets include nine additions — Lawrence, Mesa, Yardley, Lehigh Valley, Worcester, St Louis, Scranton, Torrance and Philadelphia.
+- Each preset has four banks (A–D), for 100 arrangements and 1,600 riff slots. Some slots can sound alike. ALGORITHM offers 256 variation settings for the whole band or any one of eight tracks.
+- Switch sounds on tracks 5–8 in Part. Pin a riff across all four bars of a section in Generator. In Song, lower key 16 can cancel or undo a preset reset.
+- Back up songs before changing firmware and save edits to empty slots. Firmware 0.6.6 and earlier cannot open songs that use presets 17–25 or alternate track sounds.
+
+## Connect
+
+- Mirror keeps the FM-1 display and supported controls in sync with the browser. These device controls require a compatible FM-1 running 0.6.7 and desktop Chrome or a compatible Chromium browser.
+- Monitor USB audio from the FM-1 and record it to WAV. Connect a guitar through a USB audio interface, choose an input channel and check your tuning.
+- Experimental Follow temporarily mutes Gtr 1 and tries to match your playing to a bar already in the arrangement. It can pick the wrong bar or fail to restart.
+
+## Source and licensing
+
+[Firmware source](source/0.6.7/README.md) · [Web source](source/0.6.7/web-source/README.md) · [Build check](source/0.6.7/maintenance/BUILD-CHECK.md) · [Credits](source/0.6.7/CREDITS.md)
+
+The combined Porchlight 0.6.7 application source is licensed under [GPL-3.0-only](source/0.6.7/LICENSE). [Component licenses and notices](source/0.6.7/NOTICES.md) still apply. Earlier MIT releases retain their original terms.
+
+---
+
 # Porchlight 0.6.3 · Pre-release
 
 `v0.6.3-lab4` · FM-1_8973000603 · E5D35056
