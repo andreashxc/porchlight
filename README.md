@@ -4,9 +4,15 @@
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-**0.6.7 preview** · 25 presets, 100 arrangements and 256 ALGORITHM settings. The planned license for the combined firmware is [GPL-3.0-only](https://www.gnu.org/licenses/gpl-3.0.html). Source and rights checks are still in progress. The download, guide and source below belong to 0.6.3. Earlier licenses remain in effect.
+## 0.6.7 preview
 
-[Watch the 0.6.7 Outline preview](https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/0.6.7/porchlight-outline.mp4) · 40 seconds · MP4 · 11.9 MB. The video illustrates Mirror and Follow Preview with audio from the 0.6.3 demo.
+**25 presets · 100 arrangements · 256 ALGORITHM settings** for the whole band or any of eight tracks.
+
+Connect mirrors the FM-1 in desktop Chrome or a compatible Chromium browser. Plug your guitar into a USB audio interface to try **Follow Preview**. It temporarily mutes Gtr 1 and looks for a bar in the arrangement that fits your playing. It can miss a match.
+
+[Preview documentation · 5 languages](docs/0.6.7/README.md) · [Guide · A5](docs/0.6.7/Porchlight-en.pdf) · [A4 · 2-up](docs/0.6.7/Porchlight-en-2up.pdf) · [Watch Outline · 40 s](https://porchlight.manuilov.com/watch/0.6.7/) · [Source preview](source/0.6.7/README.md)
+
+**The current public download and browser player are still on 0.6.3.** The 0.6.7 guides describe the upcoming version. The source preview is available, but there is no 0.6.7 firmware download.
 
 # Porchlight 0.6.3
 
