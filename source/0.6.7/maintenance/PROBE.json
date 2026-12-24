@@ -1,0 +1,18 @@
+{
+  "cc": "cc (Debian 14.2.0-19) 14.2.0",
+  "syntax_only": [
+    "engine.c",
+    "app.c with plat.h and canvas declarations, APP_SYSEX enabled"
+  ],
+  "device/unity.c": {
+    "headers_expected_from_generate": [
+      "ann_words.h",
+      "felucca_font.h"
+    ],
+    "entries": 62
+  },
+  "bsp/loader/loader.c": {
+    "headers_expected_from_generate": [],
+    "entries": 21
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "APP.sha256": 31,
+  "ART.sha256": 30,
+  "color_records": 64,
+  "commit": "9c91f5205b6317e83d0830188decd486ca686038",
+  "encoded_bytes": 393856,
+  "encoded_records_checked": 108,
+  "forecast_records": 256,
+  "id": "F95F6850",
+  "id_counts": [
+    27,
+    55,
+    5,
+    41
+  ],
+  "id_digest": "50685ff9d50cea836f9d9ee7b6522321add47d21",
+  "local_include_graph_files": 24,
+  "outside_local_include_graph": [
+    "room.h",
+    "tints.h"
+  ],
+  "platform_sha256": {
+    "bsp/loader/crt0_ldr.S": "405d0b16eb7d0a1440b87511b3930b65d49aba4bc3164d107dc3eacb6a8f8374",
+    "bsp/loader/loader.c": "ae343096cf4dd53b22ab71738dbccba54bfff5b9b7cae14b6f82766899714f79",
+    "bsp/loader/loader.ld": "5218005fdd14a657aec39f8ba6a270962d2529898e9e1f10cd11cda23d1ab90d",
+    "bsp/tools/get_sdk.sh": "5600d27f6b3d108ce05dd4677c50cc08b00f18502418285a8fbf09a27bb6482c",
+    "tools/build.py": "2a5ab6fbe4d47eccd36966c5d7b454e4fd40c5e2a7895db6934d2ff8ecfb7250",
+    "tools/fm1pkg_make.py": "9a0de881c257a83e74a8b3ba07250a8cc539684d7102d5e0b258f0592a69cf1a",
+    "tools/gen_font.py": "6b8df4587e38b8ec4f4b6d5703480070af0a8c890ad85c0d5e0c7a26662c797e",
+    "tools/gen_words.py": "5e28af75e561efb95c73909b2cea8418fae9e11fc80a9c5b95b16419731330d9",
+    "tools/toolchain.lock": "dfe84e0b43bdd89b06244083e3d7ef434c8d457103fef1d0b0b6721376a7cbc1"
+  },
+  "required_but_not_local": [
+    "tools/romref.py"
+  ],
+  "sdk_expected_only_unless_verified": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "cpu/wl82/tools/cfg/eq_cfg_hw.bin": "41167491bffed4651750719c973d2758adeb9021a5670d02d6a53c85ed80ea7d",
+    "cpu/wl82/tools/cfg_tool.bin": "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b",
+    "cpu/wl82/tools/uboot.boot": "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4"
+  },
+  "sdk_files_verified": 4,
+  "sdk_pins_matched_across_scripts": 3,
+  "sdk_revision": "d179b4484759423312073f5fbb232501aa491047",
+  "secondary_license_literal_hits_in_available_sources": [],
+  "upstream_blobs_verified": 159,
+  "upstream_inventory": 830
+}
