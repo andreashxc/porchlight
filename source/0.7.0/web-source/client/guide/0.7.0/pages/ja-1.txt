@@ -1,0 +1,133 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+演奏を始める     /     0.7.0
+PORCHLIGHT     /     0.7.0
+01   /   10
+演奏
+porchlight
+M-VAVE FM-1 で弾くミッドウェスト・エモ
+初めてのセッション
+Urbana     /     A     /     70 BPM     /     6/8
+1
+MASTER を下げ、ホームで PRESETS を回して Urbana を選びます。Riffs で OCT −/+ を押
+してバンク A を選びます。
+2
+PLAY/STOP を押し、少しずつ音量を上げます。OCT + を押すと次の小節からバンク B に切
+り替わります。
+3
+下段の 1 を押して Gtr 1 のリフを鳴らします。もう一度 PLAY/STOP を押して演奏を止めま
+す。
+ギター 2 を弾く
+HOME
+→
+SELECT
+→
+Gtr 2
+→
+ARP
+→
+Keys
+Keys では両方の段を弾けます。OCT −/+ でオクターブを変え、再度 ARP を押すと Gtr 1 のリフに戻
+ります。
+PRESETS
+プリセット
+MASTER
+全体の音量
+SELECT
+トラック / ページ
+ALGORITHM
+バリエーション
+KNOB 1–4
+画面参照
+上段
+Part または
+Band
+下段
+リフ
+Gtr 1
+OCT −/+
+バンク /
+オクターブ
+HOME
+Part / Band
+戻る
+ARP
+Riffs / Keys
+PLAY/STOP
+再生 /
+停止
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

@@ -1,0 +1,34 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.7.0
+PORCHLIGHT     /     0.7.0
+09   /   10
+REC    /    SAVE
+録音、取り消し、保存
+REC    /    COUNT-IN
+停止中の REC はカウント後、再生中は次の小節から録音します。開始前の REC または
+PLAY/STOP は前のテイクを残して中止します。録音中に演奏し、REC または設定した長さで
+終えます。
+1 Bar
+2 Bars
+Off
+TAKE    /    PLAY/STOP   ·   HOME
+Take not saved に入力数と長さが出ます。PLAY/STOP で試聴と停止、HOME で作業中の曲
+に残します。SAVE 前に停止します。No notes ならトラックは変わりません。
+U10    /    UNDO           U11    /    REDO
+U10 の表示を確認します。予約パターンがあれば先に解除します。Undo take はテイクを取り
+消します。Part、Gen、Amp では U10 で直前の編集を戻し、U11 でやり直します。Undid が
+結果です。保存の上書きは戻せません。
+SAVE    /    MEMORY
+1
+2
+3
+4
+5
+6
+7
+8
+SAVE で Memory を開き SELECT か L1–8 で選びます。PLAY は読込、SAVE は保存です。
+Used は再確認し Lock は避けます。Saved to slot を確認します。ブラウザの保存は電源オフ
+や再読込で消えます。FM-1 は保持します。U11 を２回押すと作業中の設定だけ戻ります。
+別のプロジェクトを読み込む前やウェブ楽器の電源を切る前に、大切な曲を書き出してくださ
+い。

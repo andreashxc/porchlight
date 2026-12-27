@@ -1,0 +1,58 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.7.0
+PORCHLIGHT     /     0.7.0
+03   /   10
+リフ
+リフと鍵盤
+RIFFS    /    バンク切り替え / OCT −/+
+A
+RIFFS
+B
+EUCLID
+C
+PHASE
+D
+MIRROR
+A   /   70 BPM
+B   /   Next bar
+OCT −/+ で A Riffs、B Euclid、C Phase、D Mirror を
+選びます。停止中はすぐ切り替わります。再生中は現
+在のバンクが残り、Next bar に次のバンクが出ます。
+リフとバンクの切り替え時点は異なります。
+RIFFS はフレーズを演奏し、EUCLID は発音を均等に配置します。PHASE は反復音型を小節
+に対してずらし、MIRROR は音順と音程の向きを反転します。
+KEYS    /    ARP
+−1
+0
++1
+OCT −     /     OCT +
+Riffs では ARP が点灯します。押すと Keys に切り替わり、消灯
+します。両方の列で選んだ音色を演奏できます。OCT でオクタ
+ーブ変更、ALGORITHM で移調。Smart は SEL で設定。ARP で
+戻ります。
+バリエーション / ALGORITHM
+ALGORITHM
+1
+Original
+2
+Sync
+3
+Ring
+4
+Half
+HOME の Riffs では ALGORITHM でバンドの変奏を 1～256 から選べます。１トラックなら EDIT
+Track、FX、ENV、LFO で回します。Gen の U1 はリフを固定し、U2 は解除、U3 はシードの変更
+です。
+OCT で個別設定は残ります。プリセット変更でリセットされ、全体の変更で上書きされます。初期
+値は Band 1。すでに1なら2にしてから戻します。
+SEQ    /    RIFFS
+K1
+OneShot / Loop / Hold
+K2
+Swing
+K3
+Count-in
+K4
+Click
+SEQ の SELECT で Riffs を開きます。K1 は OneShot、Loop、Hold、K2 はスウィングです。K3 の
+録音前カウントは初期値の１小節、２小節、Off から選びます。K4 はクリックです。

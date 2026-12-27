@@ -1,0 +1,144 @@
+porchlight    /    FM-1
+연주 가이드     /     0.7.0
+PORCHLIGHT     /     0.7.0
+02   /   10
+조작
+연주 중 조작하기
+트랙 음량 / PART
+HOME에서 SELECT로 여덟 트랙 중 하나를 고릅니다. Part에서
+U1–8은 해당 트랙의 패턴을 고르고 U9는 솔로를 켜거나 끕니다. K1–4
+로 재생 중인 구간의 네 트랙 음량을 조절합니다. 가장자리 카드는 다른
+네 트랙을 가리킵니다.
+SELECT
+K1
+K2
+K3
+K4
+1–4
+Gtr 1
+Gtr 2
+Bass
+Drums
+5–8
+Trumpet
+Brush
+Vibes
+Str
+MASTER로 전체 음량을 조절합니다. SEQ에서 SELECT로 Song을
+선택하고 K4로 템포를 바꾸세요.
+PART / 위 1–8과 아래 1–16
+위쪽 건반
+Part
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+아래쪽 건반
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Riffs에서 L1–16은 항상 Gtr 1을 연주합니다. U 또는 L을 누르면 선택한 항목이 위에 잠시 표시됩니다. Queued
+는 다음 스텝을 기다린다는 뜻입니다. 전환 전까지 L 줄에 현재 리프의 번호와 이름이 남습니다.
+트랙
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+트랙 5–8에서 위 1번은 원래 패턴을 복원하고 2–8번은 리듬을 옮깁니다. 위 10번은 실행 취소, 11번은 다시
+실행입니다. 대기 중인 변경이 먼저 취소됩니다.
+Part
+→
+HOME
+→
+Band
+HOME으로 Part와 Band를 전환합니다. Band에서 위 1–11번은 Gtr 2와 베이스, 드럼을 함께 바꿉니다.
+일치하는 장면이 없으면 Custom이 표시됩니다. 편집 중에는 HOME으로 돌아갑니다.
+왼쪽부터 셉니다. U는 윗줄, L은 아랫줄입니다. K1–4는 버튼 위의 노브 네 개입니다. 화면에서 각 기능을
+확인하세요.
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

@@ -1,0 +1,6 @@
+# Porchlight 0.7.0 for FM-1
+Verify the 616895-byte file `porchlight-0.7.0.fwsc` with `shasum -a 256 porchlight-0.7.0.fwsc` or sha256sum. Compare the result with SHA256SUMS in the same release. A USB product name alone cannot identify the file.
+
+No physical test of this file has been performed. Wait for owner approval. Use one identified FM-1 and an official compatible updater. Stop playback. Export all important projects separately and make a verified full backup of this exact unit, including the current installed firmware. Keep it offline. Confirm the profile and normal application update plan. Stop on an unknown profile, unexpected erase, missing backup, readback error or identity mismatch. Never use another unit’s flash dump or bypass the updater’s protection.
+
+After a separately authorized update verify readback, cold start, soft volume, both outputs, REC and SAVE using an expendable slot, reload after power cycle and confirm the original slots. If a problem occurs, stop writing, retain evidence and follow the updater’s documented recovery procedure for this unit with its verified previous build and backup. A prior candidate is not a personal recovery image. The emulator cannot confirm recovery on hardware.

@@ -1,0 +1,45 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.7.0
+PORCHLIGHT     /     0.7.0
+10   /   10
+FM-1    /    USB
+ギターと演奏する
+JAM    /    LIVE GUITAR
+Jam はエミュレーターの曲、テンポ、コードを使います。ギターを Hi-Z 入力に接続し、ブラウザー
+の出力も同じ機器に送ります。直接モニターを有効にしてヘッドホンを小音量にします。マイクの許
+可は不要です。
+Key は調、Chord は現在のコードです。Riffs の OCT はバンク、矢印の先は予約先です。Jam の
+PLAY / STOP で操作します。楽器が有効なときはスペースでも再生と停止ができます。長押ししても
+１回だけです。
+別の３グルーヴを使うには Connect の Live Guitar を開きます。Follow は試験機能です。更新前に
+停止し、本体をバックアップします。各曲を読み込んで Connect の Project、Read song、Save file
+の順で書き出します。
+M-FLASHER でバックアップとインストール
+1
+機器の確認。 データ通信対応の USB ケーブルで FM-1 を1台だけ直結します。M-Flasher の案
+内があれば DOWNLOAD MODE を選びます。型番、現在のファームウェア、ブートローダー、
+フラッシュメモリーをパッケージの説明と照合し、不一致や不明点があれば中止します。
+2
+バックアップ。 BACKUP FULL FLASH → SAVE FULL BACKUP を選び、BACKUPS で 1 MiB
+のイメージとメタデータを確認します。日付と機器番号を付け、オフラインで個別に保管しま
+す。
+3
+書き込み先の確認。 機器に適合するパッケージを展開し、FLASH FIRMWARE → CHOOSE
+FILE で .fwsc を選びます。REVIEW & FLASH でマップを確認し、警告、ブートローダーの変
+更、意図しないユーザーデータへの書き込みがあれば中止します。
+4
+書き込みと検証。 確認後に WRITE … SECTORS を選びます。検証が終わるまで USB と電源を
+切らないでください。成功後にケーブルを外し、音量を下げて電源を入れ直します。再生と空
+きスロットでの保存・読み込みを確認します。
+復旧 / FM-1 が起動しない場合
+ダウンロードモード · RESTORE FULL FLASH でこの個体のバックアップを選びます。REVIEW &
+RESTORE で日付とマップを確認します。新しい曲が上書きされる場合があります。準備ができたら
+WRITE … SECTORS を選んで検証を待ちます。
+接続できない · 書き込みが終わったことを確認し、正常なデータケーブルで USB ポートに直結しま
+す。m-bootloader が導入済みなら REC を押したまま電源を入れてダウンロードモードに入ります。
+認識されなければ作業を中止し、復旧ガイドを参照してください。全消去やブートローダーの交換は
+避けてください。
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

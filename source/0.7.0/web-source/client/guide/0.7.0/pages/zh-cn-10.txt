@@ -1,0 +1,37 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+10   /   10
+FM-1    /    USB
+与吉他合奏
+JAM    /    LIVE GUITAR
+Jam 保留模拟器的歌曲、速度和和弦。吉他接入 Hi-Z，将浏览器音频送到同一声卡。打开直接监听并
+调低耳机音量。Jam 无需麦克风权限。
+Key 是调，Chord 是当前和弦，Riffs 下 OCT 表示库。箭头指向排队的库。用 Jam 的 PLAY / STOP
+控制。乐器激活后可按空格切换播放，长按只触发一次。
+要单独使用三种律动，请打开 Connect 中的 Live Guitar。Follow 是实验功能。更新前先停止并备份设
+备。逐首载入歌曲，在 Connect 中依次选择 Project、Read song、Save file 导出。
+用 M-FLASHER 备份和安装
+1
+核对设备。 用 USB 数据线直连一台 FM-1。如果 M-Flasher 提示，请选 DOWNLOAD MODE。
+对照固件包说明，核对型号、当前固件、引导程序和闪存型号。如有不符或信息不全，请停止。
+2
+完整备份。 选择 BACKUP FULL FLASH → SAVE FULL BACKUP。在 BACKUPS 中检查 1 MiB
+镜像及其元数据。标明备份日期和设备编号，离线单独保管。
+3
+检查写入范围。 使用已确认适用于本机的固件包。在 FLASH FIRMWARE → CHOOSE FILE 中选
+择解压出的 .fwsc，再到 REVIEW & FLASH 查看写入区域。如有警告、涉及引导程序变更或意外
+写入用户数据，请停止。
+4
+写入并校验。 核对后选择 WRITE … SECTORS。校验完成前不要断开 USB 或电源。成功后拔下
+数据线，调低音量并关机重启。检查播放功能，在空白存储位测试保存和载入。
+恢复 / FM-1 无法启动时
+能进下载模式 · 选择 RESTORE FULL FLASH，使用这台 FM-1 自己的备份。在 REVIEW & RESTORE
+核对日期和写入区域。恢复可能覆盖较新的歌曲。确认后选择 WRITE … SECTORS，等待校验完成。
+无法连接 · 等写入结束后，换用确认可传数据的线缆，直连 USB 端口。仅在已装有 m-bootloader 时，
+开机时按住 REC 进入下载模式。若仍检测不到设备，请停止并查阅恢复指南。不要擦除整片闪存或更
+换引导程序。
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

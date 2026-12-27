@@ -1,0 +1,63 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+05   /   10
+编辑
+编辑与混音
+调整音色 / FX、ENV、LFO
+在 FX、ENV 和 LFO 中用 SELECT 选轨。K1–2 塑造音色，K3 调电平，K4 改型态。再按当前页
+按钮选择 K3 作用的段落。在 EDIT Track 此选择作用于 K4 声像。
+页面
+K1
+K2
+K3
+K4
+FX
+Drive · 饱和度
+Dark · 低通
+Level
+Part
+ENV
+Rise · 减慢起音
+Damp · 加快衰减
+Level
+Part
+LFO
+Rate · 颤音速率
+Depth · 深度
+Level
+Part
+EDIT     /     TRACK    ·    CHORDS    ·    AMP
+用 SELECT 切换 EDIT 页面。Track 的 K1–4 选择音轨、型态、速率和声像。U1 切换可用音色，
+U2 切换静音。Amp 的旋钮控制 Gain、Tone、Palm 和 Room。U1–6 选奏法，U7 设录音长
+度。
+EDIT
+K1
+K2
+K3
+K4
+Track
+Track
+Pattern
+Rate
+Pan
+Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+Amp
+Gain
+Tone
+Palm
+Room
+在 Chords 按 L9 选 Verse 或 L10 选 Chorus。L1–4 选择并试听小节。用 U1–11 指定和弦，或转
+动对应小节的旋钮。播放跨段时编辑目标保持不变。
+GLO     /     LEVEL    ·    PAN
+Verse
+→
+Chorus
+→
+Both
+GLO 显示八轨。SELECT 按四轨一组翻看 Level 和 Pan。再按 GLO 切换 Verse、Chorus 或
+Both。Both 同步增减，两边分别限幅。V/C 左侧为 Verse。

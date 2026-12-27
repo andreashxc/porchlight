@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+03   /   10
+乐句
+乐句与键盘
+RIFFS    /    切换编曲组 / OCT −/+
+A
+RIFFS
+B
+EUCLID
+C
+PHASE
+D
+MIRROR
+A   /   70 BPM
+B   /   Next bar
+OCT −/+ 选择 A Riffs、B Euclid、C Phase 或 D
+Mirror。停止时立即切换。播放时顶部保留当前库，
+Next bar 显示下一小节生效的库。乐句和库可能在不同
+时刻切换。
+RIFFS 演奏旋律乐句，EUCLID 均匀分布起音，PHASE 让重复音型相对小节线移位，MIRROR
+则倒转音符顺序并反转音程方向。
+KEYS    /    ARP
+−1
+0
++1
+OCT −     /     OCT +
+Riffs 模式下 ARP 灯亮。按 ARP 切换到 Keys，灯熄灭。两排琴
+键都演奏所选音轨。用 OCT 切换八度，用 ALGORITHM 移调，
+在 SEL 中设置 Smart。再按 ARP 返回。
+变奏 / ALGORITHM
+ALGORITHM
+1
+Original
+2
+Sync
+3
+Ring
+4
+Half
+在 HOME 的 Riffs 中，ALGORITHM 选择全乐队变奏 1 至 256。在 EDIT Track、FX、ENV 或 LFO
+转动它只影响单轨。Gen 中 U1 固定乐句，U2 解除固定，U3 更换种子。
+OCT 保留各轨变奏，切换预设会重置。乐句主屏转动 ALGORITHM 会统一各轨。将 Band 设为 1 可重
+置。若已是 1，转到 2 再转回。
+SEQ    /    RIFFS
+K1
+OneShot / Loop / Hold
+K2
+Swing
+K3
+Count-in
+K4
+Click
+按 SEQ，用 SELECT 选 Riffs。K1 切换 OneShot、Loop 或 Hold。K2 调节摇摆。K3 设定录音预备
+拍，默认一小节，也可选两小节或 Off。K4 设置节拍器。

@@ -1,0 +1,141 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+02   /   10
+控制
+演奏时的操作
+音轨音量 / PART
+在 HOME 转动 SELECT 选择八条音轨之一。在 Part 中用 U1–8
+选择该轨的型态，用 U9 切换独奏。K1–4 调节正在播放的段落中
+四条可见音轨的电平。边缘露出的卡片提示还有另一组。
+SELECT
+K1
+K2
+K3
+K4
+1–4
+Gtr 1
+Gtr 2
+Bass
+Drums
+5–8
+Trumpet
+Brush
+Vibes
+Str
+MASTER 控制总音量。按 SEQ，用 SELECT 选择 Song，转动
+K4 调节速度。
+PART / 上排 1–8 和下排 1–16
+上排
+Part
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+下排
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+在 Riffs 中，L1–16 始终控制 Gtr 1。按下 U 或 L 键后，顶部会短暂显示所选内容。Queued 表示等待音
+序器步进。切换前，L 行保留当前乐句的编号和名称。
+音轨
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+音轨 5–8 上，按上排 1 恢复原型，2–8 移动节奏。上排 10 撤销，11 重做。优先取消等待中的变化。
+Part
+→
+HOME
+→
+Band
+HOME 切换 Part 和 Band。在 Band 中，上排 1–11 同时改变 Gtr 2、贝斯和鼓。没有匹配的场景时显示
+Custom。按 HOME 退出编辑。
+从左往右数。U 是上排，L 是下排。K1–4 是按钮上方的四个旋钮，当前功能见屏幕。
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

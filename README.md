@@ -4,13 +4,13 @@ https://github.com/user-attachments/assets/5e90ae37-b68e-4dd7-b777-12c88cfae980
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-# Porchlight 0.6.7
+# Porchlight 0.7.0
 
 **An emo band in your hand**
 
-[Download 0.6.7 for the FM-1](https://porchlight.manuilov.com/porchlight-0.6.7-lead2.fwsc) · [Player’s guide](docs/0.6.7/README.md) · [What’s new](CHANGELOG.md)
+[Download 0.7.0 for the FM-1](https://porchlight.manuilov.com/porchlight-0.7.0.fwsc) · [Player’s guide](docs/0.7.0/README.md) · [What’s new](CHANGELOG.md)
 
-**Play 0.6.7 in your browser or download it for the FM-1 from the Porchlight site.** [GitHub release 0.6.7](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7) is available. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) syncs separately and may still show 0.6.3. Check the version before installing.
+**Play 0.7.0 in your browser or download it for the FM-1 from the Porchlight site.** [GitHub release 0.7.0](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0) is available. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) syncs separately and may still show 0.6.7. Check the version before installing.
 
 *Outline illustrates Mirror and the experimental Follow mode. The audio comes from the 0.6.3 demo.*
 
@@ -18,17 +18,17 @@ https://github.com/user-attachments/assets/5e90ae37-b68e-4dd7-b777-12c88cfae980
 
 ## English
 
-[Player’s guide](docs/0.6.7/README.md#en) · [Play in your browser](https://porchlight.manuilov.com/?lang=en) · [Guide · A5](docs/0.6.7/Porchlight-en.pdf) · [A4 · 2-up](docs/0.6.7/Porchlight-en-2up.pdf) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
+[Player’s guide](docs/0.7.0/README.md#en) · [Play in your browser](https://porchlight.manuilov.com/?lang=en) · [Guide · A5](docs/0.7.0/Porchlight-en.pdf) · [A4 · 2-up](docs/0.7.0/Porchlight-en-2up.pdf) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
 
 Porchlight turns the M-VAVE FM-1 into a Midwest emo groovebox. Two guitars trade phrases over bass and drums. Bring in trumpet, brushes, vibraphone or strings, record a melody and build a song.
 
-**25 presets · 100 arrangements.** Each preset has four banks. In Riffs, use OCT −/+ to switch between banks A–D without changing tempo. Turn ALGORITHM to choose from 256 variation settings for the whole band. To change just one of the eight tracks, press HOME, then FX, select the track with SEL and turn ALGORITHM. Recorded steps take priority.
+**25 presets · 100 arrangements.** Each preset has four banks. In Riffs, use OCT −/+ to switch between banks A–D without changing tempo. Turn ALGORITHM to choose from 256 variation settings for the whole band. To change just one of the eight tracks, press HOME, then FX, select the track with SELECT and turn ALGORITHM. Recorded steps take priority.
 
 ### First jam
 
 1. Start with MASTER low and a fresh song. Press HOME. Turn PRESETS to Urbana and use OCT −/+ to select bank A. Press PLAY/STOP. Tap OCT + to hear the trumpet in B.
-2. In Easy, upper keys 1–8 change the pattern on the selected track. In Riffs, lower keys 1–16 play riffs. Press ARP for Keys to play notes instead.
-3. Stop and press SAVE. Choose an empty slot with lower keys 1–8. Press SAVE again and wait for SONG SAVED. Keep older songs in their original slots.
+2. In Part, upper keys 1–8 change the selected track’s pattern; in Band, upper keys 1–11 select a scene. In Riffs, lower keys 1–16 play Gtr 1 riffs. Press ARP to switch to Keys; its light goes out. Press it again to return to Riffs.
+3. Stop and press SAVE. Choose an empty slot with lower keys 1–8. Press SAVE again and wait for Saved to slot. Keep older songs in their original slots.
 
 ### Connect · USB
 
@@ -48,19 +48,19 @@ For headphones, choose **Audio → Monitor audio**. To record the FM-1, exit **S
 
 ## Русский
 
-[Руководство](docs/0.6.7/README.md#ru) · [Играть в браузере](https://porchlight.manuilov.com/?lang=ru) · [Инструкция · A5](docs/0.6.7/Porchlight-ru.pdf) · [A4 · по две страницы](docs/0.6.7/Porchlight-ru-2up.pdf) · [Обратная связь](https://github.com/andreashxc/porchlight/issues/new/choose)
+[Руководство](docs/0.7.0/README.md#ru) · [Играть в браузере](https://porchlight.manuilov.com/?lang=ru) · [Инструкция · A5](docs/0.7.0/Porchlight-ru.pdf) · [A4 · по две страницы](docs/0.7.0/Porchlight-ru-2up.pdf) · [Обратная связь](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**Прошивка для FM-1.** Версия **0.6.7** доступна [на сайте Porchlight](https://porchlight.manuilov.com/?lang=ru). Версия 0.6.7 также есть в [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7). Карточка на [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) обновляется отдельно. Перед установкой проверь версию.
+**Прошивка для FM-1.** Версия **0.7.0** доступна [на сайте Porchlight](https://porchlight.manuilov.com/?lang=ru). Версия 0.7.0 также есть в [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0). Карточка на [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) обновляется отдельно. Перед установкой проверь версию.
 
 Porchlight превращает M-VAVE FM-1 в грувбокс для мидвест-эмо. Две гитары перекликаются под бас и ударные. Добавьте трубу, щётки, вибрафон или струнные, запишите мелодию и соберите песню.
 
-**25 пресетов · 100 аранжировок.** В каждом пресете четыре банка A–D. В режиме Riffs переключайте их кнопками OCT −/+ без смены темпа. На главном экране Riffs ручкой ALGORITHM выберите один из 256 вариантов для всей группы. Чтобы изменить одну из восьми дорожек, нажмите HOME, затем FX, выберите дорожку кнопкой SEL и поверните ALGORITHM. Записанные вручную шаги имеют приоритет.
+**25 пресетов · 100 аранжировок.** В каждом пресете четыре банка A–D. В режиме Riffs переключайте их кнопками OCT −/+ без смены темпа. На главном экране Riffs ручкой ALGORITHM выберите один из 256 вариантов для всей группы. Чтобы изменить одну из восьми дорожек, нажмите HOME, затем FX, выберите дорожку ручкой SELECT и поверните ALGORITHM. Записанные вручную шаги имеют приоритет.
 
 ### Первый джем
 
 1. Убавьте громкость ручкой MASTER и начните с новой песни. Нажмите HOME. Выберите Urbana ручкой PRESETS и банк A кнопками OCT −/+. Нажмите PLAY/STOP. Переключитесь на B кнопкой OCT + и послушайте, как вступает труба.
-2. В Easy верхние клавиши 1–8 меняют рисунок выбранной партии. В Riffs нижние клавиши 1–16 запускают риффы. Нажмите ARP, чтобы перейти в Keys и играть отдельные ноты.
-3. Остановите воспроизведение и нажмите SAVE. Клавишей 1–8 нижнего ряда выберите свободный слот и снова нажмите SAVE. Дождитесь SONG SAVED. Оставьте исходную песню в прежнем слоте.
+2. В Part верхние клавиши 1–8 меняют рисунок выбранной партии, в Band верхние 1–11 выбирают сцену группы. В Riffs нижние клавиши 1–16 запускают риффы Gtr 1. Нажмите ARP, чтобы перейти в Keys: подсветка погаснет. Нажмите ещё раз, чтобы вернуться в Riffs.
+3. Остановите воспроизведение и нажмите SAVE. Клавишей 1–8 нижнего ряда выберите свободный слот и снова нажмите SAVE. Дождитесь Saved to slot. Оставьте исходную песню в прежнем слоте.
 
 ### Подключить · USB
 
@@ -80,19 +80,19 @@ Porchlight превращает M-VAVE FM-1 в грувбокс для мидв�
 
 ## 简体中文
 
-[使用指南](docs/0.6.7/README.md#zh-cn) · [在浏览器中演奏](https://porchlight.manuilov.com/?lang=zh-cn) · [使用指南 · A5](docs/0.6.7/Porchlight-zh-cn.pdf) · [A4 · 每张两页](docs/0.6.7/Porchlight-zh-cn-2up.pdf) · [反馈](https://github.com/andreashxc/porchlight/issues/new/choose)
+[使用指南](docs/0.7.0/README.md#zh-cn) · [在浏览器中演奏](https://porchlight.manuilov.com/?lang=zh-cn) · [使用指南 · A5](docs/0.7.0/Porchlight-zh-cn.pdf) · [A4 · 每张两页](docs/0.7.0/Porchlight-zh-cn-2up.pdf) · [反馈](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 固件。** 请在 [Porchlight 网站](https://porchlight.manuilov.com/?lang=zh-cn) 下载 **0.6.7**。也可从 [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7) 下载 0.6.7。[The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) 会稍后同步，安装前请确认版本。
+**FM-1 固件。** 请在 [Porchlight 网站](https://porchlight.manuilov.com/?lang=zh-cn) 下载 **0.7.0**。也可从 [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0) 下载 0.7.0。[The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) 会稍后同步，安装前请确认版本。
 
 Porchlight 让 M-VAVE FM-1 变成一台中西部 Emo 风格的节奏工作站。两把吉他在贝斯和鼓的伴奏下交替呼应。加入小号、鼓刷、颤音琴或弦乐，录下旋律，再编成一首歌。
 
-**25 个预设，100 种编曲。** 每个预设有 A–D 四组编曲。在 Riffs 模式下按 OCT −/+ 切换，速度保持不变。转动 ALGORITHM 可为整支乐队选择 256 种变化中的一种。若只想调整八条音轨中的一条，依次按 HOME 和 FX，用 SEL 选中音轨，再转动 ALGORITHM。手动录入的步进优先。
+**25 个预设，100 种编曲。** 每个预设有 A–D 四组编曲。在 Riffs 模式下按 OCT −/+ 切换，速度保持不变。转动 ALGORITHM 可为整支乐队选择 256 种变化中的一种。若只想调整八条音轨中的一条，依次按 HOME 和 FX，用 SELECT 选中音轨，再转动 ALGORITHM。手动录入的步进优先。
 
 ### 第一次合奏
 
 1. 调低 MASTER，从一首新歌开始。按 HOME，用 PRESETS 选择 Urbana，用 OCT −/+ 选择 A。按 PLAY/STOP，再按一次 OCT +，听听 B 中的小号。
-2. 在 Easy 中，上排 1–8 键改变所选声部的节奏型。在 Riffs 中，下排 1–16 键触发 Riff。按 ARP 进入 Keys 模式即可演奏音符。
-3. 停止播放，按 SAVE，用下排 1–8 键选一个空槽。再按 SAVE，等待 SONG SAVED。请保留旧歌的原始存档。
+2. 在 Part 中，上排 1–8 键改变所选音轨的型态；在 Band 中，上排 1–11 键选择乐队场景。在 Riffs 中，下排 1–16 键触发 Gtr 1 的 Riff。按 ARP 切换到 Keys，按键灯熄灭；再次按下返回 Riffs。
+3. 停止播放，按 SAVE，用下排 1–8 键选一个空槽。再按 SAVE，等待 Saved to slot。请保留旧歌的原始存档。
 
 ### 连接 · USB
 
@@ -112,19 +112,19 @@ Porchlight 让 M-VAVE FM-1 变成一台中西部 Emo 风格的节奏工作站。
 
 ## 한국어
 
-[사용 설명서](docs/0.6.7/README.md#ko) · [브라우저에서 연주하기](https://porchlight.manuilov.com/?lang=ko) · [사용 설명서 · A5](docs/0.6.7/Porchlight-ko.pdf) · [A4 · 한 장에 두 쪽](docs/0.6.7/Porchlight-ko-2up.pdf) · [의견 보내기](https://github.com/andreashxc/porchlight/issues/new/choose)
+[사용 설명서](docs/0.7.0/README.md#ko) · [브라우저에서 연주하기](https://porchlight.manuilov.com/?lang=ko) · [사용 설명서 · A5](docs/0.7.0/Porchlight-ko.pdf) · [A4 · 한 장에 두 쪽](docs/0.7.0/Porchlight-ko-2up.pdf) · [의견 보내기](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 펌웨어.** [Porchlight 사이트](https://porchlight.manuilov.com/?lang=ko)에서 **0.6.7**을 다운로드하세요. [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7)에서도 0.6.7을 받을 수 있습니다. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/)에는 나중에 반영될 수 있으니 설치 전에 버전을 확인하세요.
+**FM-1 펌웨어.** [Porchlight 사이트](https://porchlight.manuilov.com/?lang=ko)에서 **0.7.0**을 다운로드하세요. [GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0)에서도 0.7.0을 받을 수 있습니다. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/)에는 나중에 반영될 수 있으니 설치 전에 버전을 확인하세요.
 
 Porchlight는 M-VAVE FM-1을 미드웨스트 이모 그루브박스로 바꿔 줍니다. 베이스와 드럼 위로 두 대의 기타가 프레이즈를 주고받습니다. 트럼펫, 브러시 드럼, 비브라폰이나 스트링을 더하고 멜로디를 녹음해 한 곡을 만들어 보세요.
 
-**프리셋 25개 · 편곡 100개.** 프리셋마다 뱅크가 네 개(A–D) 있습니다. Riffs에서 OCT −/+로 뱅크를 바꿔도 템포는 그대로입니다. ALGORITHM을 돌려 밴드 전체에 적용할 변주를 256개 중에서 고르세요. 여덟 트랙 중 하나만 바꾸려면 HOME, FX를 차례로 누르고 SEL로 트랙을 선택한 뒤 ALGORITHM을 돌리세요. 직접 입력한 스텝이 우선합니다.
+**프리셋 25개 · 편곡 100개.** 프리셋마다 뱅크가 네 개(A–D) 있습니다. Riffs에서 OCT −/+로 뱅크를 바꿔도 템포는 그대로입니다. ALGORITHM을 돌려 밴드 전체에 적용할 변주를 256개 중에서 고르세요. 여덟 트랙 중 하나만 바꾸려면 HOME, FX를 차례로 누르고 SELECT로 트랙을 선택한 뒤 ALGORITHM을 돌리세요. 직접 입력한 스텝이 우선합니다.
 
 ### 첫 합주
 
 1. MASTER를 낮추고 새 곡으로 시작하세요. HOME을 누르고 PRESETS로 Urbana를, OCT −/+로 A를 선택합니다. PLAY/STOP을 누른 뒤 OCT +를 한 번 눌러 B에서 트럼펫 소리를 들어 보세요.
-2. Easy에서 위 줄 1–8은 선택한 파트의 패턴을 바꿉니다. Riffs에서 아래 줄 1–16은 리프를 연주합니다. ARP를 누르면 Keys로 전환되어 음을 직접 연주할 수 있습니다.
-3. 재생을 멈추고 SAVE를 누릅니다. 아래 줄 1–8로 빈 슬롯을 고르고 SAVE를 다시 누른 뒤 SONG SAVED가 뜰 때까지 기다리세요. 예전 곡의 원본 슬롯은 그대로 두세요.
+2. Part에서 위 줄 1–8은 선택한 트랙의 패턴을 바꾸고, Band에서 위 줄 1–11은 밴드 장면을 고릅니다. Riffs에서 아래 줄 1–16은 Gtr 1의 리프를 연주합니다. ARP를 누르면 Keys로 전환되고 버튼의 불이 꺼집니다. 다시 누르면 Riffs로 돌아갑니다.
+3. 재생을 멈추고 SAVE를 누릅니다. 아래 줄 1–8로 빈 슬롯을 고르고 SAVE를 다시 누른 뒤 Saved to slot 메시지가 뜰 때까지 기다리세요. 예전 곡의 원본 슬롯은 그대로 두세요.
 
 ### 연결 · USB
 
@@ -144,19 +144,19 @@ Porchlight는 M-VAVE FM-1을 미드웨스트 이모 그루브박스로 바꿔 �
 
 ## 日本語
 
-[演奏ガイド](docs/0.6.7/README.md#ja) · [ブラウザーで演奏](https://porchlight.manuilov.com/?lang=ja) · [使い方 · A5](docs/0.6.7/Porchlight-ja.pdf) · [A4・2ページ面付け](docs/0.6.7/Porchlight-ja-2up.pdf) · [フィードバック](https://github.com/andreashxc/porchlight/issues/new/choose)
+[演奏ガイド](docs/0.7.0/README.md#ja) · [ブラウザーで演奏](https://porchlight.manuilov.com/?lang=ja) · [使い方 · A5](docs/0.7.0/Porchlight-ja.pdf) · [A4・2ページ面付け](docs/0.7.0/Porchlight-ja-2up.pdf) · [フィードバック](https://github.com/andreashxc/porchlight/issues/new/choose)
 
-**FM-1 用ファームウェア。** **0.6.7** は [Porchlight のサイト](https://porchlight.manuilov.com/?lang=ja)からダウンロードできます。[GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7) からも 0.6.7 を入手できます。[The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) への反映には時間がかかるため、インストール前にバージョンを確認してください。
+**FM-1 用ファームウェア。** **0.7.0** は [Porchlight のサイト](https://porchlight.manuilov.com/?lang=ja)からダウンロードできます。[GitHub Releases](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0) からも 0.7.0 を入手できます。[The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) への反映には時間がかかるため、インストール前にバージョンを確認してください。
 
 Porchlight は M-VAVE FM-1 をミッドウェスト・エモのグルーブボックスに変えるファームウェアです。ベースとドラムに乗せて、2本のギターがフレーズを掛け合います。トランペットやブラシドラム、ビブラフォン、ストリングスを加え、メロディーを録音して曲に仕上げましょう。
 
-**25プリセット、100アレンジ。** 各プリセットには4つのバンク（A–D）があります。Riffs で OCT −/+ を押すと、テンポを保ったまま切り替えられます。ALGORITHM を回すと、バンド全体のバリエーションを256種類から選べます。8トラックのうち1つだけを変えるには、HOME、FX の順に押し、SEL でトラックを選んで ALGORITHM を回します。手入力したステップが優先されます。
+**25プリセット、100アレンジ。** 各プリセットには4つのバンク（A–D）があります。Riffs で OCT −/+ を押すと、テンポを保ったまま切り替えられます。ALGORITHM を回すと、バンド全体のバリエーションを256種類から選べます。8トラックのうち1つだけを変えるには、HOME、FX の順に押し、SELECT でトラックを選んで ALGORITHM を回します。手入力したステップが優先されます。
 
 ### 最初のセッション
 
 1. MASTER を下げ、新しい曲で始めます。HOME を押し、PRESETS で Urbana、OCT −/+ で A を選びます。PLAY/STOP を押し、OCT + を一度押して B のトランペットを聴いてみましょう。
-2. Easy では上段の 1–8 で選択中のパートのパターンを切り替えます。Riffs では下段の 1–16 でリフを鳴らします。ARP を押して Keys に切り替えると音を一つずつ弾けます。
-3. 再生を止めて SAVE を押し、下段の 1–8 で空きスロットを選びます。もう一度 SAVE を押し、SONG SAVED が出るまで待ちます。以前の曲のスロットは残しておきましょう。
+2. Part では上段 1–8 で選択中のトラックのパターンを、Band では上段 1–11 でバンドのシーンを切り替えます。Riffs では下段 1–16 で Gtr 1 のリフを鳴らします。ARP を押すと Keys に切り替わり、ボタンのランプが消えます。もう一度押すと Riffs に戻ります。
+3. 再生を止めて SAVE を押し、下段の 1–8 で空きスロットを選びます。もう一度 SAVE を押し、Saved to slot が出るまで待ちます。以前の曲のスロットは残しておきましょう。
 
 ### 接続 · USB
 
@@ -172,21 +172,21 @@ Porchlight は M-VAVE FM-1 をミッドウェスト・エモのグルーブボ�
 
 [English](#en) · [Русский](#ru) · [简体中文](#zh-cn) · [한국어](#ko) · [日本語](#ja)
 
-## FM-1 firmware · 0.6.7
+## FM-1 firmware · 0.7.0
 
-[Download 0.6.7 for the FM-1](https://porchlight.manuilov.com/porchlight-0.6.7-lead2.fwsc) from the [Porchlight site](https://porchlight.manuilov.com/). Back up the FM-1 and export your songs before installing. Check the file against the [build record](source/0.6.7/maintenance/BUILD-CHECK.md). If the size or checksum differs, stop. Close Connect before using [M-Flasher](https://jvitkauskas.github.io/m-apps/flasher/guide/).
+[Download 0.7.0 for the FM-1](https://porchlight.manuilov.com/porchlight-0.7.0.fwsc) from the [Porchlight site](https://porchlight.manuilov.com/). Back up the FM-1 and export your songs before installing. Check the file against the [build record](source/0.7.0/BUILD.md). If the size or checksum differs, stop. Close Connect before using [M-Flasher](https://jvitkauskas.github.io/m-apps/flasher/guide/).
 
-**F95F6850** · 616,895 bytes · SHA-256 `34392ddcccceab4d092fdc2bd92330c64deb70307cd4c3780b66bb4a72e2aea0`
+**0C3C06FE** · 616,895 bytes · SHA-256 `477972a164ff1e9c87803f157175060af2441921258b21d98bd8379c135dfe82`
 
 ## Source and licenses
 
-[Firmware source](source/0.6.7/README.md) · [Web source](source/0.6.7/web-source/README.md) · [Build check](source/0.6.7/maintenance/BUILD-CHECK.md) · [Credits](source/0.6.7/CREDITS.md)
+[Firmware source](source/0.7.0/README.md) · [Web source](source/0.7.0/web-source/README.md) · [Build check](source/0.7.0/BUILD.md) · [Credits](source/0.7.0/CREDITS.md)
 
 SPDX-License-Identifier: GPL-3.0-only
 
-Copyright (c) 2026 Porchlight contributors. The combined Porchlight 0.6.7 firmware and its application source are distributed under the [GNU GPL version 3 only](LICENSE), without warranty. See the [build inputs and pinned dependencies](source/0.6.7/SOURCE.md) and [installation information](source/0.6.7/INSTALL.md).
+Copyright (c) 2026 Porchlight contributors. The combined Porchlight 0.7.0 firmware and its application source are distributed under the [GNU GPL version 3 only](LICENSE), without warranty. See the [build inputs and pinned dependencies](source/0.7.0/SOURCE.md) and [installation information](source/0.7.0/INSTALL.md).
 
-Earlier releases retain their [MIT terms](source/0.6.7/licenses/Porchlight-MIT.txt). The historical MIT field in the build configuration is preserved for reproducibility. Individual components, including upstream code, samples, fonts and the emulator, retain their own [licenses and notices](source/0.6.7/NOTICES.md). See also the [web source and credits](source/0.6.7/web-source/README.md).
+Earlier MIT releases retain their [MIT terms](source/0.7.0/licenses/Porchlight-MIT.txt). The historical MIT field in older build configurations is preserved for reproducibility. Individual components, including upstream code, samples, fonts and the emulator, retain their own [licenses and notices](source/0.7.0/NOTICES.md). See also the [web source and credits](source/0.7.0/web-source/README.md).
 
 ## Previous version · 0.6.3
 

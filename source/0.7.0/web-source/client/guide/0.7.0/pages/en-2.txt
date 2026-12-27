@@ -1,0 +1,144 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.7.0
+PORCHLIGHT     /     0.7.0
+02   /   10
+CONTROLS
+Controls for live playing
+TRACK LEVELS / PART
+Turn SELECT on HOME to choose one of eight tracks. In
+Part, U1–8 select its pattern. U9 toggles solo. K1–4 set levels
+for the four visible tracks in the playing section. The sliver at
+the edge points to the other four.
+SELECT
+K1
+K2
+K3
+K4
+1–4
+Gtr 1
+Gtr 2
+Bass
+Drums
+5–8
+Trumpet
+Brush
+Vibes
+Str
+MASTER sets output volume. To change tempo, open SEQ,
+select Song and turn K4.
+PART / UPPER 1–8 AND LOWER 1–16
+Upper row
+Part
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+Lower row
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+In Riffs, L1–16 always play Gtr 1. The header briefly names your U or L selection. Queued waits
+for a sequencer step. The L row keeps the active riff ID and name until the new riff starts.
+Track
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+On tracks 5–8, U1 restores the base pattern. U2–8 shift the rhythm. U10 undoes an edit and U11
+redoes it. Queued pattern changes are cancelled first.
+Part
+→
+HOME
+→
+Band
+HOME switches Part and Band. In Band, U1–11 set Gtr 2, bass and drums together. Custom means
+no scene matches. HOME returns from an editor.
+Count both rows from the left. U means upper, L means lower. K1–4 are the four knobs above the
+buttons. The LCD shows their current assignments.
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

@@ -1,0 +1,8 @@
+art.h a1906dd97e41160fb13f863a664d8e8bb821da939940c1507918efacaa366e66 size delta 0
+night_data.h 9db49d35ae8b79fd3256a79056665ee24b4388a4afb3b68c0f2c10783e220439 size delta 0
+packed art byte delta 0
+covers 16 styles 32 glyph records 154
+cover 6 palette shifted 1 with identical colors
+cover 13 palette shifted 1 with identical colors
+palette, 16 index-plane probes, style and coverage edits preserved, reverted byte-for-byte
+invalid index row and glyph reference rejected

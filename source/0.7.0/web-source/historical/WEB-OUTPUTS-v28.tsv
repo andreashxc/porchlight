@@ -1,0 +1,8 @@
+path	bytes	sha256	role
+fm1_web.wasm	3881227	59b6acd478b904a5116c1f75380f46232a1ad080ec39baed382a73da8507bb6f	FM1-EMU / same bytes as 0.6.3 website
+connect/panel.wasm	152544	98b55e1a022f9fc608c11253e47cd8edac1abe00fff7d80a7fef30a147bbd425	Lead2 LCD / exact build verified
+connect/local.wasm	818143	53318096a34ce2228daba74ba882f1b8f60e8f1c0c1834967421951e7e86dc9a	Virtual Guitar / retained C and Zig command, dependency evidence only
+connect/scenes.bin	345600	d33de5a1a41a33ca53591215acc7f5b5438396a25713a62c4f5db9e2aa803580	Artwork / exact derivation verified
+connect/display.wasm	46571	0922eb123e2f9944ebdf0fc61d474e471a5e0ee5dd28ca1cf82f15f45ea31f4d	Fallback display / matching build sources not identified
+connect/factory.bin	71168	b582b12ba8684b6be3dad2415a089ea98512c5c2fb816c1a6f2312362f8cf82d	Project factory data / exact export procedure not identified
+guitar/band.wasm	486084	5e099c6d26b51ba2eb37d458eb335b6a0c598e3f2374b1cb5719e674f2d9953e	Legacy browser instrument / matching adapter source not identified

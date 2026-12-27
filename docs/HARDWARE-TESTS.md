@@ -1,3 +1,11 @@
+# Porchlight 0.7.0
+
+On one FM-1 (B36014), the owner confirmed stock V15 boot after an earlier 0.7.0 build, then startup and HOME/ARP on this release after V15. Readback passed for all 143 sectors written on the final install. Bytes outside the application region matched. A return from this exact file to V15, browser flashing and live microphone input were not tested in that run.
+
+[Install and recovery](../source/0.7.0/INSTALL.md)
+
+## Earlier tests
+
 # Hardware validation · Porchlight 0.6.3 Lab 4
 
 Package: `FM-1_8973000603` · build `E5D35056`.

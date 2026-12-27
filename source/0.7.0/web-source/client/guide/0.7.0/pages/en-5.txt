@@ -1,0 +1,66 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.7.0
+PORCHLIGHT     /     0.7.0
+05   /   10
+EDITING
+Edit and mix
+SHAPE A TRACK / FX, ENV, LFO
+In FX, ENV and LFO, SELECT changes track. K1–2 shape that track, K3 controls level and K4
+changes its pattern. Tap the same section key to target K3. In EDIT Track the same choice
+affects K4 pan.
+Page
+K1
+K2
+K3
+K4
+FX
+Drive · saturation
+Dark · low-pass
+Level
+Part
+ENV
+Rise · slower attack
+Damp · faster decay
+Level
+Part
+LFO
+Rate · tremolo speed
+Depth · amount
+Level
+Part
+EDIT     /     TRACK    ·    CHORDS    ·    AMP
+Turn SELECT in EDIT. Track assigns K1–4 to track, pattern, rate and pan. U1 changes timbre
+where available. U2 toggles mute. In Amp, K1–4 set Gain, Tone, Palm and Room. U1–6 choose
+articulation and U7 sets recording length.
+EDIT
+K1
+K2
+K3
+K4
+Track
+Track
+Pattern
+Rate
+Pan
+Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+Amp
+Gain
+Tone
+Palm
+Room
+In Chords choose Verse with L9 or Chorus with L10. L1–4 select and preview a bar. Assign a
+chord with U1–11 or turn the knob above that bar. Playback can cross sections without
+moving the edit target.
+GLO     /     LEVEL    ·    PAN
+Verse
+→
+Chorus
+→
+Both
+GLO shows eight tracks. SELECT pages through Level and Pan in groups of four. Tap GLO
+again for Verse, Chorus or Both. Both adjusts each value by the same step up to its own limit.
+V/C shows Verse first.

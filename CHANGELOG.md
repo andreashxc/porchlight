@@ -1,4 +1,21 @@
-# Porchlight 0.6.7 · FM-1 firmware and browser player
+# Porchlight
+
+## 0.7.0
+
+- HOME shows the last upper or lower key selection briefly. The lower row keeps the active Gtr 1 riff name while a change is queued. ARP lights in Riffs and goes dark in Keys.
+- HOME includes 25 preset covers, eight track controls in groups of four, Part and Band, Keys, named variations and separate targets for upper and lower rows.
+- Select a chord section independently of playback. Level and pan can target Verse, Chorus or Both. Both moves each value independently to its limit.
+- Recording supports a count-in from stop, queued entry during playback and take review. A successful save confirms the actual slot. Web slots last only for the powered session.
+- Undo reports the completed edit. Clearing a queued pattern, an empty history and reversing a take have separate messages.
+- Space handles a held key and return from Controls. Jam keeps the transport button in place and labels Key, Chord and OCT separately. A queued bank follows the arrow.
+- The firmware retains the existing audio data and save format. On one FM-1 (B36014), the owner confirmed stock V15 boot after an earlier 0.7.0 build, then startup and HOME/ARP on this release after V15. Readback passed for all 143 sectors written on the final install. Bytes outside the application region matched. A return from this exact file to V15, browser flashing and live microphone input were not tested in that run.
+- The new browser demo shows both key rows, switches between Riffs and Keys and adjusts Rise in ENV. [Try the instrument](https://porchlight.manuilov.com/).
+
+
+
+## Earlier releases
+
+## Porchlight 0.6.7 · FM-1 firmware and browser player
 
 [Play 0.6.7](https://porchlight.manuilov.com/) · [Guide](docs/0.6.7/README.md) · [Watch Outline](https://porchlight.manuilov.com/watch/0.6.7/)
 

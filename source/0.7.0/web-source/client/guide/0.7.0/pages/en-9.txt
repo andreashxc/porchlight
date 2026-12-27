@@ -1,0 +1,35 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.7.0
+PORCHLIGHT     /     0.7.0
+09   /   10
+REC    /    SAVE
+Record, undo and save
+REC    /    COUNT-IN
+REC from stop starts the count-in. During playback REC arms the next bar. REC or
+PLAY/STOP before capture cancels without erasing the previous take. Play once recording
+starts. Press REC to finish or let the set length expire.
+1 Bar
+2 Bars
+Off
+TAKE    /    PLAY/STOP   ·   HOME
+Take not saved shows the input count and loop length. PLAY/STOP auditions or stops. HOME
+keeps the take in the working song. Stop before SAVE. No notes means the track was
+unchanged.
+U10    /    UNDO           U11    /    REDO
+Read the U10 label. A pending pattern is cleared first. Undo take removes a take. Elsewhere
+U10 undoes the last listed edit and U11 redoes it in Part, Gen or Amp. Undid confirms the
+result. Slot writes cannot be undone.
+SAVE    /    MEMORY
+1
+2
+3
+4
+5
+6
+7
+8
+SAVE opens Memory. SELECT or L1–8 selects a slot. PLAY loads it. Press SAVE to store and
+confirm again for Used. Avoid Lock. Wait for Saved to slot. Web slots vanish on power-off or
+reload. FM-1 retains them. U11 twice reverts the working preset only.
+Export important songs before loading another project or switching off the browser
+instrument.

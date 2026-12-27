@@ -1,0 +1,130 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+GETTING STARTED     /     0.7.0
+PORCHLIGHT     /     0.7.0
+01   /   10
+PLAY
+porchlight
+Midwest emo for the M-VAVE FM-1
+FIRST JAM
+Urbana     /     A     /     70 BPM     /     6/8
+1
+Turn MASTER down. On HOME, turn PRESETS to Urbana. In Riffs, use OCT −/+ to select
+bank A.
+2
+Press PLAY/STOP and raise MASTER slowly. Press OCT +. Bank B starts on the next bar.
+3
+Press lower key 1 to trigger a Gtr 1 riff. Press PLAY/STOP again to stop the band.
+PLAY THE SECOND GUITAR
+HOME
+→
+SELECT
+→
+Gtr 2
+→
+ARP
+→
+Keys
+In Keys, play either row. OCT −/+ changes the octave. Press ARP again to return to Gtr 1 riffs.
+PRESETS
+Preset
+MASTER
+Volume
+SELECT
+Track or page
+ALGORITHM
+Variation
+KNOB 1–4
+See LCD
+Upper row
+Part or
+Band
+Lower row
+Riffs on
+Gtr 1
+OCT −/+
+Bank or
+octave
+HOME
+Part / Band
+and back
+ARP
+Riffs / Keys
+PLAY/STOP
+Play and
+stop
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

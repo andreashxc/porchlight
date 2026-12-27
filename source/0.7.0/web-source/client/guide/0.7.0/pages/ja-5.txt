@@ -1,0 +1,65 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.7.0
+PORCHLIGHT     /     0.7.0
+05   /   10
+編集
+編集とミキサー
+音色を調整する / FX、ENV、LFO
+FX、ENV、LFO では SELECT で楽器を選びます。K1–2 は音作り、K3 は音量、K4 はパター
+ンです。同じボタンを押すと K3 の対象が変わります。EDIT Track では K4 のパンが対象で
+す。
+画面
+K1
+K2
+K3
+K4
+FX
+Drive · 歪み
+Dark · ローパス
+Level
+Part
+ENV
+Rise · 立ち上がりを遅く
+Damp · 減衰を速く
+Level
+Part
+LFO
+Rate · トレモロの速さ
+Depth · 深さ
+Level
+Part
+EDIT     /     TRACK    ·    CHORDS    ·    AMP
+EDIT では SELECT でページ移動します。Track の K1–4 はトラック、パターン、レート、パ
+ンです。対応音色は U1、ミュートは U2 です。Amp では Gain、Tone、Palm、Room を調整
+します。U1–6 は奏法、U7 は録音の長さです。
+EDIT
+K1
+K2
+K3
+K4
+Track
+Track
+Pattern
+Rate
+Pan
+Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+Amp
+Gain
+Tone
+Palm
+Room
+Chords では L9 で Verse、L10 で Chorus を選びます。L1–4 で小節を試聴し、U1–11 または
+各小節のノブでコードを指定します。再生が進んでも編集位置は変わりません。
+GLO     /     LEVEL    ·    PAN
+Verse
+→
+Chorus
+→
+Both
+GLO は８トラックを表示します。SELECT は４つずつ Level と Pan を切り替えます。GLO 再
+押下で Verse、Chorus、Both を選びます。Both は各値の上限と下限まで同じ幅で増減しま
+す。V/C の左は Verse です。

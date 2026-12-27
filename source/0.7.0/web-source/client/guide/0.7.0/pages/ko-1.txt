@@ -1,0 +1,131 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+연주 시작하기     /     0.7.0
+PORCHLIGHT     /     0.7.0
+01   /   10
+연주
+porchlight
+M-VAVE FM-1으로 연주하는 미드웨스트 이모
+첫 합주
+Urbana     /     A     /     70 BPM     /     6/8
+1
+MASTER를 낮추세요. HOME에서 PRESETS로 Urbana를 고르세요. Riffs에서 OCT −/+로 A
+뱅크를 선택하세요.
+2
+PLAY/STOP을 누르고 음량을 천천히 높이세요. OCT +를 누르면 다음 마디부터 B 뱅크로 바뀝니다.
+3
+아래 건반 1을 눌러 Gtr 1 리프를 시작하세요. PLAY/STOP을 다시 누르면 연주가 멈춥니다.
+두 번째 기타 연주
+HOME
+→
+SELECT
+→
+Gtr 2
+→
+ARP
+→
+Keys
+Keys에서는 두 줄 모두 연주할 수 있습니다. OCT −/+로 옥타브를 바꾸고 ARP를 다시 누르면 Gtr 1 리프로
+돌아갑니다.
+PRESETS
+프리셋
+MASTER
+전체 음량
+SELECT
+트랙 또는 페이지
+ALGORITHM
+변주
+KNOB 1–4
+화면 참고
+위쪽 건반
+Part 또는
+Band
+아래 건반
+리프
+Gtr 1
+OCT −/+
+뱅크 또는
+옥타브
+HOME
+Part / Band
+및 복귀
+ARP
+Riffs / Keys
+PLAY/STOP
+재생 및
+정지
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

@@ -1,0 +1,31 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+09   /   10
+REC    /    SAVE
+录音、撤销与保存
+REC    /    COUNT-IN
+停止时按 REC 开始预备拍，播放时按 REC 从下一小节录音。开始前按 REC 或 PLAY/STOP 可
+取消并保留之前的录音。录音开始后演奏。按 REC 结束或等到设定长度。
+1 Bar
+2 Bars
+Off
+TAKE    /    PLAY/STOP   ·   HOME
+Take not saved 显示输入次数和循环长度。PLAY/STOP 试听或停止。HOME 将录音保留在当
+前歌曲中。先停止再按 SAVE。No notes 表示未改变音轨。
+U10    /    UNDO           U11    /    REDO
+查看 U10 提示。待切换的型态会先取消。Undo take 撤销录音。在 Part、Gen、Amp 中，U10
+撤销上次编辑，U11 重做。Undid 确认结果。覆盖存档不可撤销。
+SAVE    /    MEMORY
+1
+2
+3
+4
+5
+6
+7
+8
+SAVE 打开 Memory。用 SELECT 或 L1–8 选槽。PLAY 读取，SAVE 保存。Used 需再次确
+认。避开 Lock。等到 Saved to slot。网页关机或刷新后存档丢失，FM-1 保留。按两次 U11 只
+重置当前预设。
+切换工程或关闭网页乐器前，请先导出重要歌曲。

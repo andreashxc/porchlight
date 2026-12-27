@@ -1,0 +1,43 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.7.0
+PORCHLIGHT     /     0.7.0
+10   /   10
+FM-1    /    USB
+Play with a guitar
+JAM    /    LIVE GUITAR
+Jam keeps the emulator’s song, tempo and chords. Plug the guitar into a Hi-Z input. Send
+browser audio to that interface, enable direct monitoring and start with headphones low. Jam
+does not request the microphone.
+Key is the song key. Chord changes with the bar. OCT in Riffs shows the bank. An arrow shows
+the queued bank. Use PLAY / STOP in Jam. In the active instrument, tap Space once to toggle
+playback. Holding it sends one command.
+For a separate three-groove session, open Connect and choose Live Guitar. Follow is
+experimental. Before updating an FM-1, stop playback, back up the device and export projects.
+In Connect, use Project, Read song and Save file for each loaded song.
+BACK UP AND INSTALL WITH M-FLASHER
+1
+Identify the unit. Connect one FM-1 directly by USB data cable. In M-Flasher, use
+DOWNLOAD MODE if offered. Check the model, installed firmware, bootloader and flash
+against the package notes. Stop if anything is unknown or mismatched.
+2
+Back up first. Choose BACKUP FULL FLASH → SAVE FULL BACKUP. Open BACKUPS and
+check the 1 MiB image and its metadata. Keep a private, dated copy for this unit offline.
+3
+Review the update. Use a verified package for your setup. Choose FLASH FIRMWARE →
+CHOOSE FILE, select the extracted .fwsc and use REVIEW & FLASH. Check the map. Stop
+on warnings, bootloader changes or unexpected writes to user data.
+4
+Write and verify. Choose WRITE … SECTORS only after review. Leave USB and power
+connected through verification. After success, disconnect and power-cycle at low volume.
+Check playback and a save/load cycle in a free slot.
+RECOVERY / IF THE FM-1 WON’T START
+In download mode · To return to an earlier state, use RESTORE FULL FLASH with this unit’s own
+backup. Review the date and map in REVIEW & RESTORE. A restore can overwrite newer songs.
+Confirm WRITE … SECTORS only when ready and wait for verification.
+No connection · Once any write has ended, try a known data cable and a direct USB port. With
+m-bootloader already installed, hold REC at power-on for download mode. If the unit still goes
+undetected, stop and consult the recovery guide. Avoid a full erase or bootloader replacement.
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

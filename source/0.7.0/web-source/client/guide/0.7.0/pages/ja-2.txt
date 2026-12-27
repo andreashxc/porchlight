@@ -1,0 +1,144 @@
+porchlight    /    FM-1
+演奏ガイド     /     0.7.0
+PORCHLIGHT     /     0.7.0
+02   /   10
+操作
+演奏中の操作
+トラックの音量 / PART
+HOME の SELECT で８トラックから選びます。Part では U1–8
+でパターンを選択し、U9 でソロを切り替えます。K1–4 は再生
+中のセクションの４トラックの音量です。端に見えるカードは別
+の４トラックを示します。
+SELECT
+K1
+K2
+K3
+K4
+1–4
+Gtr 1
+Gtr 2
+Bass
+Drums
+5–8
+Trumpet
+Brush
+Vibes
+Str
+MASTER は全体の音量です。SEQ で SELECT を回して Song を
+選び、K4 でテンポを変えます。
+PART / 上段 1–8 と下段 1–16
+上段
+Part
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+下段
+Riffs
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Riffs の L1–16 は常に Gtr 1 です。U または L の選択が上部に一時表示されます。Queued はステップ
+待ちです。切り替わるまで L 行に演奏中のリフの番号と名前が残ります。
+トラック
+1
+2
+3
+4
+5
+6
+7
+8
+Gtr 1
+Melody
+Space
+Thirds
+Low
+Invert
+Pedal
+Octaves
+Legato
+Gtr 2
+Backing
+Ring
+Pick
+Offbeat
+Group
+Palm
+Down
+Build
+Bass
+Bassline
+Hold
+Fifth
+Sync
+Group
+Octave
+Pulse
+Walk
+Drums
+Groove
+Rim
+Half
+Sync
+Group
+Toms
+Punk
+Ride
+トラック 5–8 は上段の 1 で元のパターンに戻り、2–8 でリズムをずらします。上段の 10 で取り消し、
+11 でやり直します。保留中の変更が先に解除されます。
+Part
+→
+HOME
+→
+Band
+HOME で Part と Band を切り替えます。Band では上段 1–11 で Gtr 2、ベース、ドラムをまとめて変
+更します。一致するシーンがないと Custom と表示されます。編集画面から HOME で戻ります。
+左から数えます。U は上段、L は下段、K1–4 はボタン上の４つのノブです。役割は画面で確認できま
+す。
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

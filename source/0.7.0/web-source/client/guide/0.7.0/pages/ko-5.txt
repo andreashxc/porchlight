@@ -1,0 +1,64 @@
+porchlight    /    FM-1
+연주 가이드     /     0.7.0
+PORCHLIGHT     /     0.7.0
+05   /   10
+편집
+편집과 믹싱
+트랙 음색 조절 / FX, ENV, LFO
+FX, ENV, LFO에서 SELECT는 트랙을 바꿉니다. K1–2는 음색, K3는 음량, K4는 패턴입니다. 같은
+버튼을 다시 눌러 K3의 구간을 고릅니다. EDIT Track에서는 K4 팬에 적용됩니다.
+화면
+K1
+K2
+K3
+K4
+FX
+Drive · 포화감
+Dark · 저역 통과
+Level
+Part
+ENV
+Rise · 느린 어택
+Damp · 빠른 감쇠
+Level
+Part
+LFO
+Rate · 트레몰로 속도
+Depth · 깊이
+Level
+Part
+EDIT     /     TRACK    ·    CHORDS    ·    AMP
+EDIT에서 SELECT로 이동합니다. Track의 K1–4는 트랙, 패턴, 속도, 팬입니다. U1은 지원되는 음색,
+U2는 음소거를 바꿉니다. Amp에서 Gain, Tone, Palm, Room을 조절합니다. U1–6은 주법, U7은
+녹음 길이입니다.
+EDIT
+K1
+K2
+K3
+K4
+Track
+Track
+Pattern
+Rate
+Pan
+Chords
+Bar 1
+Bar 2
+Bar 3
+Bar 4
+Amp
+Gain
+Tone
+Palm
+Room
+Chords에서 L9로 Verse, L10으로 Chorus를 고릅니다. L1–4로 마디를 고르고 미리 듣습니다. U1–11
+이나 각 마디의 노브로 코드를 정합니다. 재생 구간이 바뀌어도 편집 대상은 유지됩니다.
+GLO     /     LEVEL    ·    PAN
+Verse
+→
+Chorus
+→
+Both
+GLO에서 여덟 트랙을 봅니다. SELECT로 네 트랙씩 Level과 Pan을 넘깁니다. GLO를 다시 눌러
+Verse, Chorus, Both를 고릅니다. Both는 같은 폭으로 조절하며 각자 한계에서 멈춥니다. V/C의
+왼쪽이 Verse입니다.

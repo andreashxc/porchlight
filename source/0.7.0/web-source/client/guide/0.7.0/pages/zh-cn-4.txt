@@ -1,0 +1,52 @@
+porchlight    /    FM-1
+演奏指南     /     0.7.0
+PORCHLIGHT     /     0.7.0
+04   /   10
+歌曲
+编排歌曲
+SONG    /    SEQ   →   SELECT   →   SONG         /         下排  9–16
+在 SEQ 用 SELECT 翻页。Song 的 K1–4 控制链长、位置、段落和速度。L9 固定播放 Verse，
+L10 固定播放 Chorus，L11 恢复 Auto。编辑和弦请看第 5 页。
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Verse Chorus Auto
+Fill
+Follow Scale
+Vary
+Undo
+1–8    /    Riffs
+每段 4 小节，每小节一个和弦。最多可串联 8 段 A 或 B，同一字母的段落共享修改。试试 A A B A B
+B，共 24 小节。播放时从下一小节切换段落。
+A
+A
+B
+A
+B
+B
+随机换一种演奏型 / SONG
+1
+在 HOME 用 SELECT 选择音轨。按 SEQ，转动 SELECT 进入 Song。
+2
+按下排 15，当前段落的该音轨将随机换成其余七种型之一。下排 16 撤销，优先取消队列。
+SEQ    /    STEPS
+在 HOME 选好音轨后打开 Steps。根据拍号用 L1–16 选步，用 U1–11 指定音符。K1–4 调节小
+节、音符、力度和奏法。更换乐器时回 HOME 转动 SELECT，然后重新打开 SEQ。
+SONG     /     上排
+U1   Fit
+U2–3   Bank
+U4   End
+上排 4 结束乐句。要更换音轨，先在 HOME 选好再回 Song。

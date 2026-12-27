@@ -1,0 +1,43 @@
+porchlight    /    FM-1
+연주 가이드     /     0.7.0
+PORCHLIGHT     /     0.7.0
+10   /   10
+FM-1    /    USB
+기타와 함께 연주하기
+JAM    /    LIVE GUITAR
+Jam은 에뮬레이터의 곡, 템포, 코드를 유지합니다. 기타를 Hi-Z에 연결하고 브라우저 출력도 같은
+인터페이스로 보냅니다. 직접 모니터링을 켜고 헤드폰 음량을 낮추세요. Jam은 마이크 권한을 요청하지
+않습니다.
+Key는 조성, Chord는 현재 코드입니다. Riffs의 OCT는 뱅크이고 화살표는 예약된 뱅크를 가리킵니다. Jam
+의 PLAY / STOP으로 조작하세요. 악기가 활성화되면 스페이스로 재생을 전환합니다. 길게 눌러도 한 번만
+작동합니다.
+별도의 세 그루브를 쓰려면 Connect에서 Live Guitar를 엽니다. Follow는 실험 기능입니다. 업데이트 전에
+정지하고 기기를 백업하세요. 각 곡을 불러온 다음 Connect에서 Project, Read song, Save file 순서로
+내보내세요.
+M-FLASHER로 백업하고 설치하기
+1
+기기 확인. USB 데이터 케이블로 FM-1 한 대를 직접 연결합니다. M-Flasher가 안내하면
+DOWNLOAD MODE를 선택합니다. 모델, 현재 펌웨어, 부트로더와 플래시를 패키지 설명과
+대조합니다. 다르거나 불명확하면 중단하세요.
+2
+전체 백업. BACKUP FULL FLASH → SAVE FULL BACKUP을 선택합니다. BACKUPS에서 1 MiB
+이미지와 메타데이터를 확인합니다. 날짜와 기기 번호를 표시하고 오프라인에 따로 보관하세요.
+3
+기록 범위 확인. 기기에 맞는지 확인한 패키지를 풉니다. FLASH FIRMWARE → CHOOSE FILE에서 .
+fwsc 파일을 고르고 REVIEW & FLASH에서 메모리 맵을 확인합니다. 경고, 부트로더 변경 또는 예상치
+못한 사용자 데이터 쓰기가 있으면 중단합니다.
+4
+기록 및 검증. 검토 후 WRITE … SECTORS를 누릅니다. 검증이 끝날 때까지 USB와 전원을
+유지합니다. 성공하면 케이블을 빼고 음량을 낮춘 뒤 전원을 껐다 켭니다. 재생과 빈 슬롯의 저장 및
+불러오기를 확인합니다.
+복구 / FM-1이 부팅되지 않을 때
+다운로드 모드 · RESTORE FULL FLASH에서 해당 FM-1의 백업을 고릅니다. REVIEW & RESTORE에서
+날짜와 메모리 맵을 확인합니다. 복구하면 최근 곡이 지워질 수 있습니다. 준비가 되면 WRITE … SECTORS를
+누르고 검증을 기다립니다.
+연결 불가 · 기록이 끝난 뒤 정상적인 데이터 케이블로 USB 포트에 직접 연결합니다. m-bootloader가 이미
+설치된 경우 전원을 켤 때 REC를 누르고 있으면 다운로드 모드로 들어갑니다. 여전히 인식되지 않으면
+중단하고 복구 안내를 참조하세요. 전체 메모리를 지우거나 부트로더를 교체하지 마세요.
+github.com/andreashxc/porchlight  ↗
+porchlight.manuilov.com/  ↗
+jvitkauskas.github.io/m-apps/flasher/guide/  ↗
+fm1-dev.github.io/wiki/Recovery.html  ↗

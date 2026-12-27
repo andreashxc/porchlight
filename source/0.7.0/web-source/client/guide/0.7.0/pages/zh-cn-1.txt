@@ -1,0 +1,129 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+快速上手     /     0.7.0
+PORCHLIGHT     /     0.7.0
+01   /   10
+演奏
+porchlight
+M-VAVE FM-1 上的 Midwest Emo
+第一次合奏
+Urbana     /     A     /     70 BPM     /     6/8
+1
+调低 MASTER。在主界面转动 PRESETS 选中 Urbana。在 Riffs 中用 OCT −/+ 选择 A 组。
+2
+按 PLAY/STOP，慢慢调高音量。按 OCT +，下一小节开始时切换到 B 组。
+3
+按下排第 1 键触发 Gtr 1 的乐句。再次按 PLAY/STOP 停止演奏。
+演奏第二把吉他
+HOME
+→
+SELECT
+→
+Gtr 2
+→
+ARP
+→
+Keys
+在 Keys 中可用两排琴键演奏。OCT −/+ 调整八度。再按 ARP 返回 Gtr 1 的乐句。
+PRESETS
+预设
+MASTER
+总音量
+SELECT
+音轨或页面
+ALGORITHM
+变奏
+KNOB 1–4
+见屏幕
+上排
+Part 或
+Band
+下排
+即兴乐句
+Gtr 1
+OCT −/+
+编排组或
+八度
+HOME
+Part / Band
+或返回
+ARP
+Riffs / Keys
+PLAY/STOP
+播放与
+停止
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

@@ -1,0 +1,6 @@
+# Editing and source inventory
+Maintain the firmware C and headers as supplied. The screen reads the bitstream in ui-pack.inc. home-9x8.inc and the font coverage in night_data.h are its raw inputs. Use maintenance/pack_ui.py in a disposable copy only. Cover strips, colour tables, Inter glyphs, C samples, arrangements and project migrations are included as device sources. Keep the historical tools under their own terms. Do not substitute earlier asset tables.
+
+Before public object distribution complete the preferred-source and rights review for illustration masters, sample transformations and vendor packaging inputs. Recheck every item in history/0.6.7/PREFERRED-SOURCE.md against the new release. Preserve upstream source including the BSP loader at the exact revisions in SOURCE.md and the emulator source identified in web-source/FM1-EMU.md. No SDK, toolchain or personal device dump is supplied here. This inventory alone does not establish redistribution clearance.
+
+See the [source supplement](../0.7.0-support/README.md) and [25 conversion checks](../0.7.0-support/art-verified.tsv). Use the final perspective correction for Berwyn (13) and After Dark for Worcester (21). Earlier variants remain in the historical record only.

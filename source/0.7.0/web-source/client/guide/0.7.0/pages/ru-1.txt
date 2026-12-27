@@ -1,0 +1,133 @@
+MASTER
+SELECT
+PRESETS
+ALGORITHM
+OCT−
+OCT+
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+M-VAVE   /   FM-1
+С ЧЕГО НАЧАТЬ     /     0.7.0
+PORCHLIGHT     /     0.7.0
+01   /   10
+ИГРА
+porchlight
+Мидвест-эмо для M-VAVE FM-1
+ПЕРВЫЙ ДЖЕМ
+Urbana     /     A     /     70 BPM     /     6/8
+1
+Убавьте MASTER. На главном экране выберите Urbana ручкой PRESETS. В режиме
+Riffs выберите банк A кнопками OCT −/+.
+2
+Нажмите PLAY/STOP и плавно прибавьте громкость. Нажмите OCT +. Банк B
+вступит в начале следующего такта.
+3
+Нажмите нижнюю клавишу 1 для риффа первой гитары. Чтобы остановить группу,
+снова нажмите PLAY/STOP.
+СЫГРАЙТЕ НА ВТОРОЙ ГИТАРЕ
+HOME
+→
+SELECT
+→
+Gtr 2
+→
+ARP
+→
+Keys
+В Keys играйте на обоих рядах. OCT −/+ меняет октаву. Нажмите ARP ещё раз, чтобы
+вернуться к риффам первой гитары.
+PRESETS
+Пресет
+MASTER
+Громкость
+SELECT
+Дорожка или страница
+ALGORITHM
+Вариация
+KNOB 1–4
+По экрану
+Верхний ряд
+Part или
+Band
+Нижний ряд
+Риффы
+Gtr 1
+OCT −/+
+Банк или
+октава
+HOME
+Part / Band
+и возврат
+ARP
+Riffs / Keys
+PLAY/STOP
+Пуск и
+остановка
+Urbana
+70 bpm
+OCT A · Riffs
+Gtr 1
+73
+Gtr 2
+72
+Bass
+77
+Drums
+75
+HOME
+Part
+Band
+ARP Riffs
+U1–8
+Gtr 1 · Melody
+U9 Solo
+L1–16
+Gtr 1 · Riffs
+Loop
+Verse
+01
+F
+6/8
+Key C

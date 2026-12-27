@@ -1,0 +1,56 @@
+porchlight    /    FM-1
+PLAYER’S GUIDE     /     0.7.0
+PORCHLIGHT     /     0.7.0
+04   /   10
+SONG
+Arrange a song
+SONG    /    SEQ   →   SELECT   →   SONG         /         LOWER ROW  9–16
+In SEQ use SELECT to change pages. Song uses K1–4 for chain length, position, section and
+tempo. L9 forces Verse, L10 forces Chorus and L11 returns to Auto. These are playback
+controls. Edit chords separately on page 5.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Verse Chorus Auto
+Fill
+Follow Scale
+Vary
+Undo
+1–8    /    Riffs
+Each section lasts four bars, one chord per bar. Chain up to eight A/B entries. Repeated letters
+share edits. Try A A B A B B for 24 bars. During playback, section changes take effect at the
+next bar.
+A
+A
+B
+A
+B
+B
+TRY A RANDOM PATTERN / SONG
+1
+Select the track with SELECT on HOME. Open SEQ and turn SELECT to Song.
+2
+Press L15 to choose one of seven other patterns for this track in the current section. Use
+L16 to undo. A queued change is cancelled first.
+SEQ    /    STEPS
+Choose a track on HOME before opening Steps. L1–16 select a step within the meter. U1–11
+assign a note. K1–4 adjust bar, note, velocity and articulation. To switch instruments, return
+HOME, turn SELECT and reopen SEQ.
+SONG     /     UPPER ROW
+U1   Fit
+U2–3   Bank
+U4   End
+U4 ends the riff. For a different part, select a track on HOME before returning to Song.

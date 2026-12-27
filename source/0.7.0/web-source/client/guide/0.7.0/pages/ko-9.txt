@@ -1,0 +1,33 @@
+porchlight    /    FM-1
+연주 가이드     /     0.7.0
+PORCHLIGHT     /     0.7.0
+09   /   10
+REC    /    SAVE
+녹음, 실행 취소, 저장
+REC    /    COUNT-IN
+정지 중 REC는 카운트 후, 재생 중에는 다음 마디부터 녹음합니다. 시작 전에 REC나 PLAY/STOP을
+누르면 이전 테이크를 유지하고 취소합니다. 녹음이 시작되면 연주하세요. REC로 끝내거나 설정
+길이까지 기다립니다.
+1 Bar
+2 Bars
+Off
+TAKE    /    PLAY/STOP   ·   HOME
+Take not saved는 입력 수와 길이를 보여 줍니다. PLAY/STOP으로 듣거나 멈춥니다. HOME은 작업
+중인 곡에 남깁니다. SAVE 전에 멈추세요. No notes라면 트랙은 그대로입니다.
+U10    /    UNDO           U11    /    REDO
+U10 표시를 확인하세요. 대기 패턴이 있으면 먼저 취소됩니다. Undo take는 테이크를 취소합니다.
+Part, Gen, Amp에서 U10은 직전 편집 취소, U11은 다시 실행입니다. Undid가 결과입니다. 슬롯
+덮어쓰기는 되돌릴 수 없습니다.
+SAVE    /    MEMORY
+1
+2
+3
+4
+5
+6
+7
+8
+SAVE로 Memory를 열고 SELECT나 L1–8로 고릅니다. PLAY는 불러오기, SAVE는 저장입니다.
+Used는 재확인하고 Lock은 피하세요. Saved to slot을 확인하세요. 웹 슬롯은 전원 종료나
+새로고침으로 사라지고 FM-1은 유지합니다. U11 두 번은 작업 프리셋만 초기화합니다.
+다른 프로젝트를 불러오거나 웹 악기를 끄기 전에 중요한 곡을 내보내세요.

@@ -1,0 +1,8 @@
+path	bytes	sha256	role
+fm1_web.wasm	3881227	59b6acd478b904a5116c1f75380f46232a1ad080ec39baed382a73da8507bb6f	FM1-EMU 0.6.0 / clean pinned Rust build matched site bytes
+connect/panel.wasm	152544	98b55e1a022f9fc608c11253e47cd8edac1abe00fff7d80a7fef30a147bbd425	Lead2 LCD / exact build verified
+connect/local.wasm	818143	53318096a34ce2228daba74ba882f1b8f60e8f1c0c1834967421951e7e86dc9a	Virtual Guitar / exact build in original tree, portable executable sections verified
+connect/scenes.bin	345600	d33de5a1a41a33ca53591215acc7f5b5438396a25713a62c4f5db9e2aa803580	Artwork / exact derivation verified
+connect/status.wasm	46553	f472ac6f9587b62afae364d45b0a6e54adef7223a92616d10faab5dbcd9311a9	Fallback display / reproducible replacement from status.c
+connect/factory.bin	71168	b582b12ba8684b6be3dad2415a089ea98512c5c2fb816c1a6f2312362f8cf82d	Project reset / all 32 settings records matched factory(slot)
+guitar/live.wasm	425309	d378c26090f1eb030edf266de07824170d9354da061371850f237f9cc13ccf50	Standalone Live Guitar and stem interface / reproducible replacement from live.c

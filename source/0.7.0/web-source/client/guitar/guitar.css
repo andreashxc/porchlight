@@ -1,0 +1,31 @@
+#pc .lg-box{min-width:0}
+#pc .lg-box .pc-row{margin-bottom:10px}
+#pc .lg-box .lg-bars{display:flex;gap:4px;height:16px;align-items:end;margin:14px 0 10px}
+#pc .lg-bars i{height:6px;border:1px solid var(--line);flex:1}
+#pc .lg-bars i:nth-child(4n+1){height:12px;border-color:var(--ink)}
+#pc .lg-bars i.on{background:var(--ink);border-color:var(--ink);height:16px}
+#pc .lg-box [hidden]{display:none}
+#pc .lg-box input[type=checkbox]{min-height:0;accent-color:var(--ink);width:16px;height:16px}
+#pc .lg-box .lg-play{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#pc .lg-box .lg-play output{margin:0;font-size:.84rem}
+#pc .lg-box .lg-chords button{min-width:3.1em}
+#pc .lg-box .lg-chords{gap:6px}
+#pc .lg-box select{min-width:0;max-width:100%}
+#pc .lg-box label{max-width:100%}
+#pc .lg-box .lg-error{font-size:.87rem}
+#pc .lg-box .lg-readout{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+#pc .lg-readout meter{width:6rem;accent-color:var(--ink)}
+#pc summary{cursor:pointer;padding:12px 0;min-height:44px}
+#pc .lg-play{margin:12px 0}
+#pc #lg-files a{color:inherit;padding:10px 0}
+#pc #lg-files{overflow:auto;max-height:175px}
+#pc #lg-go{min-width:7rem;border-radius:30px}
+#pc [hidden]{display:none!important}
+#pc .lg-box input[type=checkbox]{flex:none}
+@media(max-width:760px){
+ #pc .lg-box :is(button,select,label){min-height:44px}
+ #pc .lg-box :is(select,input){font-size:16px}
+ #pc .lg-box .lg-chords{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ #pc .lg-box .lg-chords button{min-width:0;padding:4px}
+ #pc .lg-box .pc-row{gap:6px 10px}
+}

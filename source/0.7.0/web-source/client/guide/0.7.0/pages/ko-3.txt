@@ -1,0 +1,57 @@
+porchlight    /    FM-1
+연주 가이드     /     0.7.0
+PORCHLIGHT     /     0.7.0
+03   /   10
+리프
+리프와 건반
+RIFFS    /    뱅크 전환 / OCT −/+
+A
+RIFFS
+B
+EUCLID
+C
+PHASE
+D
+MIRROR
+A   /   70 BPM
+B   /   Next bar
+OCT −/+로 A Riffs, B Euclid, C Phase, D Mirror를
+고릅니다. 정지 중에는 즉시 바뀝니다. 재생 중에는 현재
+뱅크 옆 Next bar에 다음 뱅크가 표시됩니다. 리프와 뱅크의
+전환 시점은 다릅니다.
+RIFFS는 프레이즈를 연주하고 EUCLID는 어택을 고르게 배치합니다. PHASE는 마디 안에서 반복
+음형의 시작점을 옮기고 MIRROR는 음 순서와 음정 방향을 뒤집습니다.
+KEYS    /    ARP
+−1
+0
++1
+OCT −     /     OCT +
+Riffs에서는 ARP가 켜집니다. ARP를 누르면 Keys로 바뀌고 불이
+꺼집니다. 두 줄 모두 선택한 트랙을 연주합니다. OCT로 옥타브를
+바꾸고 ALGORITHM으로 조옮김합니다. Smart는 SEL에서
+설정합니다. ARP로 돌아갑니다.
+변주 / ALGORITHM
+ALGORITHM
+1
+Original
+2
+Sync
+3
+Ring
+4
+Half
+HOME의 Riffs에서 ALGORITHM으로 밴드 변주 1–256을 고릅니다. 한 트랙만 바꾸려면 EDIT Track, FX,
+ENV, LFO에서 돌리세요. Gen의 U1은 리프 고정, U2는 해제, U3는 시드 변경입니다.
+OCT는 개별 변주를 유지하고 프리셋을 바꾸면 초기화됩니다. 메인 리프 화면의 ALGORITHM이 개별 설정을
+덮어씁니다. Band를 1로 돌리세요. 이미 1이면 2로 갔다 돌아옵니다.
+SEQ    /    RIFFS
+K1
+OneShot / Loop / Hold
+K2
+Swing
+K3
+Count-in
+K4
+Click
+SEQ에서 SELECT로 Riffs를 엽니다. K1은 OneShot, Loop, Hold를 고르고 K2는 스윙을 바꿉니다. K3의
+녹음 전 카운트는 기본 한 마디이며 두 마디 또는 Off도 가능합니다. K4는 클릭입니다.

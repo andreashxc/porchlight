@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Porchlight version and build
-      placeholder: "For example: 0.6.3 Lab 4 (E5D35056)"
+      placeholder: "For example: 0.7.0 (0C3C06FE)"
     validations:
       required: true
   - type: dropdown
