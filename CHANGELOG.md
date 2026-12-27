@@ -17,7 +17,7 @@
 
 ## Porchlight 0.6.7 · FM-1 firmware and browser player
 
-[Play 0.6.7](https://porchlight.manuilov.com/) · [Guide](docs/0.6.7/README.md) · [Watch Outline](https://porchlight.manuilov.com/watch/0.6.7/)
+[Play 0.6.7](https://porchlight.manuilov.com/) · [Guide](https://github.com/andreashxc/porchlight/blob/v0.6.7/docs/0.6.7/README.md) · [Watch Outline](https://porchlight.manuilov.com/watch/0.6.7/)
 
 The [Porchlight site](https://porchlight.manuilov.com/) offers the FM-1 firmware and browser player for 0.6.7. [GitHub release 0.6.7](https://github.com/andreashxc/porchlight/releases/tag/v0.6.7) is available. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) syncs separately and may still show 0.6.3. Check the version before installing.
 

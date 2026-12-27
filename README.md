@@ -190,6 +190,6 @@ Earlier MIT releases retain their [MIT terms](source/0.7.0/licenses/Porchlight-M
 
 ## Previous version · 0.6.3
 
-[0.6.3 firmware and installation files](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) · [0.6.3 guide](docs/Porchlight-en.md) · [0.6.3 hardware tests](docs/HARDWARE-TESTS.md) · [Earlier demo](https://porchlight.manuilov.com/watch/) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
+[0.6.3 firmware and installation files](https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4) · [0.6.3 guide](https://github.com/andreashxc/porchlight/blob/v0.6.3-lab4/docs/Porchlight-en.md) · [0.6.3 hardware tests](docs/HARDWARE-TESTS.md) · [Earlier demo](https://porchlight.manuilov.com/watch/) · [Feedback](https://github.com/andreashxc/porchlight/issues/new/choose)
 
 Porchlight is an independent project for the M-VAVE FM-1.
