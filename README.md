@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/5e90ae37-b68e-4dd7-b777-12c88cfae980
+https://github.com/user-attachments/assets/dc8fd9f9-1020-4876-ab71-fe5e0a7378f2
 
 [Play in your browser](https://porchlight.manuilov.com/)
 
@@ -10,9 +10,9 @@ https://github.com/user-attachments/assets/5e90ae37-b68e-4dd7-b777-12c88cfae980
 
 [Download 0.7.0 for the FM-1](https://porchlight.manuilov.com/porchlight-0.7.0.fwsc) · [Player’s guide](docs/0.7.0/README.md) · [What’s new](CHANGELOG.md)
 
-**Play 0.7.0 in your browser or download it for the FM-1 from the Porchlight site.** [GitHub release 0.7.0](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0) is available. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) syncs separately and may still show 0.6.7. Check the version before installing.
+**Play 0.7.0 in your browser or download it for the FM-1 from the Porchlight site.** [GitHub release 0.7.0](https://github.com/andreashxc/porchlight/releases/tag/v0.7.0) is available. [The Firmware Hub](https://thefirmwarehub.com/firmware/porchlight/) now lists 0.7.0. Check the version before installing.
 
-*Outline illustrates Mirror and the experimental Follow mode. The audio comes from the 0.6.3 demo.*
+*Outline illustrates Mirror and the experimental Follow mode. The audio comes from the 0.7.0 firmware engine.*
 
 <a name="en"></a>
 
