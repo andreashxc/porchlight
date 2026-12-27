@@ -7,7 +7,7 @@
   ],
   "play": "https://porchlight.manuilov.com/",
   "video": "https://porchlight.manuilov.com/watch/0.6.7/porchlight-outline.mp4",
-  "cheat": "https://raw.githubusercontent.com/andreashxc/porchlight/v0.7.0/docs/0.7.0/Porchlight-en.pdf",
+  "cheat": "https://raw.githubusercontent.com/andreashxc/porchlight/0c990d73da7566cc206f5015ba733a1174f5e5e3/docs/0.7.0/Porchlight-en.pdf",
   "image": "docs/0.7.0/Urbana.png",
   "sounds": "CC0: Karoryfer Samples (Black and Green Guitars, Growlybass, Swirly Drums), Versilian Studios and Karoryfer Samples (Virtuosity Drums), Versilian Studios (VSCO 2 CE trumpet and strings, VCSL vibraphone). See https://github.com/andreashxc/porchlight/blob/v0.7.0/source/0.7.0/CREDITS.md",
   "verify": "hub-9339adbc"
